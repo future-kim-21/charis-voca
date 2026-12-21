@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UNIT 01 발음 · 카리스영어 900</title>
+<style>
+:root{--ink:#14161a;--sub:#6b7280;--line:#e5e7eb;--bg:#f6f6f3;--acc:#e5432d;--hi:#fdecea}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--acc);color:#fff;padding:22px 20px 18px}
+.brand{font-size:11px;letter-spacing:.18em;opacity:.7}
+h1{margin:6px 0 2px;font-size:26px;letter-spacing:-.01em}
+.meta{font-size:13px;opacity:.8}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 16px;display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
+.play{flex:1;height:48px;border:0;border-radius:12px;background:var(--ink);color:#fff;font-size:16px;font-weight:600}
+.play.on{background:#8a2416}
+.rep{height:48px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:14px;color:var(--ink)}
+ol{list-style:none;margin:0;padding:8px 12px 24px}
+li{display:flex;align-items:center;gap:12px;background:#fff;margin:6px 0;padding:8px 14px;min-height:54px;border-radius:12px;border:1px solid var(--line);cursor:pointer;user-select:none}
+li .n{font-size:12px;color:var(--sub);width:34px;font-variant-numeric:tabular-nums}
+li .w{flex:1;font-size:19px;font-weight:600;line-height:1.35}
+li .p{font-size:13px;font-weight:400;color:var(--sub);margin-left:0;white-space:nowrap;display:inline-block;font-family:"Segoe UI","Helvetica Neue",Arial,"Noto Sans",sans-serif}
+li .i{width:28px;height:28px;border-radius:50%;background:var(--hi);display:grid;place-items:center;color:var(--acc);font-size:12px}
+li.cur{border-color:var(--acc);background:var(--hi)}
+li.cur .i{background:var(--acc);color:#fff}
+nav{display:flex;justify-content:space-between;padding:4px 16px 36px;font-size:14px}
+nav a{color:var(--acc);text-decoration:none;font-weight:600}
+</style></head><body>
+<header><div class="brand">CHARIS ENGLISH · 900 WORDS</div><h1>UNIT 01</h1><div class="meta">다의어 · 0001 – 0030 · 단어를 누르면 발음이 나와요</div></header>
+<div class="bar"><button class="play" id="all">▶ 전체 듣기</button>
+<select class="rep" id="rep"><option value="1">1번씩</option><option value="2" selected>2번씩</option><option value="3">3번씩</option></select></div>
+<ol id="list"></ol>
+<nav><a href="" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit02.html" id="next">다음 UNIT →</a></nav>
+<script>
+const W=[{"n": 1, "w": "view", "p": "[vjuː]"}, {"n": 2, "w": "place", "p": "[pleɪs]"}, {"n": 3, "w": "point", "p": "[pɔɪnt]"}, {"n": 4, "w": "hold", "p": "[hoʊld]"}, {"n": 5, "w": "certain", "p": "[ˈsɜːrtən]"}, {"n": 6, "w": "approach", "p": "[əˈproʊtʃ]"}, {"n": 7, "w": "practice", "p": "[ˈpræktəs]"}, {"n": 8, "w": "nature", "p": "[ˈneɪtʃər]"}, {"n": 9, "w": "serve", "p": "[sɜːrv]"}, {"n": 10, "w": "present", "p": "[ˈprezənt] [prɪˈzent]"}, {"n": 11, "w": "right", "p": "[raɪt]"}, {"n": 12, "w": "engage", "p": "[ɪnˈgeɪdʒ]"}, {"n": 13, "w": "performance", "p": "[pərˈfɔːrməns]"}, {"n": 14, "w": "sense", "p": "[sens]"}, {"n": 15, "w": "suggest", "p": "[səˈdʒest]"}, {"n": 16, "w": "work", "p": "[wɜːrk]"}, {"n": 17, "w": "term", "p": "[tɜːrm]"}, {"n": 18, "w": "position", "p": "[pəˈzɪʃən]"}, {"n": 19, "w": "regard", "p": "[rɪˈgɑːrd]"}, {"n": 20, "w": "turn", "p": "[tɜːrn]"}, {"n": 21, "w": "key", "p": "[kiː]"}, {"n": 22, "w": "face", "p": "[feɪs]"}, {"n": 23, "w": "field", "p": "[fiːld]"}, {"n": 24, "w": "degree", "p": "[dɪˈgriː]"}, {"n": 25, "w": "draw", "p": "[drɔː]"}, {"n": 26, "w": "reflect", "p": "[rɪˈflekt]"}, {"n": 27, "w": "form", "p": "[fɔːrm]"}, {"n": 28, "w": "mean", "p": "[miːn]"}, {"n": 29, "w": "subject", "p": "[ˈsʌbdʒɪkt]"}, {"n": 30, "w": "account", "p": "[əˈkaʊnt]"}],SEG=[[0.0, 0.972], [1.272, 2.297], [2.597, 3.548], [3.848, 4.865], [5.165, 6.239], [6.539, 7.695], [7.995, 9.151], [9.451, 10.574], [10.874, 11.946], [12.246, 14.514], [14.814, 15.798], [16.098, 17.274], [17.574, 18.794], [19.094, 20.07], [20.37, 21.555], [21.855, 22.838], [23.138, 24.107], [24.407, 25.526], [25.826, 26.903], [27.203, 28.182], [28.482, 29.383], [29.683, 30.678], [30.978, 31.998], [32.298, 33.307], [33.607, 34.602], [34.902, 36.031], [36.331, 37.34], [37.64, 38.612], [38.912, 40.067], [40.367, 41.424]];const pad=n=>String(n).padStart(4,"0");
+const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
+if(!"")document.getElementById("prev").style.visibility="hidden";
+if(!"unit02.html")document.getElementById("next").style.visibility="hidden";
+W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
+// HTML audio (plays even when the phone is on silent mode)
+try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
+const A=new Audio("unit01.mp3");A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
+function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
+function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
+async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
+  const [s,e]=SEG[i];endAt=e;onDone=done;
+  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
+  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
+  if(g===gen)watch(g)}
+function one(i){play(i,()=>mark(-1))}
+function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function next(){if(!seq)return;left--;
+  if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
+  idx++;if(idx>=W.length){stop();mark(-1);return}
+  left=+R.value;timer=setTimeout(()=>{play(idx,next);L.children[idx].scrollIntoView({block:"center",behavior:"smooth"})},900)}
+B.onclick=()=>{if(seq){stop();mark(-1);return}seq=true;idx=0;left=+R.value;B.textContent="■ 멈추기";B.classList.add("on");play(0,next);L.children[0].scrollIntoView({block:"center",behavior:"smooth"})};
+</script></body></html>

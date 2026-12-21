@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UNIT 18 발음 · 카리스영어 900</title>
+<style>
+:root{--ink:#14161a;--sub:#6b7280;--line:#e5e7eb;--bg:#f6f6f3;--acc:#2f5bd3;--hi:#e8eefb}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--acc);color:#fff;padding:22px 20px 18px}
+.brand{font-size:11px;letter-spacing:.18em;opacity:.7}
+h1{margin:6px 0 2px;font-size:26px;letter-spacing:-.01em}
+.meta{font-size:13px;opacity:.8}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 16px;display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
+.play{flex:1;height:48px;border:0;border-radius:12px;background:var(--ink);color:#fff;font-size:16px;font-weight:600}
+.play.on{background:#8a2416}
+.rep{height:48px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:14px;color:var(--ink)}
+ol{list-style:none;margin:0;padding:8px 12px 24px}
+li{display:flex;align-items:center;gap:12px;background:#fff;margin:6px 0;padding:8px 14px;min-height:54px;border-radius:12px;border:1px solid var(--line);cursor:pointer;user-select:none}
+li .n{font-size:12px;color:var(--sub);width:34px;font-variant-numeric:tabular-nums}
+li .w{flex:1;font-size:19px;font-weight:600;line-height:1.35}
+li .p{font-size:13px;font-weight:400;color:var(--sub);margin-left:0;white-space:nowrap;display:inline-block;font-family:"Segoe UI","Helvetica Neue",Arial,"Noto Sans",sans-serif}
+li .i{width:28px;height:28px;border-radius:50%;background:var(--hi);display:grid;place-items:center;color:var(--acc);font-size:12px}
+li.cur{border-color:var(--acc);background:var(--hi)}
+li.cur .i{background:var(--acc);color:#fff}
+nav{display:flex;justify-content:space-between;padding:4px 16px 36px;font-size:14px}
+nav a{color:var(--acc);text-decoration:none;font-weight:600}
+</style></head><body>
+<header><div class="brand">CHARIS ENGLISH · CRUX VOCA 3</div><h1>UNIT 18</h1><div class="meta">CRUX VOCA 3 · 0851 – 0900 · 단어를 누르면 발음이 나와요</div></header>
+<div class="bar"><button class="play" id="all">▶ 전체 듣기</button>
+<select class="rep" id="rep"><option value="1">1번씩</option><option value="2" selected>2번씩</option><option value="3">3번씩</option></select></div>
+<ol id="list"></ol>
+<nav><a href="unit17.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit19.html" id="next">다음 UNIT →</a></nav>
+<script>
+const W=[{"n": 851, "w": "inhibit", "p": "[ɪnˈhɪbət]"}, {"n": 852, "w": "asymmetry", "p": "[eɪˈsɪmətri]"}, {"n": 853, "w": "inherent", "p": "[ɪnˈhɪrənt]"}, {"n": 854, "w": "identify", "p": "[aɪˈdentəfaɪ]"}, {"n": 855, "w": "enthusiasm", "p": "[ɪnˈθuːziæzəm]"}, {"n": 856, "w": "aggregate", "p": "[ˈægrəgət]"}, {"n": 857, "w": "upcoming", "p": "[ˈʌpkʌmɪŋ]"}, {"n": 858, "w": "constitute", "p": "[ˈkɑːnstətuːt]"}, {"n": 859, "w": "customary", "p": "[ˈkʌstəmeri]"}, {"n": 860, "w": "succinct", "p": "[səkˈsɪŋkt]"}, {"n": 861, "w": "awkward", "p": "[ˈɑːkwərd]"}, {"n": 862, "w": "collaborate", "p": "[kəˈlæbəreɪt]"}, {"n": 863, "w": "speculate", "p": "[ˈspekjəleɪt]"}, {"n": 864, "w": "fragile", "p": "[ˈfrædʒəl]"}, {"n": 865, "w": "dedicate", "p": "[ˈdedəkeɪt]"}, {"n": 866, "w": "upbringing", "p": "[ˈʌpbrɪŋɪŋ]"}, {"n": 867, "w": "reflect", "p": "[rɪˈflekt]"}, {"n": 868, "w": "valid", "p": "[ˈvælɪd]"}, {"n": 869, "w": "replenish", "p": "[riˈplenɪʃ]"}, {"n": 870, "w": "tolerate", "p": "[ˈtɑːləreɪt]"}, {"n": 871, "w": "exposure", "p": "[ɪkˈspoʊʒər]"}, {"n": 872, "w": "subsidy", "p": "[ˈsʌbsɪdi]"}, {"n": 873, "w": "explicit", "p": "[ɪkˈsplɪsət]"}, {"n": 874, "w": "penetrate", "p": "[ˈpenətreɪt]"}, {"n": 875, "w": "pupil", "p": "[ˈpjuːpəl]"}, {"n": 876, "w": "dilate", "p": "[daɪˈleɪt]"}, {"n": 877, "w": "exclusion", "p": "[ɪksˈkluːʒən]"}, {"n": 878, "w": "eloquent", "p": "[ˈeləkwənt]"}, {"n": 879, "w": "associated", "p": "[əˈsoʊsieɪtɪd]"}, {"n": 880, "w": "peculiar", "p": "[pəˈkjuːljər]"}, {"n": 881, "w": "mortal", "p": "[ˈmɔːrtəl]"}, {"n": 882, "w": "misleading", "p": "[mɪˈsliːdɪŋ]"}, {"n": 883, "w": "notion", "p": "[ˈnoʊʃən]"}, {"n": 884, "w": "apparent", "p": "[əˈperənt]"}, {"n": 885, "w": "association", "p": "[əsoʊsiˈeɪʃən]"}, {"n": 886, "w": "contemplation", "p": "[kɑːntəmˈpleɪʃən]"}, {"n": 887, "w": "independent", "p": "[ɪndɪˈpendənt]"}, {"n": 888, "w": "worship", "p": "[ˈwɜːrʃəp]"}, {"n": 889, "w": "comply", "p": "[kəmˈplaɪ]"}, {"n": 890, "w": "connotation", "p": "[kɑːnəˈteɪʃən]"}, {"n": 891, "w": "portray", "p": "[pɔːrˈtreɪ]"}, {"n": 892, "w": "priority", "p": "[praɪˈɔːrəti]"}, {"n": 893, "w": "rule out", "p": "[ruːl aʊt]"}, {"n": 894, "w": "precede", "p": "[prɪˈsiːd]"}, {"n": 895, "w": "spurious", "p": "[ˈspjʊriəs]"}, {"n": 896, "w": "exploration", "p": "[ekspləˈreɪʃən]"}, {"n": 897, "w": "discourse", "p": "[ˈdɪskɔːrs]"}, {"n": 898, "w": "deduction", "p": "[dɪˈdʌkʃən]"}, {"n": 899, "w": "replicate", "p": "[ˈrepləkeɪt]"}, {"n": 900, "w": "illuminate", "p": "[ɪˈluːmɪnɪt]"}],SEG=[[0.0, 1.177], [1.477, 2.77], [3.07, 4.28], [4.58, 5.799], [6.099, 7.565], [7.865, 9.007], [9.307, 10.41], [10.71, 11.952], [12.252, 13.534], [13.834, 15.015], [15.315, 16.407], [16.707, 17.94], [18.24, 19.482], [19.782, 20.917], [21.217, 22.396], [22.696, 23.859], [24.159, 25.266], [25.566, 26.564], [26.864, 28.007], [28.307, 29.509], [29.809, 31.077], [31.377, 32.592], [32.892, 34.131], [34.431, 35.618], [35.918, 36.983], [37.283, 38.434], [38.734, 40.013], [40.313, 41.397], [41.697, 43.046], [43.346, 44.507], [44.807, 45.869], [46.169, 47.386], [47.686, 48.789], [49.089, 50.213], [50.513, 51.961], [52.261, 53.627], [53.927, 55.241], [55.541, 56.658], [56.958, 58.117], [58.417, 59.729], [60.029, 61.171], [61.471, 62.684], [62.984, 64.19], [64.49, 65.63], [65.93, 67.127], [67.427, 68.912], [69.212, 70.346], [70.646, 71.767], [72.067, 73.326], [73.626, 74.806]];const pad=n=>String(n).padStart(4,"0");
+const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
+if(!"unit17.html")document.getElementById("prev").style.visibility="hidden";
+if(!"unit19.html")document.getElementById("next").style.visibility="hidden";
+W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
+// HTML audio (plays even when the phone is on silent mode)
+try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
+const A=new Audio("unit18.mp3");A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
+function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
+function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
+async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
+  const [s,e]=SEG[i];endAt=e;onDone=done;
+  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
+  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
+  if(g===gen)watch(g)}
+function one(i){play(i,()=>mark(-1))}
+function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function next(){if(!seq)return;left--;
+  if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
+  idx++;if(idx>=W.length){stop();mark(-1);return}
+  left=+R.value;timer=setTimeout(()=>{play(idx,next);L.children[idx].scrollIntoView({block:"center",behavior:"smooth"})},900)}
+B.onclick=()=>{if(seq){stop();mark(-1);return}seq=true;idx=0;left=+R.value;B.textContent="■ 멈추기";B.classList.add("on");play(0,next);L.children[0].scrollIntoView({block:"center",behavior:"smooth"})};
+</script></body></html>

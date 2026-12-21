@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UNIT 01 발음 · 카리스영어 900</title>
+<style>
+:root{--ink:#14161a;--sub:#6b7280;--line:#e5e7eb;--bg:#f6f6f3;--acc:#2f5bd3;--hi:#e8eefb}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--acc);color:#fff;padding:22px 20px 18px}
+.brand{font-size:11px;letter-spacing:.18em;opacity:.7}
+h1{margin:6px 0 2px;font-size:26px;letter-spacing:-.01em}
+.meta{font-size:13px;opacity:.8}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 16px;display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
+.play{flex:1;height:48px;border:0;border-radius:12px;background:var(--ink);color:#fff;font-size:16px;font-weight:600}
+.play.on{background:#8a2416}
+.rep{height:48px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:14px;color:var(--ink)}
+ol{list-style:none;margin:0;padding:8px 12px 24px}
+li{display:flex;align-items:center;gap:12px;background:#fff;margin:6px 0;padding:8px 14px;min-height:54px;border-radius:12px;border:1px solid var(--line);cursor:pointer;user-select:none}
+li .n{font-size:12px;color:var(--sub);width:34px;font-variant-numeric:tabular-nums}
+li .w{flex:1;font-size:19px;font-weight:600;line-height:1.35}
+li .p{font-size:13px;font-weight:400;color:var(--sub);margin-left:0;white-space:nowrap;display:inline-block;font-family:"Segoe UI","Helvetica Neue",Arial,"Noto Sans",sans-serif}
+li .i{width:28px;height:28px;border-radius:50%;background:var(--hi);display:grid;place-items:center;color:var(--acc);font-size:12px}
+li.cur{border-color:var(--acc);background:var(--hi)}
+li.cur .i{background:var(--acc);color:#fff}
+nav{display:flex;justify-content:space-between;padding:4px 16px 36px;font-size:14px}
+nav a{color:var(--acc);text-decoration:none;font-weight:600}
+</style></head><body>
+<header><div class="brand">CHARIS ENGLISH · CRUX VOCA 3</div><h1>UNIT 01</h1><div class="meta">CRUX VOCA 3 · 0001 – 0050 · 단어를 누르면 발음이 나와요</div></header>
+<div class="bar"><button class="play" id="all">▶ 전체 듣기</button>
+<select class="rep" id="rep"><option value="1">1번씩</option><option value="2" selected>2번씩</option><option value="3">3번씩</option></select></div>
+<ol id="list"></ol>
+<nav><a href="" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit02.html" id="next">다음 UNIT →</a></nav>
+<script>
+const W=[{"n": 1, "w": "minority", "p": "[maɪˈnɔːrəti]"}, {"n": 2, "w": "suspect", "p": "[ˈsʌspekt]"}, {"n": 3, "w": "witness", "p": "[ˈwɪtnəs]"}, {"n": 4, "w": "arrest", "p": "[əˈrest]"}, {"n": 5, "w": "candidate", "p": "[ˈkændədeɪt]"}, {"n": 6, "w": "ceremony", "p": "[ˈserəmoʊni]"}, {"n": 7, "w": "partial", "p": "[ˈpɑːrʃəl]"}, {"n": 8, "w": "border", "p": "[ˈbɔːrdər]"}, {"n": 9, "w": "finite", "p": "[ˈfaɪnaɪt]"}, {"n": 10, "w": "orphan", "p": "[ˈɔːrfən]"}, {"n": 11, "w": "obstacle", "p": "[ˈɑːbstəkəl]"}, {"n": 12, "w": "property", "p": "[ˈprɑːpərti]"}, {"n": 13, "w": "disposable", "p": "[dɪˈspoʊzəbəl]"}, {"n": 14, "w": "cling", "p": "[klɪŋ]"}, {"n": 15, "w": "commonplace", "p": "[ˈkɑːmənpleɪs]"}, {"n": 16, "w": "rebellion", "p": "[rɪˈbeljən]"}, {"n": 17, "w": "immigrate", "p": "[ˈɪməgreɪt]"}, {"n": 18, "w": "ethnic", "p": "[ˈeθnɪk]"}, {"n": 19, "w": "organization", "p": "[ɔːrgənəˈzeɪʃən]"}, {"n": 20, "w": "dismantle", "p": "[dɪˈsmæntəl]"}, {"n": 21, "w": "soothe", "p": "[suːð]"}, {"n": 22, "w": "conspiracy", "p": "[kənˈspɪrəsi]"}, {"n": 23, "w": "sentence", "p": "[ˈsentəns]"}, {"n": 24, "w": "protest", "p": "[ˈproʊtest]"}, {"n": 25, "w": "compensate", "p": "[ˈkɑːmpənseɪt]"}, {"n": 26, "w": "diplomat", "p": "[ˈdɪpləmæt]"}, {"n": 27, "w": "bypass", "p": "[ˈbaɪpæs]"}, {"n": 28, "w": "democracy", "p": "[dɪˈmɑːkrəsi]"}, {"n": 29, "w": "mutual", "p": "[ˈmjuːtʃuəl]"}, {"n": 30, "w": "extinguish", "p": "[ɪkˈstɪŋgwɪʃ]"}, {"n": 31, "w": "admission", "p": "[ədˈmɪʃən]"}, {"n": 32, "w": "reputable", "p": "[ˈrepjətəbəl]"}, {"n": 33, "w": "vegetation", "p": "[vedʒəˈteɪʃən]"}, {"n": 34, "w": "transportation", "p": "[trænspərˈteɪʃən]"}, {"n": 35, "w": "compulsory", "p": "[kəmˈpʌlsəri]"}, {"n": 36, "w": "inconvenient", "p": "[ɪnkənˈviːnjənt]"}, {"n": 37, "w": "essence", "p": "[ˈesəns]"}, {"n": 38, "w": "arrangement", "p": "[əˈreɪndʒmənt]"}, {"n": 39, "w": "sprain", "p": "[spreɪn]"}, {"n": 40, "w": "courtesy", "p": "[ˈkɜːrtəsi]"}, {"n": 41, "w": "pore", "p": "[pɔːr]"}, {"n": 42, "w": "deforestation", "p": "[dɪfɔːrɪˈsteɪʃən]"}, {"n": 43, "w": "competition", "p": "[kɑːmpəˈtɪʃən]"}, {"n": 44, "w": "recollection", "p": "[rekəˈlekʃən]"}, {"n": 45, "w": "bridal", "p": "[ˈbraɪdəl]"}, {"n": 46, "w": "dubious", "p": "[ˈduːbiəs]"}, {"n": 47, "w": "comparable", "p": "[ˈkɑːmpərəbəl]"}, {"n": 48, "w": "summarize", "p": "[ˈsʌməraɪz]"}, {"n": 49, "w": "personnel", "p": "[pɜːrsəˈnel]"}, {"n": 50, "w": "efficient", "p": "[ɪˈfɪʃənt]"}],SEG=[[0.0, 1.25], [1.55, 2.769], [3.069, 4.2], [4.5, 5.56], [5.86, 7.102], [7.402, 8.573], [8.873, 9.959], [10.259, 11.359], [11.659, 12.801], [13.101, 14.161], [14.461, 15.648], [15.948, 17.069], [17.369, 18.631], [18.931, 19.927], [20.227, 21.551], [21.851, 22.985], [23.285, 24.394], [24.694, 25.723], [26.023, 27.407], [27.707, 28.948], [29.248, 30.319], [30.619, 31.993], [32.293, 33.472], [33.772, 34.964], [35.264, 36.556], [36.856, 37.999], [38.299, 39.472], [39.772, 41.085], [41.385, 42.503], [42.803, 44.095], [44.395, 45.572], [45.872, 47.129], [47.429, 48.865], [49.165, 50.733], [51.033, 52.313], [52.613, 53.99], [54.29, 55.348], [55.648, 56.88], [57.18, 58.331], [58.631, 59.793], [60.093, 61.054], [61.354, 62.91], [63.21, 64.546], [64.846, 66.14], [66.44, 67.547], [67.847, 69.011], [69.311, 70.444], [70.744, 71.982], [72.282, 73.402], [73.702, 74.835]];const pad=n=>String(n).padStart(4,"0");
+const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
+if(!"")document.getElementById("prev").style.visibility="hidden";
+if(!"unit02.html")document.getElementById("next").style.visibility="hidden";
+W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
+// HTML audio (plays even when the phone is on silent mode)
+try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
+const A=new Audio("unit01.mp3");A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
+function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
+function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
+async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
+  const [s,e]=SEG[i];endAt=e;onDone=done;
+  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
+  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
+  if(g===gen)watch(g)}
+function one(i){play(i,()=>mark(-1))}
+function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function next(){if(!seq)return;left--;
+  if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
+  idx++;if(idx>=W.length){stop();mark(-1);return}
+  left=+R.value;timer=setTimeout(()=>{play(idx,next);L.children[idx].scrollIntoView({block:"center",behavior:"smooth"})},900)}
+B.onclick=()=>{if(seq){stop();mark(-1);return}seq=true;idx=0;left=+R.value;B.textContent="■ 멈추기";B.classList.add("on");play(0,next);L.children[0].scrollIntoView({block:"center",behavior:"smooth"})};
+</script></body></html>

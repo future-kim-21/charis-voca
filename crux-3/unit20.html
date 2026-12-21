@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UNIT 20 발음 · 카리스영어 900</title>
+<style>
+:root{--ink:#14161a;--sub:#6b7280;--line:#e5e7eb;--bg:#f6f6f3;--acc:#2f5bd3;--hi:#e8eefb}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--acc);color:#fff;padding:22px 20px 18px}
+.brand{font-size:11px;letter-spacing:.18em;opacity:.7}
+h1{margin:6px 0 2px;font-size:26px;letter-spacing:-.01em}
+.meta{font-size:13px;opacity:.8}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 16px;display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
+.play{flex:1;height:48px;border:0;border-radius:12px;background:var(--ink);color:#fff;font-size:16px;font-weight:600}
+.play.on{background:#8a2416}
+.rep{height:48px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:14px;color:var(--ink)}
+ol{list-style:none;margin:0;padding:8px 12px 24px}
+li{display:flex;align-items:center;gap:12px;background:#fff;margin:6px 0;padding:8px 14px;min-height:54px;border-radius:12px;border:1px solid var(--line);cursor:pointer;user-select:none}
+li .n{font-size:12px;color:var(--sub);width:34px;font-variant-numeric:tabular-nums}
+li .w{flex:1;font-size:19px;font-weight:600;line-height:1.35}
+li .p{font-size:13px;font-weight:400;color:var(--sub);margin-left:0;white-space:nowrap;display:inline-block;font-family:"Segoe UI","Helvetica Neue",Arial,"Noto Sans",sans-serif}
+li .i{width:28px;height:28px;border-radius:50%;background:var(--hi);display:grid;place-items:center;color:var(--acc);font-size:12px}
+li.cur{border-color:var(--acc);background:var(--hi)}
+li.cur .i{background:var(--acc);color:#fff}
+nav{display:flex;justify-content:space-between;padding:4px 16px 36px;font-size:14px}
+nav a{color:var(--acc);text-decoration:none;font-weight:600}
+</style></head><body>
+<header><div class="brand">CHARIS ENGLISH · CRUX VOCA 3</div><h1>UNIT 20</h1><div class="meta">CRUX VOCA 3 · 0951 – 1000 · 단어를 누르면 발음이 나와요</div></header>
+<div class="bar"><button class="play" id="all">▶ 전체 듣기</button>
+<select class="rep" id="rep"><option value="1">1번씩</option><option value="2" selected>2번씩</option><option value="3">3번씩</option></select></div>
+<ol id="list"></ol>
+<nav><a href="unit19.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit21.html" id="next">다음 UNIT →</a></nav>
+<script>
+const W=[{"n": 951, "w": "component", "p": "[kəmˈpoʊnənt]"}, {"n": 952, "w": "perceptual", "p": "[pərˈseptʃəwəl]"}, {"n": 953, "w": "scold", "p": "[skoʊld]"}, {"n": 954, "w": "scope", "p": "[skoʊp]"}, {"n": 955, "w": "emerging", "p": "[ɪˈmɜːrdʒɪŋ]"}, {"n": 956, "w": "saturation", "p": "[sætʃəˈreɪʃən]"}, {"n": 957, "w": "profile", "p": "[ˈproʊfaɪl]"}, {"n": 958, "w": "nullify", "p": "[ˈnʌləfaɪ]"}, {"n": 959, "w": "relevant", "p": "[ˈreləvənt]"}, {"n": 960, "w": "minimal", "p": "[ˈmɪnəməl]"}, {"n": 961, "w": "coriander", "p": "[kɔːriˈændər]"}, {"n": 962, "w": "hypocrisy", "p": "[hɪˈpɑːkrəsi]"}, {"n": 963, "w": "forfeit", "p": "[ˈfɔːrfɪt]"}, {"n": 964, "w": "allegedly", "p": "[əˈledʒədli]"}, {"n": 965, "w": "obesity", "p": "[oʊˈbiːsəti]"}, {"n": 966, "w": "domestication", "p": "[dəmestəˈkeɪʃən]"}, {"n": 967, "w": "reduction", "p": "[rəˈdʌkʃən]"}, {"n": 968, "w": "cellular", "p": "[ˈseljələr]"}, {"n": 969, "w": "ancestor", "p": "[ˈænsestər]"}, {"n": 970, "w": "adoption", "p": "[əˈdɑːpʃən]"}, {"n": 971, "w": "terrain", "p": "[təˈreɪn]"}, {"n": 972, "w": "haughty", "p": "[ˈhɔːti]"}, {"n": 973, "w": "domesticated", "p": "[dəˈmestəkeɪtəd]"}, {"n": 974, "w": "diffuse", "p": "[dɪˈfjuːs]"}, {"n": 975, "w": "establish", "p": "[ɪˈstæblɪʃ]"}, {"n": 976, "w": "shrink", "p": "[ʃrɪŋk]"}, {"n": 977, "w": "fundamental", "p": "[fʌndəˈmentəl]"}, {"n": 978, "w": "conduct", "p": "[kənˈdʌkt]"}, {"n": 979, "w": "combustion", "p": "[kəmˈbʌstʃən]"}, {"n": 980, "w": "intuitive", "p": "[ɪnˈtuːətɪv]"}, {"n": 981, "w": "ambivalent", "p": "[əmˈbɪvələnt]"}, {"n": 982, "w": "rhetoric", "p": "[ˈretərɪk]"}, {"n": 983, "w": "kinship", "p": "[ˈkɪnʃɪp]"}, {"n": 984, "w": "progress", "p": "[ˈprɑːgres]"}, {"n": 985, "w": "fluctuate", "p": "[ˈflʌktʃəweɪt]"}, {"n": 986, "w": "vital", "p": "[ˈvaɪtəl]"}, {"n": 987, "w": "perplexed", "p": "[pərˈplekst]"}, {"n": 988, "w": "destination", "p": "[destəˈneɪʃən]"}, {"n": 989, "w": "aspire", "p": "[əˈspaɪr]"}, {"n": 990, "w": "anguish", "p": "[ˈæŋgwɪʃ]"}, {"n": 991, "w": "prodigy", "p": "[ˈprɑːdədʒi]"}, {"n": 992, "w": "commercial", "p": "[kəˈmɜːrʃəl]"}, {"n": 993, "w": "catalyst", "p": "[ˈkætələst]"}, {"n": 994, "w": "surmount", "p": "[sərˈmaʊnt]"}, {"n": 995, "w": "fraction", "p": "[ˈfrækʃən]"}, {"n": 996, "w": "emergence", "p": "[ɪˈmɜːrdʒəns]"}, {"n": 997, "w": "modify", "p": "[ˈmɑːdəfaɪ]"}, {"n": 998, "w": "discipline", "p": "[ˈdɪsəplən]"}, {"n": 999, "w": "innocence", "p": "[ˈɪnəsəns]"}, {"n": 1000, "w": "impending", "p": "[ɪmˈpendɪŋ]"}],SEG=[[0.0, 1.197], [1.497, 2.759], [3.059, 4.191], [4.491, 5.559], [5.859, 7.043], [7.343, 8.771], [9.071, 10.255], [10.555, 11.742], [12.042, 13.163], [13.463, 14.477], [14.777, 16.055], [16.355, 17.77], [18.07, 19.229], [19.529, 20.736], [21.036, 22.266], [22.566, 24.021], [24.321, 25.472], [25.772, 26.925], [27.225, 28.517], [28.817, 30.011], [30.311, 31.403], [31.703, 32.744], [33.044, 34.402], [34.702, 35.878], [36.178, 37.384], [37.684, 38.743], [39.043, 40.387], [40.687, 41.787], [42.087, 43.298], [43.598, 44.908], [45.208, 46.454], [46.754, 47.844], [48.144, 49.249], [49.549, 50.746], [51.046, 52.293], [52.593, 53.69], [53.99, 55.143], [55.443, 56.797], [57.097, 58.224], [58.524, 59.594], [59.894, 61.058], [61.358, 62.497], [62.797, 63.996], [64.296, 65.41], [65.71, 66.875], [67.175, 68.407], [68.707, 69.916], [70.216, 71.416], [71.716, 72.85], [73.15, 74.339]];const pad=n=>String(n).padStart(4,"0");
+const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
+if(!"unit19.html")document.getElementById("prev").style.visibility="hidden";
+if(!"unit21.html")document.getElementById("next").style.visibility="hidden";
+W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
+// HTML audio (plays even when the phone is on silent mode)
+try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
+const A=new Audio("unit20.mp3");A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
+function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
+function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
+async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
+  const [s,e]=SEG[i];endAt=e;onDone=done;
+  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
+  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
+  if(g===gen)watch(g)}
+function one(i){play(i,()=>mark(-1))}
+function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function next(){if(!seq)return;left--;
+  if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
+  idx++;if(idx>=W.length){stop();mark(-1);return}
+  left=+R.value;timer=setTimeout(()=>{play(idx,next);L.children[idx].scrollIntoView({block:"center",behavior:"smooth"})},900)}
+B.onclick=()=>{if(seq){stop();mark(-1);return}seq=true;idx=0;left=+R.value;B.textContent="■ 멈추기";B.classList.add("on");play(0,next);L.children[0].scrollIntoView({block:"center",behavior:"smooth"})};
+</script></body></html>
