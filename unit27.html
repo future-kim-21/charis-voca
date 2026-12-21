@@ -15,9 +15,10 @@ h1{margin:6px 0 2px;font-size:26px;letter-spacing:-.01em}
 .play.on{background:#8a2416}
 .rep{height:48px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:14px;color:var(--ink)}
 ol{list-style:none;margin:0;padding:8px 12px 24px}
-li{display:flex;align-items:center;gap:12px;background:#fff;margin:6px 0;padding:0 14px;height:54px;border-radius:12px;border:1px solid var(--line);cursor:pointer;user-select:none}
+li{display:flex;align-items:center;gap:12px;background:#fff;margin:6px 0;padding:8px 14px;min-height:54px;border-radius:12px;border:1px solid var(--line);cursor:pointer;user-select:none}
 li .n{font-size:12px;color:var(--sub);width:34px;font-variant-numeric:tabular-nums}
-li .w{flex:1;font-size:19px;font-weight:600}
+li .w{flex:1;font-size:19px;font-weight:600;line-height:1.35}
+li .p{font-size:13px;font-weight:400;color:var(--sub);margin-left:0;white-space:nowrap;display:inline-block;font-family:"Segoe UI","Helvetica Neue",Arial,"Noto Sans",sans-serif}
 li .i{width:28px;height:28px;border-radius:50%;background:var(--hi);display:grid;place-items:center;color:var(--acc);font-size:12px}
 li.cur{border-color:var(--acc);background:var(--hi)}
 li.cur .i{background:var(--acc);color:#fff}
@@ -30,25 +31,28 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit26.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit28.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 781, "w": "literal"}, {"n": 782, "w": "figurative"}, {"n": 783, "w": "mandatory"}, {"n": 784, "w": "discretionary"}, {"n": 785, "w": "superior"}, {"n": 786, "w": "inferior"}, {"n": 787, "w": "advanced"}, {"n": 788, "w": "primitive"}, {"n": 789, "w": "mature"}, {"n": 790, "w": "immature"}, {"n": 791, "w": "conscious"}, {"n": 792, "w": "automatic"}, {"n": 793, "w": "deliberate"}, {"n": 794, "w": "accidental"}, {"n": 795, "w": "predictable"}, {"n": 796, "w": "random"}, {"n": 797, "w": "orderly"}, {"n": 798, "w": "chaotic"}, {"n": 799, "w": "systematic"}, {"n": 800, "w": "arbitrary"}, {"n": 801, "w": "optimistic"}, {"n": 802, "w": "pessimistic"}, {"n": 803, "w": "legitimate"}, {"n": 804, "w": "illegitimate"}, {"n": 805, "w": "altruistic"}, {"n": 806, "w": "egocentric"}, {"n": 807, "w": "impartial"}, {"n": 808, "w": "biased"}, {"n": 809, "w": "plausible"}, {"n": 810, "w": "implausible"}],SEG=[[0.0, 1.042], [1.342, 2.582], [2.882, 4.24], [4.54, 5.909], [6.209, 7.498], [7.798, 9.011], [9.311, 10.434], [10.734, 11.868], [12.168, 13.292], [13.592, 14.789], [15.089, 16.223], [16.523, 17.713], [18.013, 19.161], [19.461, 20.748], [21.048, 22.223], [22.523, 23.596], [23.896, 24.922], [25.222, 26.354], [26.654, 27.97], [28.27, 29.56], [29.86, 31.186], [31.486, 32.788], [33.088, 34.324], [34.624, 35.934], [36.233, 37.572], [37.872, 39.258], [39.558, 40.794], [41.094, 42.194], [42.494, 43.626], [43.926, 45.261]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 781, "w": "literal", "p": "[ˈlɪtərəl]"}, {"n": 782, "w": "figurative", "p": "[ˈfɪgjərətɪv]"}, {"n": 783, "w": "mandatory", "p": "[ˈmændətɔːri]"}, {"n": 784, "w": "discretionary", "p": "[dɪˈskreʃəneri]"}, {"n": 785, "w": "superior", "p": "[suˈpɪriər]"}, {"n": 786, "w": "inferior", "p": "[ɪnˈfɪriər]"}, {"n": 787, "w": "advanced", "p": "[ədˈvænst]"}, {"n": 788, "w": "primitive", "p": "[ˈprɪmətɪv]"}, {"n": 789, "w": "mature", "p": "[məˈtʃʊr]"}, {"n": 790, "w": "immature", "p": "[ɪmətˈjʊr]"}, {"n": 791, "w": "conscious", "p": "[ˈkɑːnʃəs]"}, {"n": 792, "w": "automatic", "p": "[ɔːtəˈmætɪk]"}, {"n": 793, "w": "deliberate", "p": "[dɪˈlɪbərət]"}, {"n": 794, "w": "accidental", "p": "[æksəˈdentəl]"}, {"n": 795, "w": "predictable", "p": "[prɪˈdɪktəbəl]"}, {"n": 796, "w": "random", "p": "[ˈrændəm]"}, {"n": 797, "w": "orderly", "p": "[ˈɔːrdərli]"}, {"n": 798, "w": "chaotic", "p": "[keɪˈɑːtɪk]"}, {"n": 799, "w": "systematic", "p": "[sɪstəˈmætɪk]"}, {"n": 800, "w": "arbitrary", "p": "[ˈɑːrbətreri]"}, {"n": 801, "w": "optimistic", "p": "[ɑːptəˈmɪstɪk]"}, {"n": 802, "w": "pessimistic", "p": "[pesəˈmɪstɪk]"}, {"n": 803, "w": "legitimate", "p": "[ləˈdʒɪtəmət]"}, {"n": 804, "w": "illegitimate", "p": "[ɪlɪˈdʒɪtəmɪt]"}, {"n": 805, "w": "altruistic", "p": "[ɔːltruˈɪstɪk]"}, {"n": 806, "w": "egocentric", "p": "[iːgoʊˈsentrɪk]"}, {"n": 807, "w": "impartial", "p": "[ɪmˈpɑːrʃəl]"}, {"n": 808, "w": "biased", "p": "[ˈbaɪəst]"}, {"n": 809, "w": "plausible", "p": "[ˈplɔːzəbəl]"}, {"n": 810, "w": "implausible", "p": "[ɪmˈplɔːzəbəl]"}],SEG=[[0.0, 1.042], [1.342, 2.582], [2.882, 4.24], [4.54, 5.909], [6.209, 7.498], [7.798, 9.011], [9.311, 10.434], [10.734, 11.868], [12.168, 13.292], [13.592, 14.789], [15.089, 16.223], [16.523, 17.713], [18.013, 19.161], [19.461, 20.748], [21.048, 22.223], [22.523, 23.596], [23.896, 24.922], [25.222, 26.354], [26.654, 27.97], [28.27, 29.56], [29.86, 31.186], [31.486, 32.788], [33.088, 34.324], [34.624, 35.934], [36.233, 37.572], [37.872, 39.258], [39.558, 40.794], [41.094, 42.194], [42.494, 43.626], [43.926, 45.261]];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit26.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit28.html")document.getElementById("next").style.visibility="hidden";
-W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}</span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-const AC=window.AudioContext||window.webkitAudioContext;let ctx=null,buf=null,src=null,seq=false,idx=0,left=0,timer=null,gen=0;
-const raw=fetch("unit27.mp3").then(r=>r.arrayBuffer());
-async function ready(){if(!ctx)ctx=new AC();if(ctx.state!=="running")await ctx.resume();
-  if(!buf){B.disabled=true;const t=B.textContent;B.textContent="불러오는 중…";const ab=(await raw).slice(0);
-  buf=await new Promise((ok,no)=>ctx.decodeAudioData(ab,ok,no));B.disabled=false;B.textContent=t}}
+W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
+// HTML audio (plays even when the phone is on silent mode)
+try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
+const A=new Audio("unit27.mp3");A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function play(i,done){if(src){src.onended=null;try{src.stop()}catch(e){}}
-  const g=++gen;src=ctx.createBufferSource();src.buffer=buf;src.connect(ctx.destination);
-  src.onended=()=>{if(g===gen)done()};const [a,b]=SEG[i];src.start(0,a,b-a);mark(i)}
-async function one(i){await ready();play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);if(src){src.onended=null;try{src.stop()}catch(e){}}B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
+function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
+async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
+  const [s,e]=SEG[i];endAt=e;onDone=done;
+  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
+  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
+  if(g===gen)watch(g)}
+function one(i){play(i,()=>mark(-1))}
+function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}
   left=+R.value;timer=setTimeout(()=>{play(idx,next);L.children[idx].scrollIntoView({block:"center",behavior:"smooth"})},900)}
-B.onclick=async()=>{if(seq){stop();mark(-1);return}await ready();seq=true;idx=0;left=+R.value;B.textContent="■ 멈추기";B.classList.add("on");play(0,next);L.children[0].scrollIntoView({block:"center",behavior:"smooth"})};
+B.onclick=()=>{if(seq){stop();mark(-1);return}seq=true;idx=0;left=+R.value;B.textContent="■ 멈추기";B.classList.add("on");play(0,next);L.children[0].scrollIntoView({block:"center",behavior:"smooth"})};
 </script></body></html>

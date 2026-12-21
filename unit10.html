@@ -15,9 +15,10 @@ h1{margin:6px 0 2px;font-size:26px;letter-spacing:-.01em}
 .play.on{background:#8a2416}
 .rep{height:48px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:14px;color:var(--ink)}
 ol{list-style:none;margin:0;padding:8px 12px 24px}
-li{display:flex;align-items:center;gap:12px;background:#fff;margin:6px 0;padding:0 14px;height:54px;border-radius:12px;border:1px solid var(--line);cursor:pointer;user-select:none}
+li{display:flex;align-items:center;gap:12px;background:#fff;margin:6px 0;padding:8px 14px;min-height:54px;border-radius:12px;border:1px solid var(--line);cursor:pointer;user-select:none}
 li .n{font-size:12px;color:var(--sub);width:34px;font-variant-numeric:tabular-nums}
-li .w{flex:1;font-size:19px;font-weight:600}
+li .w{flex:1;font-size:19px;font-weight:600;line-height:1.35}
+li .p{font-size:13px;font-weight:400;color:var(--sub);margin-left:0;white-space:nowrap;display:inline-block;font-family:"Segoe UI","Helvetica Neue",Arial,"Noto Sans",sans-serif}
 li .i{width:28px;height:28px;border-radius:50%;background:var(--hi);display:grid;place-items:center;color:var(--acc);font-size:12px}
 li.cur{border-color:var(--acc);background:var(--hi)}
 li.cur .i{background:var(--acc);color:#fff}
@@ -30,25 +31,28 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit09.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit11.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 271, "w": "compose"}, {"n": 272, "w": "compound"}, {"n": 273, "w": "condition"}, {"n": 274, "w": "confidence"}, {"n": 275, "w": "exhaust"}, {"n": 276, "w": "feed"}, {"n": 277, "w": "firm"}, {"n": 278, "w": "gift"}, {"n": 279, "w": "govern"}, {"n": 280, "w": "head"}, {"n": 281, "w": "lift"}, {"n": 282, "w": "manage"}, {"n": 283, "w": "relate"}, {"n": 284, "w": "render"}, {"n": 285, "w": "resolution"}, {"n": 286, "w": "spare"}, {"n": 287, "w": "spring"}, {"n": 288, "w": "stake"}, {"n": 289, "w": "sum"}, {"n": 290, "w": "trial"}, {"n": 291, "w": "uniform"}, {"n": 292, "w": "vehicle"}, {"n": 293, "w": "weigh"}, {"n": 294, "w": "edge"}, {"n": 295, "w": "entertain"}, {"n": 296, "w": "discount"}, {"n": 297, "w": "contract"}, {"n": 298, "w": "apparent"}, {"n": 299, "w": "cause"}, {"n": 300, "w": "delicate"}],SEG=[[0.0, 1.231], [1.531, 4.202], [4.502, 5.686], [5.986, 7.197], [7.497, 8.665], [8.965, 9.981], [10.281, 11.29], [11.59, 12.597], [12.897, 13.953], [14.253, 15.186], [15.486, 16.494], [16.794, 17.855], [18.155, 19.192], [19.492, 20.542], [20.842, 22.155], [22.455, 23.501], [23.801, 24.895], [25.195, 26.207], [26.507, 27.439], [27.739, 28.77], [29.07, 30.282], [30.582, 31.674], [31.974, 32.919], [33.219, 34.185], [34.485, 35.669], [35.969, 38.457], [38.757, 41.335], [41.635, 42.741], [43.041, 44.05], [44.35, 45.498]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 271, "w": "compose", "p": "[kəmˈpoʊz]"}, {"n": 272, "w": "compound", "p": "[ˈkɑːmpaʊnd] [kəmˈpaʊnd]"}, {"n": 273, "w": "condition", "p": "[kənˈdɪʃən]"}, {"n": 274, "w": "confidence", "p": "[ˈkɑːnfədəns]"}, {"n": 275, "w": "exhaust", "p": "[ɪgˈzɔːst]"}, {"n": 276, "w": "feed", "p": "[fiːd]"}, {"n": 277, "w": "firm", "p": "[fɜːrm]"}, {"n": 278, "w": "gift", "p": "[gɪft]"}, {"n": 279, "w": "govern", "p": "[ˈgʌvərn]"}, {"n": 280, "w": "head", "p": "[hed]"}, {"n": 281, "w": "lift", "p": "[lɪft]"}, {"n": 282, "w": "manage", "p": "[ˈmænədʒ]"}, {"n": 283, "w": "relate", "p": "[rɪˈleɪt]"}, {"n": 284, "w": "render", "p": "[ˈrendər]"}, {"n": 285, "w": "resolution", "p": "[rezəˈluːʃən]"}, {"n": 286, "w": "spare", "p": "[sper]"}, {"n": 287, "w": "spring", "p": "[sprɪŋ]"}, {"n": 288, "w": "stake", "p": "[steɪk]"}, {"n": 289, "w": "sum", "p": "[sʌm]"}, {"n": 290, "w": "trial", "p": "[ˈtraɪəl]"}, {"n": 291, "w": "uniform", "p": "[ˈjuːnəfɔːrm]"}, {"n": 292, "w": "vehicle", "p": "[ˈviːhɪkəl]"}, {"n": 293, "w": "weigh", "p": "[weɪ]"}, {"n": 294, "w": "edge", "p": "[edʒ]"}, {"n": 295, "w": "entertain", "p": "[entərˈteɪn]"}, {"n": 296, "w": "discount", "p": "[ˈdɪskaʊnt] [dɪsˈkaʊnt]"}, {"n": 297, "w": "contract", "p": "[ˈkɑːntrækt] [kənˈtrækt]"}, {"n": 298, "w": "apparent", "p": "[əˈperənt]"}, {"n": 299, "w": "cause", "p": "[kɑːz]"}, {"n": 300, "w": "delicate", "p": "[ˈdeləkət]"}],SEG=[[0.0, 1.231], [1.531, 4.202], [4.502, 5.686], [5.986, 7.197], [7.497, 8.665], [8.965, 9.981], [10.281, 11.29], [11.59, 12.597], [12.897, 13.953], [14.253, 15.186], [15.486, 16.494], [16.794, 17.855], [18.155, 19.192], [19.492, 20.542], [20.842, 22.155], [22.455, 23.501], [23.801, 24.895], [25.195, 26.207], [26.507, 27.439], [27.739, 28.77], [29.07, 30.282], [30.582, 31.674], [31.974, 32.919], [33.219, 34.185], [34.485, 35.669], [35.969, 38.457], [38.757, 41.335], [41.635, 42.741], [43.041, 44.05], [44.35, 45.498]];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit09.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit11.html")document.getElementById("next").style.visibility="hidden";
-W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}</span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-const AC=window.AudioContext||window.webkitAudioContext;let ctx=null,buf=null,src=null,seq=false,idx=0,left=0,timer=null,gen=0;
-const raw=fetch("unit10.mp3").then(r=>r.arrayBuffer());
-async function ready(){if(!ctx)ctx=new AC();if(ctx.state!=="running")await ctx.resume();
-  if(!buf){B.disabled=true;const t=B.textContent;B.textContent="불러오는 중…";const ab=(await raw).slice(0);
-  buf=await new Promise((ok,no)=>ctx.decodeAudioData(ab,ok,no));B.disabled=false;B.textContent=t}}
+W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
+// HTML audio (plays even when the phone is on silent mode)
+try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
+const A=new Audio("unit10.mp3");A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function play(i,done){if(src){src.onended=null;try{src.stop()}catch(e){}}
-  const g=++gen;src=ctx.createBufferSource();src.buffer=buf;src.connect(ctx.destination);
-  src.onended=()=>{if(g===gen)done()};const [a,b]=SEG[i];src.start(0,a,b-a);mark(i)}
-async function one(i){await ready();play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);if(src){src.onended=null;try{src.stop()}catch(e){}}B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
+function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
+async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
+  const [s,e]=SEG[i];endAt=e;onDone=done;
+  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
+  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
+  if(g===gen)watch(g)}
+function one(i){play(i,()=>mark(-1))}
+function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}
   left=+R.value;timer=setTimeout(()=>{play(idx,next);L.children[idx].scrollIntoView({block:"center",behavior:"smooth"})},900)}
-B.onclick=async()=>{if(seq){stop();mark(-1);return}await ready();seq=true;idx=0;left=+R.value;B.textContent="■ 멈추기";B.classList.add("on");play(0,next);L.children[0].scrollIntoView({block:"center",behavior:"smooth"})};
+B.onclick=()=>{if(seq){stop();mark(-1);return}seq=true;idx=0;left=+R.value;B.textContent="■ 멈추기";B.classList.add("on");play(0,next);L.children[0].scrollIntoView({block:"center",behavior:"smooth"})};
 </script></body></html>
