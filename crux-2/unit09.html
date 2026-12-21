@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit08.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit10.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 321, "w": "sacrifice", "p": "[ˈsækrəfaɪs]"}, {"n": 322, "w": "fossil", "p": "[ˈfɑːsəl]"}, {"n": 323, "w": "acid", "p": "[ˈæsəd]"}, {"n": 324, "w": "compliance", "p": "[kəmˈplaɪəns]"}, {"n": 325, "w": "exhaust", "p": "[ɪgˈzɔːst]"}, {"n": 326, "w": "shelter", "p": "[ˈʃeltər]"}, {"n": 327, "w": "poisonous", "p": "[ˈpɔɪzənəs]"}, {"n": 328, "w": "shortage", "p": "[ˈʃɔːrtədʒ]"}, {"n": 329, "w": "endangered", "p": "[ɪnˈdeɪndʒərd]"}, {"n": 330, "w": "leak", "p": "[liːk]"}, {"n": 331, "w": "possess", "p": "[pəˈzes]"}, {"n": 332, "w": "construction", "p": "[kənˈstrʌkʃən]"}, {"n": 333, "w": "analyze", "p": "[ˈænəlaɪz]"}, {"n": 334, "w": "regulate", "p": "[ˈregjəleɪt]"}, {"n": 335, "w": "philosopher", "p": "[fəˈlɑːsəfər]"}, {"n": 336, "w": "adjust", "p": "[əˈdʒʌst]"}, {"n": 337, "w": "decline", "p": "[dɪˈklaɪn]"}, {"n": 338, "w": "thorough", "p": "[ˈθɜːroʊ]"}, {"n": 339, "w": "severely", "p": "[səˈvɪrli]"}, {"n": 340, "w": "impose", "p": "[ɪmˈpoʊz]"}, {"n": 341, "w": "mine", "p": "[maɪn]"}, {"n": 342, "w": "strategy", "p": "[ˈstrætədʒi]"}, {"n": 343, "w": "generate", "p": "[ˈdʒenəreɪt]"}, {"n": 344, "w": "nuclear", "p": "[ˈnuːkliər]"}, {"n": 345, "w": "failure", "p": "[ˈfeɪljər]"}, {"n": 346, "w": "civic", "p": "[ˈsɪvɪk]"}, {"n": 347, "w": "university", "p": "[juːnəˈvɜːrsəti]"}, {"n": 348, "w": "elementary", "p": "[eləˈmentri]"}, {"n": 349, "w": "explicit", "p": "[ɪkˈsplɪsət]"}, {"n": 350, "w": "personal", "p": "[ˈpɜːrsɪnəl]"}, {"n": 351, "w": "consider", "p": "[kənˈsɪdər]"}, {"n": 352, "w": "manuscript", "p": "[ˈmænjəskrɪpt]"}, {"n": 353, "w": "intend", "p": "[ɪnˈtend]"}, {"n": 354, "w": "auditorium", "p": "[ɔːdəˈtɔːriəm]"}, {"n": 355, "w": "assignment", "p": "[əˈsaɪnmənt]"}, {"n": 356, "w": "experiment", "p": "[ɪkˈsperəmənt]"}, {"n": 357, "w": "apparent", "p": "[əˈperənt]"}, {"n": 358, "w": "chemical", "p": "[ˈkeməkəl]"}, {"n": 359, "w": "measure", "p": "[ˈmeʒər]"}, {"n": 360, "w": "inspect", "p": "[ɪnˈspekt]"}],SEG=[[0.0, 1.295], [1.595, 2.712], [3.012, 4.064], [4.364, 5.602], [5.902, 7.033], [7.333, 8.479], [8.779, 9.93], [10.23, 11.33], [11.63, 12.891], [13.191, 14.164], [14.464, 15.533], [15.833, 17.13], [17.43, 18.613], [18.913, 20.11], [20.41, 21.721], [22.021, 23.123], [23.423, 24.566], [24.866, 25.935], [26.235, 27.432], [27.732, 28.915], [29.215, 30.222], [30.522, 31.799], [32.099, 33.311], [33.611, 34.748], [35.048, 36.165], [36.465, 37.534], [37.834, 39.19], [39.49, 40.735], [41.035, 42.274], [42.574, 43.694], [43.994, 45.136], [45.436, 46.773], [47.073, 48.19], [48.49, 49.775], [50.075, 51.269], [51.569, 52.823], [53.123, 54.246], [54.546, 55.642], [55.942, 56.991], [57.291, 58.435]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 321, "w": "sacrifice", "p": "[ˈsækrəfaɪs]"}, {"n": 322, "w": "fossil", "p": "[ˈfɑːsəl]"}, {"n": 323, "w": "acid", "p": "[ˈæsəd]"}, {"n": 324, "w": "compliance", "p": "[kəmˈplaɪəns]"}, {"n": 325, "w": "exhaust", "p": "[ɪgˈzɔːst]"}, {"n": 326, "w": "shelter", "p": "[ˈʃeltər]"}, {"n": 327, "w": "poisonous", "p": "[ˈpɔɪzənəs]"}, {"n": 328, "w": "shortage", "p": "[ˈʃɔːrtədʒ]"}, {"n": 329, "w": "endangered", "p": "[ɪnˈdeɪndʒərd]"}, {"n": 330, "w": "leak", "p": "[liːk]"}, {"n": 331, "w": "possess", "p": "[pəˈzes]"}, {"n": 332, "w": "construction", "p": "[kənˈstrʌkʃən]"}, {"n": 333, "w": "analyze", "p": "[ˈænəlaɪz]"}, {"n": 334, "w": "regulate", "p": "[ˈregjəleɪt]"}, {"n": 335, "w": "philosopher", "p": "[fəˈlɑːsəfər]"}, {"n": 336, "w": "adjust", "p": "[əˈdʒʌst]"}, {"n": 337, "w": "decline", "p": "[dɪˈklaɪn]"}, {"n": 338, "w": "thorough", "p": "[ˈθɜːroʊ]"}, {"n": 339, "w": "severely", "p": "[səˈvɪrli]"}, {"n": 340, "w": "impose", "p": "[ɪmˈpoʊz]"}, {"n": 341, "w": "mine", "p": "[maɪn]"}, {"n": 342, "w": "strategy", "p": "[ˈstrætədʒi]"}, {"n": 343, "w": "generate", "p": "[ˈdʒenəreɪt]"}, {"n": 344, "w": "nuclear", "p": "[ˈnuːkliər]"}, {"n": 345, "w": "failure", "p": "[ˈfeɪljər]"}, {"n": 346, "w": "civic", "p": "[ˈsɪvɪk]"}, {"n": 347, "w": "university", "p": "[juːnəˈvɜːrsəti]"}, {"n": 348, "w": "elementary", "p": "[eləˈmentri]"}, {"n": 349, "w": "explicit", "p": "[ɪkˈsplɪsət]"}, {"n": 350, "w": "personal", "p": "[ˈpɜːrsɪnəl]"}, {"n": 351, "w": "consider", "p": "[kənˈsɪdər]"}, {"n": 352, "w": "manuscript", "p": "[ˈmænjəskrɪpt]"}, {"n": 353, "w": "intend", "p": "[ɪnˈtend]"}, {"n": 354, "w": "auditorium", "p": "[ɔːdəˈtɔːriəm]"}, {"n": 355, "w": "assignment", "p": "[əˈsaɪnmənt]"}, {"n": 356, "w": "experiment", "p": "[ɪkˈsperəmənt]"}, {"n": 357, "w": "apparent", "p": "[əˈperənt]"}, {"n": 358, "w": "chemical", "p": "[ˈkeməkəl]"}, {"n": 359, "w": "measure", "p": "[ˈmeʒər]"}, {"n": 360, "w": "inspect", "p": "[ɪnˈspekt]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit08.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit10.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit09.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

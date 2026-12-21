@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit28.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit30.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 841, "w": "activity", "p": "[əkˈtɪvəti]"}, {"n": 842, "w": "container", "p": "[kənˈteɪnər]"}, {"n": 843, "w": "bring", "p": "[brɪŋ]"}, {"n": 844, "w": "receipt", "p": "[rɪˈsiːt]"}, {"n": 845, "w": "straw", "p": "[strɔː]"}, {"n": 846, "w": "environmental", "p": "[ɪnvaɪrənˈmentəl]"}, {"n": 847, "w": "protect", "p": "[prəˈtekt]"}, {"n": 848, "w": "resource", "p": "[ˈriːsɔːrs]"}, {"n": 849, "w": "useful", "p": "[ˈjuːsfəl]"}, {"n": 850, "w": "nervous", "p": "[ˈnɜːrvəs]"}, {"n": 851, "w": "photographer", "p": "[fəˈtɑːgrəfər]"}, {"n": 852, "w": "create", "p": "[kriˈeɪt]"}, {"n": 853, "w": "location", "p": "[loʊˈkeɪʃən]"}, {"n": 854, "w": "shoot", "p": "[ʃuːt]"}, {"n": 855, "w": "challenge", "p": "[ˈtʃæləndʒ]"}, {"n": 856, "w": "capture", "p": "[ˈkæptʃər]"}, {"n": 857, "w": "moment", "p": "[ˈmoʊmənt]"}, {"n": 858, "w": "wrangler", "p": "[ˈræŋglər]"}, {"n": 859, "w": "editor", "p": "[ˈedətər]"}, {"n": 860, "w": "scene", "p": "[siːn]"}, {"n": 861, "w": "delete", "p": "[dɪˈliːt]"}, {"n": 862, "w": "skill", "p": "[skɪl]"}, {"n": 863, "w": "effect", "p": "[ɪˈfekt]"}, {"n": 864, "w": "return", "p": "[rɪˈtɜːrn]"}, {"n": 865, "w": "curious", "p": "[ˈkjʊriəs]"}, {"n": 866, "w": "planet", "p": "[ˈplænət]"}, {"n": 867, "w": "shelf", "p": "[ʃelf]"}, {"n": 868, "w": "wizard", "p": "[ˈwɪzərd]"}, {"n": 869, "w": "opinion", "p": "[əˈpɪnjən]"}, {"n": 870, "w": "emotion", "p": "[ɪˈmoʊʃən]"}],SEG=[[0.0, 1.223], [1.523, 2.682], [2.982, 3.985], [4.285, 5.375], [5.675, 6.705], [7.005, 8.442], [8.742, 9.842], [10.142, 11.284], [11.584, 12.727], [13.027, 14.125], [14.425, 15.822], [16.122, 17.202], [17.502, 18.8], [19.1, 20.104], [20.404, 21.519], [21.819, 22.944], [23.244, 24.321], [24.621, 25.692], [25.992, 27.012], [27.312, 28.317], [28.617, 29.668], [29.968, 30.994], [31.294, 32.353], [32.653, 33.766], [34.066, 35.208], [35.508, 36.571], [36.871, 37.887], [38.187, 39.246], [39.546, 40.647], [40.947, 42.073]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 841, "w": "activity", "p": "[əkˈtɪvəti]"}, {"n": 842, "w": "container", "p": "[kənˈteɪnər]"}, {"n": 843, "w": "bring", "p": "[brɪŋ]"}, {"n": 844, "w": "receipt", "p": "[rɪˈsiːt]"}, {"n": 845, "w": "straw", "p": "[strɔː]"}, {"n": 846, "w": "environmental", "p": "[ɪnvaɪrənˈmentəl]"}, {"n": 847, "w": "protect", "p": "[prəˈtekt]"}, {"n": 848, "w": "resource", "p": "[ˈriːsɔːrs]"}, {"n": 849, "w": "useful", "p": "[ˈjuːsfəl]"}, {"n": 850, "w": "nervous", "p": "[ˈnɜːrvəs]"}, {"n": 851, "w": "photographer", "p": "[fəˈtɑːgrəfər]"}, {"n": 852, "w": "create", "p": "[kriˈeɪt]"}, {"n": 853, "w": "location", "p": "[loʊˈkeɪʃən]"}, {"n": 854, "w": "shoot", "p": "[ʃuːt]"}, {"n": 855, "w": "challenge", "p": "[ˈtʃæləndʒ]"}, {"n": 856, "w": "capture", "p": "[ˈkæptʃər]"}, {"n": 857, "w": "moment", "p": "[ˈmoʊmənt]"}, {"n": 858, "w": "wrangler", "p": "[ˈræŋglər]"}, {"n": 859, "w": "editor", "p": "[ˈedətər]"}, {"n": 860, "w": "scene", "p": "[siːn]"}, {"n": 861, "w": "delete", "p": "[dɪˈliːt]"}, {"n": 862, "w": "skill", "p": "[skɪl]"}, {"n": 863, "w": "effect", "p": "[ɪˈfekt]"}, {"n": 864, "w": "return", "p": "[rɪˈtɜːrn]"}, {"n": 865, "w": "curious", "p": "[ˈkjʊriəs]"}, {"n": 866, "w": "planet", "p": "[ˈplænət]"}, {"n": 867, "w": "shelf", "p": "[ʃelf]"}, {"n": 868, "w": "wizard", "p": "[ˈwɪzərd]"}, {"n": 869, "w": "opinion", "p": "[əˈpɪnjən]"}, {"n": 870, "w": "emotion", "p": "[ɪˈmoʊʃən]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit28.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit30.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit29.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit22.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit24.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 661, "w": "attract", "p": "[əˈtrækt]"}, {"n": 662, "w": "repel", "p": "[rɪˈpel]"}, {"n": 663, "w": "embrace", "p": "[ɪmˈbreɪs]"}, {"n": 664, "w": "resist", "p": "[rɪˈzɪst]"}, {"n": 665, "w": "conserve", "p": "[kənˈsɜːrv]"}, {"n": 666, "w": "consume", "p": "[kənˈsuːm]"}, {"n": 667, "w": "clarify", "p": "[ˈklerəfaɪ]"}, {"n": 668, "w": "obscure", "p": "[əbsˈkjʊr]"}, {"n": 669, "w": "proliferate", "p": "[proʊˈlɪfəreɪt]"}, {"n": 670, "w": "dwindle", "p": "[ˈdwɪndəl]"}, {"n": 671, "w": "concentrate", "p": "[ˈkɑːnsəntreɪt]"}, {"n": 672, "w": "disperse", "p": "[dɪˈspɜːrs]"}, {"n": 673, "w": "disrupt", "p": "[dɪsˈrʌpt]"}, {"n": 674, "w": "stabilize", "p": "[ˈsteɪbəlaɪz]"}, {"n": 675, "w": "persist", "p": "[pərˈsɪst]"}, {"n": 676, "w": "cease", "p": "[siːs]"}, {"n": 677, "w": "proceed", "p": "[prəˈsiːd]"}, {"n": 678, "w": "halt", "p": "[hɔːlt]"}, {"n": 679, "w": "strengthen", "p": "[ˈstreŋθən]"}, {"n": 680, "w": "undermine", "p": "[ˈʌndərmaɪn]"}, {"n": 681, "w": "elevate", "p": "[ˈeləveɪt]"}, {"n": 682, "w": "depress", "p": "[dɪˈpres]"}, {"n": 683, "w": "restore", "p": "[rɪˈstɔːr]"}, {"n": 684, "w": "impair", "p": "[ɪmˈper]"}, {"n": 685, "w": "stimulate", "p": "[ˈstɪmjəleɪt]"}, {"n": 686, "w": "suppress", "p": "[səˈpres]"}, {"n": 687, "w": "generalize", "p": "[ˈdʒenərəlaɪz]"}, {"n": 688, "w": "specialize", "p": "[ˈspeʃəlaɪz]"}, {"n": 689, "w": "emerge", "p": "[ɪˈmɜːrdʒ]"}, {"n": 690, "w": "vanish", "p": "[ˈvænɪʃ]"}],SEG=[[0.0, 1.071], [1.371, 2.409], [2.709, 3.844], [4.144, 5.224], [5.524, 6.689], [6.989, 8.132], [8.432, 9.607], [9.907, 11.063], [11.363, 12.64], [12.94, 14.027], [14.327, 15.593], [15.893, 17.048], [17.348, 18.461], [18.761, 20.127], [20.427, 21.561], [21.861, 22.87], [23.17, 24.271], [24.571, 25.544], [25.844, 27.042], [27.342, 28.538], [28.838, 29.93], [30.23, 31.322], [31.622, 32.749], [33.049, 34.131], [34.431, 35.632], [35.932, 37.074], [37.374, 38.743], [39.043, 40.376], [40.676, 41.76], [42.06, 43.13]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 661, "w": "attract", "p": "[əˈtrækt]"}, {"n": 662, "w": "repel", "p": "[rɪˈpel]"}, {"n": 663, "w": "embrace", "p": "[ɪmˈbreɪs]"}, {"n": 664, "w": "resist", "p": "[rɪˈzɪst]"}, {"n": 665, "w": "conserve", "p": "[kənˈsɜːrv]"}, {"n": 666, "w": "consume", "p": "[kənˈsuːm]"}, {"n": 667, "w": "clarify", "p": "[ˈklerəfaɪ]"}, {"n": 668, "w": "obscure", "p": "[əbsˈkjʊr]"}, {"n": 669, "w": "proliferate", "p": "[proʊˈlɪfəreɪt]"}, {"n": 670, "w": "dwindle", "p": "[ˈdwɪndəl]"}, {"n": 671, "w": "concentrate", "p": "[ˈkɑːnsəntreɪt]"}, {"n": 672, "w": "disperse", "p": "[dɪˈspɜːrs]"}, {"n": 673, "w": "disrupt", "p": "[dɪsˈrʌpt]"}, {"n": 674, "w": "stabilize", "p": "[ˈsteɪbəlaɪz]"}, {"n": 675, "w": "persist", "p": "[pərˈsɪst]"}, {"n": 676, "w": "cease", "p": "[siːs]"}, {"n": 677, "w": "proceed", "p": "[prəˈsiːd]"}, {"n": 678, "w": "halt", "p": "[hɔːlt]"}, {"n": 679, "w": "strengthen", "p": "[ˈstreŋθən]"}, {"n": 680, "w": "undermine", "p": "[ˈʌndərmaɪn]"}, {"n": 681, "w": "elevate", "p": "[ˈeləveɪt]"}, {"n": 682, "w": "depress", "p": "[dɪˈpres]"}, {"n": 683, "w": "restore", "p": "[rɪˈstɔːr]"}, {"n": 684, "w": "impair", "p": "[ɪmˈper]"}, {"n": 685, "w": "stimulate", "p": "[ˈstɪmjəleɪt]"}, {"n": 686, "w": "suppress", "p": "[səˈpres]"}, {"n": 687, "w": "generalize", "p": "[ˈdʒenərəlaɪz]"}, {"n": 688, "w": "specialize", "p": "[ˈspeʃəlaɪz]"}, {"n": 689, "w": "emerge", "p": "[ɪˈmɜːrdʒ]"}, {"n": 690, "w": "vanish", "p": "[ˈvænɪʃ]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit22.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit24.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit23.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

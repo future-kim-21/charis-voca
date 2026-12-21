@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit02.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 1, "w": "upstream", "p": "[ˈʌpstriːm]"}, {"n": 2, "w": "remind", "p": "[riˈmaɪnd]"}, {"n": 3, "w": "niece", "p": "[niːs]"}, {"n": 4, "w": "engage", "p": "[ɪnˈgeɪdʒ]"}, {"n": 5, "w": "lifetime", "p": "[ˈlaɪftaɪm]"}, {"n": 6, "w": "breed", "p": "[briːd]"}, {"n": 7, "w": "obedient", "p": "[oʊˈbiːdiənt]"}, {"n": 8, "w": "funeral", "p": "[ˈfjuːnərəl]"}, {"n": 9, "w": "cooperative", "p": "[koʊˈɑːpəreɪtɪv]"}, {"n": 10, "w": "sibling", "p": "[ˈsɪblɪŋ]"}, {"n": 11, "w": "appearance", "p": "[əˈpɪrəns]"}, {"n": 12, "w": "personality", "p": "[pɜːrsəˈnælɪti]"}, {"n": 13, "w": "exaggerate", "p": "[ɪgˈzædʒəreɪt]"}, {"n": 14, "w": "impression", "p": "[ɪmˈpreʃən]"}, {"n": 15, "w": "typical", "p": "[ˈtɪpəkəl]"}, {"n": 16, "w": "necessity", "p": "[nəˈsesəti]"}, {"n": 17, "w": "anxious", "p": "[ˈæŋkʃəs]"}, {"n": 18, "w": "ashamed", "p": "[əˈʃeɪmd]"}, {"n": 19, "w": "depression", "p": "[dɪˈpreʃən]"}, {"n": 20, "w": "annoy", "p": "[əˈnɔɪ]"}, {"n": 21, "w": "determine", "p": "[dəˈtɜːrmən]"}, {"n": 22, "w": "be through", "p": "[bi θruː]"}, {"n": 23, "w": "pregnant", "p": "[ˈpregnənt]"}, {"n": 24, "w": "nurture", "p": "[ˈnɜːrtʃər]"}, {"n": 25, "w": "accompany", "p": "[əˈkʌmpəni]"}, {"n": 26, "w": "capable", "p": "[ˈkeɪpəbəl]"}, {"n": 27, "w": "attractive", "p": "[əˈtræktɪv]"}, {"n": 28, "w": "passive", "p": "[ˈpæsɪv]"}, {"n": 29, "w": "diligent", "p": "[ˈdɪlɪdʒənt]"}, {"n": 30, "w": "brilliant", "p": "[ˈbrɪljənt]"}, {"n": 31, "w": "relieve", "p": "[rɪˈliːv]"}, {"n": 32, "w": "sentiment", "p": "[ˈsentəmənt]"}, {"n": 33, "w": "resent", "p": "[rɪˈzent]"}, {"n": 34, "w": "desperate", "p": "[ˈdesprɪt]"}, {"n": 35, "w": "awful", "p": "[ˈɑːfəl]"}, {"n": 36, "w": "mature", "p": "[məˈtʃʊr]"}, {"n": 37, "w": "spouse", "p": "[spaʊs]"}, {"n": 38, "w": "confident", "p": "[ˈkɑːnfədənt]"}, {"n": 39, "w": "impatient", "p": "[ɪmˈpeɪʃənt]"}, {"n": 40, "w": "ambitious", "p": "[əmˈbɪʃəs]"}],SEG=[[0.0, 1.182], [1.482, 2.577], [2.877, 3.886], [4.186, 5.37], [5.67, 6.947], [7.247, 8.297], [8.597, 9.805], [10.105, 11.137], [11.437, 12.75], [13.05, 14.148], [14.448, 15.592], [15.892, 17.216], [17.516, 18.883], [19.183, 20.392], [20.692, 21.797], [22.097, 23.336], [23.636, 24.759], [25.059, 26.174], [26.474, 27.658], [27.958, 28.944], [29.244, 30.389], [30.689, 31.778], [32.078, 33.134], [33.434, 34.572], [34.872, 36.122], [36.422, 37.508], [37.808, 39.058], [39.358, 40.472], [40.772, 41.958], [42.258, 43.365], [43.665, 44.732], [45.032, 46.173], [46.473, 47.537], [47.837, 49.02], [49.32, 50.341], [50.641, 51.746], [52.046, 53.139], [53.439, 54.604], [54.904, 56.157], [56.457, 57.652]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 1, "w": "upstream", "p": "[ˈʌpstriːm]"}, {"n": 2, "w": "remind", "p": "[riˈmaɪnd]"}, {"n": 3, "w": "niece", "p": "[niːs]"}, {"n": 4, "w": "engage", "p": "[ɪnˈgeɪdʒ]"}, {"n": 5, "w": "lifetime", "p": "[ˈlaɪftaɪm]"}, {"n": 6, "w": "breed", "p": "[briːd]"}, {"n": 7, "w": "obedient", "p": "[oʊˈbiːdiənt]"}, {"n": 8, "w": "funeral", "p": "[ˈfjuːnərəl]"}, {"n": 9, "w": "cooperative", "p": "[koʊˈɑːpəreɪtɪv]"}, {"n": 10, "w": "sibling", "p": "[ˈsɪblɪŋ]"}, {"n": 11, "w": "appearance", "p": "[əˈpɪrəns]"}, {"n": 12, "w": "personality", "p": "[pɜːrsəˈnælɪti]"}, {"n": 13, "w": "exaggerate", "p": "[ɪgˈzædʒəreɪt]"}, {"n": 14, "w": "impression", "p": "[ɪmˈpreʃən]"}, {"n": 15, "w": "typical", "p": "[ˈtɪpəkəl]"}, {"n": 16, "w": "necessity", "p": "[nəˈsesəti]"}, {"n": 17, "w": "anxious", "p": "[ˈæŋkʃəs]"}, {"n": 18, "w": "ashamed", "p": "[əˈʃeɪmd]"}, {"n": 19, "w": "depression", "p": "[dɪˈpreʃən]"}, {"n": 20, "w": "annoy", "p": "[əˈnɔɪ]"}, {"n": 21, "w": "determine", "p": "[dəˈtɜːrmən]"}, {"n": 22, "w": "be through", "p": "[bi θruː]"}, {"n": 23, "w": "pregnant", "p": "[ˈpregnənt]"}, {"n": 24, "w": "nurture", "p": "[ˈnɜːrtʃər]"}, {"n": 25, "w": "accompany", "p": "[əˈkʌmpəni]"}, {"n": 26, "w": "capable", "p": "[ˈkeɪpəbəl]"}, {"n": 27, "w": "attractive", "p": "[əˈtræktɪv]"}, {"n": 28, "w": "passive", "p": "[ˈpæsɪv]"}, {"n": 29, "w": "diligent", "p": "[ˈdɪlɪdʒənt]"}, {"n": 30, "w": "brilliant", "p": "[ˈbrɪljənt]"}, {"n": 31, "w": "relieve", "p": "[rɪˈliːv]"}, {"n": 32, "w": "sentiment", "p": "[ˈsentəmənt]"}, {"n": 33, "w": "resent", "p": "[rɪˈzent]"}, {"n": 34, "w": "desperate", "p": "[ˈdesprɪt]"}, {"n": 35, "w": "awful", "p": "[ˈɑːfəl]"}, {"n": 36, "w": "mature", "p": "[məˈtʃʊr]"}, {"n": 37, "w": "spouse", "p": "[spaʊs]"}, {"n": 38, "w": "confident", "p": "[ˈkɑːnfədənt]"}, {"n": 39, "w": "impatient", "p": "[ɪmˈpeɪʃənt]"}, {"n": 40, "w": "ambitious", "p": "[əmˈbɪʃəs]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"")document.getElementById("prev").style.visibility="hidden";
 if(!"unit02.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit01.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

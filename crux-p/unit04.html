@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit03.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit05.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 91, "w": "relate", "p": "[rɪˈleɪt]"}, {"n": 92, "w": "interactive", "p": "[ɪntəˈræktɪv]"}, {"n": 93, "w": "playful", "p": "[ˈpleɪfəl]"}, {"n": 94, "w": "mustard", "p": "[ˈmʌstərd]"}, {"n": 95, "w": "stew", "p": "[stuː]"}, {"n": 96, "w": "scoop", "p": "[skuːp]"}, {"n": 97, "w": "recipe", "p": "[ˈresəpi]"}, {"n": 98, "w": "laundry", "p": "[ˈlɔːndri]"}, {"n": 99, "w": "ceiling", "p": "[ˈsiːlɪŋ]"}, {"n": 100, "w": "license", "p": "[ˈlaɪsəns]"}, {"n": 101, "w": "accident", "p": "[ˈæksədənt]"}, {"n": 102, "w": "traffic", "p": "[ˈtræfɪk]"}, {"n": 103, "w": "discover", "p": "[dɪˈskʌvər]"}, {"n": 104, "w": "drugstore", "p": "[ˈdrʌgstɔːr]"}, {"n": 105, "w": "avenue", "p": "[ˈævənuː]"}, {"n": 106, "w": "pedestrian", "p": "[pəˈdestriən]"}, {"n": 107, "w": "sidewalk", "p": "[ˈsaɪdwɔːk]"}, {"n": 108, "w": "crosswalk", "p": "[ˈkrɑːswɑːk]"}, {"n": 109, "w": "iron", "p": "[ˈaɪərn]"}, {"n": 110, "w": "sweep", "p": "[swiːp]"}, {"n": 111, "w": "trim", "p": "[trɪm]"}, {"n": 112, "w": "aisle", "p": "[aɪl]"}, {"n": 113, "w": "dairy", "p": "[ˈderi]"}, {"n": 114, "w": "oval", "p": "[ˈoʊvəl]"}, {"n": 115, "w": "crack", "p": "[kræk]"}, {"n": 116, "w": "machine", "p": "[məˈʃiːn]"}, {"n": 117, "w": "favor", "p": "[ˈfeɪvər]"}, {"n": 118, "w": "sewer", "p": "[ˈsuːər]"}, {"n": 119, "w": "shovel", "p": "[ˈʃʌvəl]"}, {"n": 120, "w": "company", "p": "[ˈkʌmpəniː]"}],SEG=[[0.0, 1.047], [1.347, 2.659], [2.959, 4.029], [4.329, 5.482], [5.782, 6.813], [7.114, 8.141], [8.441, 9.637], [9.937, 11.014], [11.314, 12.388], [12.688, 13.876], [14.176, 15.348], [15.648, 16.738], [17.038, 18.206], [18.506, 19.691], [19.991, 21.053], [21.353, 22.572], [22.872, 24.079], [24.379, 25.58], [25.88, 26.851], [27.151, 28.164], [28.464, 29.468], [29.768, 30.711], [31.011, 32.061], [32.361, 33.365], [33.665, 34.63], [34.93, 36.039], [36.339, 37.421], [37.721, 38.788], [39.088, 40.093], [40.393, 41.497]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 91, "w": "relate", "p": "[rɪˈleɪt]"}, {"n": 92, "w": "interactive", "p": "[ɪntəˈræktɪv]"}, {"n": 93, "w": "playful", "p": "[ˈpleɪfəl]"}, {"n": 94, "w": "mustard", "p": "[ˈmʌstərd]"}, {"n": 95, "w": "stew", "p": "[stuː]"}, {"n": 96, "w": "scoop", "p": "[skuːp]"}, {"n": 97, "w": "recipe", "p": "[ˈresəpi]"}, {"n": 98, "w": "laundry", "p": "[ˈlɔːndri]"}, {"n": 99, "w": "ceiling", "p": "[ˈsiːlɪŋ]"}, {"n": 100, "w": "license", "p": "[ˈlaɪsəns]"}, {"n": 101, "w": "accident", "p": "[ˈæksədənt]"}, {"n": 102, "w": "traffic", "p": "[ˈtræfɪk]"}, {"n": 103, "w": "discover", "p": "[dɪˈskʌvər]"}, {"n": 104, "w": "drugstore", "p": "[ˈdrʌgstɔːr]"}, {"n": 105, "w": "avenue", "p": "[ˈævənuː]"}, {"n": 106, "w": "pedestrian", "p": "[pəˈdestriən]"}, {"n": 107, "w": "sidewalk", "p": "[ˈsaɪdwɔːk]"}, {"n": 108, "w": "crosswalk", "p": "[ˈkrɑːswɑːk]"}, {"n": 109, "w": "iron", "p": "[ˈaɪərn]"}, {"n": 110, "w": "sweep", "p": "[swiːp]"}, {"n": 111, "w": "trim", "p": "[trɪm]"}, {"n": 112, "w": "aisle", "p": "[aɪl]"}, {"n": 113, "w": "dairy", "p": "[ˈderi]"}, {"n": 114, "w": "oval", "p": "[ˈoʊvəl]"}, {"n": 115, "w": "crack", "p": "[kræk]"}, {"n": 116, "w": "machine", "p": "[məˈʃiːn]"}, {"n": 117, "w": "favor", "p": "[ˈfeɪvər]"}, {"n": 118, "w": "sewer", "p": "[ˈsuːər]"}, {"n": 119, "w": "shovel", "p": "[ˈʃʌvəl]"}, {"n": 120, "w": "company", "p": "[ˈkʌmpəniː]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit03.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit05.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit04.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

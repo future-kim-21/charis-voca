@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit01.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit03.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 31, "w": "promote", "p": "[prəˈmoʊt]"}, {"n": 32, "w": "share", "p": "[ʃer]"}, {"n": 33, "w": "domain", "p": "[doʊˈmeɪn]"}, {"n": 34, "w": "fix", "p": "[fɪks]"}, {"n": 35, "w": "matter", "p": "[ˈmætər]"}, {"n": 36, "w": "line", "p": "[laɪn]"}, {"n": 37, "w": "pass", "p": "[pæs]"}, {"n": 38, "w": "physical", "p": "[ˈfɪzɪkəl]"}, {"n": 39, "w": "power", "p": "[ˈpaʊər]"}, {"n": 40, "w": "drive", "p": "[draɪv]"}, {"n": 41, "w": "note", "p": "[noʊt]"}, {"n": 42, "w": "shape", "p": "[ʃeɪp]"}, {"n": 43, "w": "tie", "p": "[taɪ]"}, {"n": 44, "w": "lie", "p": "[laɪ]"}, {"n": 45, "w": "agent", "p": "[ˈeɪdʒənt]"}, {"n": 46, "w": "conduct", "p": "[ˈkɑːndʌkt] [kənˈdʌkt]"}, {"n": 47, "w": "deal", "p": "[diːl]"}, {"n": 48, "w": "good", "p": "[gʊd]"}, {"n": 49, "w": "miss", "p": "[mɪs]"}, {"n": 50, "w": "set", "p": "[set]"}, {"n": 51, "w": "apply", "p": "[əˈplaɪ]"}, {"n": 52, "w": "carry", "p": "[ˈkæri]"}, {"n": 53, "w": "case", "p": "[keɪs]"}, {"n": 54, "w": "close", "p": "[kloʊz] [kloʊs]"}, {"n": 55, "w": "consider", "p": "[kənˈsɪdər]"}, {"n": 56, "w": "capacity", "p": "[kəˈpæsəti]"}, {"n": 57, "w": "figure", "p": "[ˈfɪgjər]"}, {"n": 58, "w": "capture", "p": "[ˈkæptʃər]"}, {"n": 59, "w": "cover", "p": "[ˈkʌvər]"}, {"n": 60, "w": "part", "p": "[pɑːrt]"}],SEG=[[0.0, 1.071], [1.371, 2.329], [2.629, 3.705], [4.005, 4.961], [5.261, 6.267], [6.567, 7.555], [7.855, 8.832], [9.132, 10.277], [10.577, 11.608], [11.908, 13.021], [13.321, 14.295], [14.595, 15.573], [15.873, 16.852], [17.152, 18.098], [18.398, 19.44], [19.74, 22.163], [22.463, 23.469], [23.769, 24.751], [25.051, 26.03], [26.33, 27.274], [27.574, 28.688], [28.988, 29.917], [30.217, 31.193], [31.493, 33.783], [34.083, 35.211], [35.511, 36.789], [37.089, 38.145], [38.445, 39.533], [39.833, 40.781], [41.081, 42.035]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 31, "w": "promote", "p": "[prəˈmoʊt]"}, {"n": 32, "w": "share", "p": "[ʃer]"}, {"n": 33, "w": "domain", "p": "[doʊˈmeɪn]"}, {"n": 34, "w": "fix", "p": "[fɪks]"}, {"n": 35, "w": "matter", "p": "[ˈmætər]"}, {"n": 36, "w": "line", "p": "[laɪn]"}, {"n": 37, "w": "pass", "p": "[pæs]"}, {"n": 38, "w": "physical", "p": "[ˈfɪzɪkəl]"}, {"n": 39, "w": "power", "p": "[ˈpaʊər]"}, {"n": 40, "w": "drive", "p": "[draɪv]"}, {"n": 41, "w": "note", "p": "[noʊt]"}, {"n": 42, "w": "shape", "p": "[ʃeɪp]"}, {"n": 43, "w": "tie", "p": "[taɪ]"}, {"n": 44, "w": "lie", "p": "[laɪ]"}, {"n": 45, "w": "agent", "p": "[ˈeɪdʒənt]"}, {"n": 46, "w": "conduct", "p": "[ˈkɑːndʌkt] [kənˈdʌkt]"}, {"n": 47, "w": "deal", "p": "[diːl]"}, {"n": 48, "w": "good", "p": "[gʊd]"}, {"n": 49, "w": "miss", "p": "[mɪs]"}, {"n": 50, "w": "set", "p": "[set]"}, {"n": 51, "w": "apply", "p": "[əˈplaɪ]"}, {"n": 52, "w": "carry", "p": "[ˈkæri]"}, {"n": 53, "w": "case", "p": "[keɪs]"}, {"n": 54, "w": "close", "p": "[kloʊz] [kloʊs]"}, {"n": 55, "w": "consider", "p": "[kənˈsɪdər]"}, {"n": 56, "w": "capacity", "p": "[kəˈpæsəti]"}, {"n": 57, "w": "figure", "p": "[ˈfɪgjər]"}, {"n": 58, "w": "capture", "p": "[ˈkæptʃər]"}, {"n": 59, "w": "cover", "p": "[ˈkʌvər]"}, {"n": 60, "w": "part", "p": "[pɑːrt]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit01.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit03.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit02.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

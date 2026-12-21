@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit08.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit10.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 241, "w": "being", "p": "[ˈbiːɪŋ]"}, {"n": 242, "w": "consist", "p": "[kənˈsɪst]"}, {"n": 243, "w": "date", "p": "[deɪt]"}, {"n": 244, "w": "determine", "p": "[dəˈtɜːrmən]"}, {"n": 245, "w": "dispose", "p": "[dɪˈspoʊz]"}, {"n": 246, "w": "domestic", "p": "[dəˈmestɪk]"}, {"n": 247, "w": "free", "p": "[friː]"}, {"n": 248, "w": "fuel", "p": "[ˈfjuːəl]"}, {"n": 249, "w": "grasp", "p": "[græsp]"}, {"n": 250, "w": "identify", "p": "[aɪˈdentəfaɪ]"}, {"n": 251, "w": "instrument", "p": "[ˈɪnstrəmənt]"}, {"n": 252, "w": "passage", "p": "[ˈpæsədʒ]"}, {"n": 253, "w": "perspective", "p": "[pərˈspektɪv]"}, {"n": 254, "w": "race", "p": "[reɪs]"}, {"n": 255, "w": "rate", "p": "[reɪt]"}, {"n": 256, "w": "reason", "p": "[ˈriːzən]"}, {"n": 257, "w": "recognize", "p": "[ˈrekəgnaɪz]"}, {"n": 258, "w": "save", "p": "[seɪv]"}, {"n": 259, "w": "scene", "p": "[siːn]"}, {"n": 260, "w": "sentence", "p": "[ˈsentəns]"}, {"n": 261, "w": "sort", "p": "[sɔːrt]"}, {"n": 262, "w": "stem", "p": "[stem]"}, {"n": 263, "w": "step", "p": "[step]"}, {"n": 264, "w": "stress", "p": "[stres]"}, {"n": 265, "w": "suit", "p": "[suːt]"}, {"n": 266, "w": "support", "p": "[səˈpɔːrt]"}, {"n": 267, "w": "bow", "p": "[baʊ] [boʊ]"}, {"n": 268, "w": "branch", "p": "[bræntʃ]"}, {"n": 269, "w": "command", "p": "[kəˈmænd]"}, {"n": 270, "w": "commit", "p": "[kəˈmɪt]"}],SEG=[[0.0, 1.07], [1.37, 2.558], [2.858, 3.861], [4.161, 5.281], [5.581, 6.757], [7.057, 8.205], [8.505, 9.479], [9.779, 10.746], [11.046, 12.138], [12.438, 13.687], [13.987, 15.103], [15.403, 16.55], [16.85, 18.121], [18.421, 19.438], [19.738, 20.688], [20.988, 22.104], [22.404, 23.706], [24.006, 25.046], [25.346, 26.333], [26.633, 27.801], [28.101, 29.083], [29.383, 30.383], [30.683, 31.646], [31.946, 32.993], [33.293, 34.3], [34.6, 35.742], [36.042, 38.125], [38.425, 39.378], [39.678, 40.717], [41.017, 42.028]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 241, "w": "being", "p": "[ˈbiːɪŋ]"}, {"n": 242, "w": "consist", "p": "[kənˈsɪst]"}, {"n": 243, "w": "date", "p": "[deɪt]"}, {"n": 244, "w": "determine", "p": "[dəˈtɜːrmən]"}, {"n": 245, "w": "dispose", "p": "[dɪˈspoʊz]"}, {"n": 246, "w": "domestic", "p": "[dəˈmestɪk]"}, {"n": 247, "w": "free", "p": "[friː]"}, {"n": 248, "w": "fuel", "p": "[ˈfjuːəl]"}, {"n": 249, "w": "grasp", "p": "[græsp]"}, {"n": 250, "w": "identify", "p": "[aɪˈdentəfaɪ]"}, {"n": 251, "w": "instrument", "p": "[ˈɪnstrəmənt]"}, {"n": 252, "w": "passage", "p": "[ˈpæsədʒ]"}, {"n": 253, "w": "perspective", "p": "[pərˈspektɪv]"}, {"n": 254, "w": "race", "p": "[reɪs]"}, {"n": 255, "w": "rate", "p": "[reɪt]"}, {"n": 256, "w": "reason", "p": "[ˈriːzən]"}, {"n": 257, "w": "recognize", "p": "[ˈrekəgnaɪz]"}, {"n": 258, "w": "save", "p": "[seɪv]"}, {"n": 259, "w": "scene", "p": "[siːn]"}, {"n": 260, "w": "sentence", "p": "[ˈsentəns]"}, {"n": 261, "w": "sort", "p": "[sɔːrt]"}, {"n": 262, "w": "stem", "p": "[stem]"}, {"n": 263, "w": "step", "p": "[step]"}, {"n": 264, "w": "stress", "p": "[stres]"}, {"n": 265, "w": "suit", "p": "[suːt]"}, {"n": 266, "w": "support", "p": "[səˈpɔːrt]"}, {"n": 267, "w": "bow", "p": "[baʊ] [boʊ]"}, {"n": 268, "w": "branch", "p": "[bræntʃ]"}, {"n": 269, "w": "command", "p": "[kəˈmænd]"}, {"n": 270, "w": "commit", "p": "[kəˈmɪt]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit08.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit10.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit09.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

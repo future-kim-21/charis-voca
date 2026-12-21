@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit23.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit25.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 691, "w": "impose", "p": "[ɪmˈpoʊz]"}, {"n": 692, "w": "lift", "p": "[lɪft]"}, {"n": 693, "w": "rigid", "p": "[ˈrɪdʒəd]"}, {"n": 694, "w": "flexible", "p": "[ˈfleksəbəl]"}, {"n": 695, "w": "superficial", "p": "[suːpərˈfɪʃəl]"}, {"n": 696, "w": "profound", "p": "[proʊˈfaʊnd]"}, {"n": 697, "w": "permanent", "p": "[ˈpɜːrmənənt]"}, {"n": 698, "w": "temporary", "p": "[ˈtempəreri]"}, {"n": 699, "w": "beneficial", "p": "[benəˈfɪʃəl]"}, {"n": 700, "w": "detrimental", "p": "[detrəˈmentəl]"}, {"n": 701, "w": "optional", "p": "[ˈɑːpʃənəl]"}, {"n": 702, "w": "obligatory", "p": "[əˈblɪgətɔːri]"}, {"n": 703, "w": "intrinsic", "p": "[ɪnˈtrɪnsɪk]"}, {"n": 704, "w": "extrinsic", "p": "[ɪkˈstrɪnsɪk]"}, {"n": 705, "w": "objective", "p": "[əbˈdʒektɪv]"}, {"n": 706, "w": "subjective", "p": "[səbˈdʒektɪv]"}, {"n": 707, "w": "theoretical", "p": "[θiːəˈretɪkəl]"}, {"n": 708, "w": "practical", "p": "[ˈpræktəkəl]"}, {"n": 709, "w": "rational", "p": "[ˈræʃənəl]"}, {"n": 710, "w": "irrational", "p": "[ɪˈræʃənəl]"}, {"n": 711, "w": "adequate", "p": "[ˈædəkwət]"}, {"n": 712, "w": "inadequate", "p": "[ɪˈnædəkwət]"}, {"n": 713, "w": "sufficient", "p": "[səˈfɪʃənt]"}, {"n": 714, "w": "insufficient", "p": "[ɪnsəˈfɪʃənt]"}, {"n": 715, "w": "credible", "p": "[ˈkredəbəl]"}, {"n": 716, "w": "dubious", "p": "[ˈduːbiəs]"}, {"n": 717, "w": "consistent", "p": "[kənˈsɪstənt]"}, {"n": 718, "w": "inconsistent", "p": "[ɪnkənˈsɪstənt]"}, {"n": 719, "w": "tentative", "p": "[ˈtentətɪv]"}, {"n": 720, "w": "definitive", "p": "[dɪˈfɪnɪtɪv]"}],SEG=[[0.0, 1.198], [1.498, 2.505], [2.805, 3.903], [4.203, 5.364], [5.664, 6.991], [7.291, 8.43], [8.73, 9.842], [10.142, 11.3], [11.6, 12.772], [13.072, 14.369], [14.669, 15.764], [16.064, 17.39], [17.69, 18.942], [19.242, 20.525], [20.825, 22.143], [22.443, 23.78], [24.08, 25.364], [25.664, 26.828], [27.128, 28.27], [28.57, 29.746], [30.046, 31.177], [31.477, 32.719], [33.019, 34.217], [34.517, 35.876], [36.176, 37.213], [37.513, 38.698], [38.998, 40.26], [40.56, 42.01], [42.31, 43.478], [43.778, 45.04]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 691, "w": "impose", "p": "[ɪmˈpoʊz]"}, {"n": 692, "w": "lift", "p": "[lɪft]"}, {"n": 693, "w": "rigid", "p": "[ˈrɪdʒəd]"}, {"n": 694, "w": "flexible", "p": "[ˈfleksəbəl]"}, {"n": 695, "w": "superficial", "p": "[suːpərˈfɪʃəl]"}, {"n": 696, "w": "profound", "p": "[proʊˈfaʊnd]"}, {"n": 697, "w": "permanent", "p": "[ˈpɜːrmənənt]"}, {"n": 698, "w": "temporary", "p": "[ˈtempəreri]"}, {"n": 699, "w": "beneficial", "p": "[benəˈfɪʃəl]"}, {"n": 700, "w": "detrimental", "p": "[detrəˈmentəl]"}, {"n": 701, "w": "optional", "p": "[ˈɑːpʃənəl]"}, {"n": 702, "w": "obligatory", "p": "[əˈblɪgətɔːri]"}, {"n": 703, "w": "intrinsic", "p": "[ɪnˈtrɪnsɪk]"}, {"n": 704, "w": "extrinsic", "p": "[ɪkˈstrɪnsɪk]"}, {"n": 705, "w": "objective", "p": "[əbˈdʒektɪv]"}, {"n": 706, "w": "subjective", "p": "[səbˈdʒektɪv]"}, {"n": 707, "w": "theoretical", "p": "[θiːəˈretɪkəl]"}, {"n": 708, "w": "practical", "p": "[ˈpræktəkəl]"}, {"n": 709, "w": "rational", "p": "[ˈræʃənəl]"}, {"n": 710, "w": "irrational", "p": "[ɪˈræʃənəl]"}, {"n": 711, "w": "adequate", "p": "[ˈædəkwət]"}, {"n": 712, "w": "inadequate", "p": "[ɪˈnædəkwət]"}, {"n": 713, "w": "sufficient", "p": "[səˈfɪʃənt]"}, {"n": 714, "w": "insufficient", "p": "[ɪnsəˈfɪʃənt]"}, {"n": 715, "w": "credible", "p": "[ˈkredəbəl]"}, {"n": 716, "w": "dubious", "p": "[ˈduːbiəs]"}, {"n": 717, "w": "consistent", "p": "[kənˈsɪstənt]"}, {"n": 718, "w": "inconsistent", "p": "[ɪnkənˈsɪstənt]"}, {"n": 719, "w": "tentative", "p": "[ˈtentətɪv]"}, {"n": 720, "w": "definitive", "p": "[dɪˈfɪnɪtɪv]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit23.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit25.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit24.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

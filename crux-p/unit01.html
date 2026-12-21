@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit02.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 1, "w": "neat", "p": "[niːt]"}, {"n": 2, "w": "suburb", "p": "[ˈsʌbərb]"}, {"n": 3, "w": "communicate", "p": "[kəˈmjuːnəkeɪt]"}, {"n": 4, "w": "librarian", "p": "[laɪˈbreriːən]"}, {"n": 5, "w": "horrible", "p": "[ˈhɔːrəbəl]"}, {"n": 6, "w": "response", "p": "[rɪˈspɑːns]"}, {"n": 7, "w": "emotion", "p": "[ɪˈmoʊʃən]"}, {"n": 8, "w": "roar", "p": "[rɔːr]"}, {"n": 9, "w": "filter", "p": "[ˈfɪltər]"}, {"n": 10, "w": "admission", "p": "[ədˈmɪʃən]"}, {"n": 11, "w": "annex", "p": "[ˈæneks]"}, {"n": 12, "w": "comfortable", "p": "[ˈkʌmfərtəbəl]"}, {"n": 13, "w": "graduation", "p": "[grædʒuˈeɪʃən]"}, {"n": 14, "w": "considerate", "p": "[kənˈsɪdərət]"}, {"n": 15, "w": "tournament", "p": "[ˈtʊrnəmənt]"}, {"n": 16, "w": "worldwide", "p": "[ˈwɜːrldwaɪd]"}, {"n": 17, "w": "probably", "p": "[ˈprɑːbəbliː]"}, {"n": 18, "w": "calculator", "p": "[ˈkælkjəleɪtər]"}, {"n": 19, "w": "leather", "p": "[ˈleðər]"}, {"n": 20, "w": "instrument", "p": "[ˈɪnstrəmənt]"}, {"n": 21, "w": "destination", "p": "[destəˈneɪʃən]"}, {"n": 22, "w": "inclusive", "p": "[ɪnˈkluːsɪv]"}, {"n": 23, "w": "commence", "p": "[kəˈmens]"}, {"n": 24, "w": "continent", "p": "[ˈkɑːntənənt]"}, {"n": 25, "w": "reapply", "p": "[ˈriːəplaɪ]"}, {"n": 26, "w": "evaluation", "p": "[ɪvæljuˈeɪʃən]"}, {"n": 27, "w": "technology", "p": "[tekˈnɑːlədʒi]"}, {"n": 28, "w": "shorten", "p": "[ˈʃɔːrtən]"}, {"n": 29, "w": "general", "p": "[ˈdʒenərəl]"}, {"n": 30, "w": "spend-spent-spent", "p": "[spend–spent–spent]"}],SEG=[[0.0, 0.937], [1.237, 2.295], [2.595, 3.862], [4.162, 5.42], [5.72, 6.822], [7.122, 8.329], [8.628, 9.754], [10.054, 11.055], [11.355, 12.49], [12.79, 13.966], [14.266, 15.326], [15.626, 16.751], [17.051, 18.512], [18.812, 20.035], [20.335, 21.461], [21.761, 22.991], [23.291, 24.456], [24.756, 26.083], [26.383, 27.377], [27.677, 28.799], [29.099, 30.453], [30.753, 32.024], [32.324, 33.391], [33.691, 34.826], [35.126, 36.361], [36.66, 38.089], [38.389, 39.743], [40.043, 41.208], [41.508, 42.643], [42.943, 46.25]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 1, "w": "neat", "p": "[niːt]"}, {"n": 2, "w": "suburb", "p": "[ˈsʌbərb]"}, {"n": 3, "w": "communicate", "p": "[kəˈmjuːnəkeɪt]"}, {"n": 4, "w": "librarian", "p": "[laɪˈbreriːən]"}, {"n": 5, "w": "horrible", "p": "[ˈhɔːrəbəl]"}, {"n": 6, "w": "response", "p": "[rɪˈspɑːns]"}, {"n": 7, "w": "emotion", "p": "[ɪˈmoʊʃən]"}, {"n": 8, "w": "roar", "p": "[rɔːr]"}, {"n": 9, "w": "filter", "p": "[ˈfɪltər]"}, {"n": 10, "w": "admission", "p": "[ədˈmɪʃən]"}, {"n": 11, "w": "annex", "p": "[ˈæneks]"}, {"n": 12, "w": "comfortable", "p": "[ˈkʌmfərtəbəl]"}, {"n": 13, "w": "graduation", "p": "[grædʒuˈeɪʃən]"}, {"n": 14, "w": "considerate", "p": "[kənˈsɪdərət]"}, {"n": 15, "w": "tournament", "p": "[ˈtʊrnəmənt]"}, {"n": 16, "w": "worldwide", "p": "[ˈwɜːrldwaɪd]"}, {"n": 17, "w": "probably", "p": "[ˈprɑːbəbliː]"}, {"n": 18, "w": "calculator", "p": "[ˈkælkjəleɪtər]"}, {"n": 19, "w": "leather", "p": "[ˈleðər]"}, {"n": 20, "w": "instrument", "p": "[ˈɪnstrəmənt]"}, {"n": 21, "w": "destination", "p": "[destəˈneɪʃən]"}, {"n": 22, "w": "inclusive", "p": "[ɪnˈkluːsɪv]"}, {"n": 23, "w": "commence", "p": "[kəˈmens]"}, {"n": 24, "w": "continent", "p": "[ˈkɑːntənənt]"}, {"n": 25, "w": "reapply", "p": "[ˈriːəplaɪ]"}, {"n": 26, "w": "evaluation", "p": "[ɪvæljuˈeɪʃən]"}, {"n": 27, "w": "technology", "p": "[tekˈnɑːlədʒi]"}, {"n": 28, "w": "shorten", "p": "[ˈʃɔːrtən]"}, {"n": 29, "w": "general", "p": "[ˈdʒenərəl]"}, {"n": 30, "w": "spend-spent-spent", "p": "[spend–spent–spent]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"")document.getElementById("prev").style.visibility="hidden";
 if(!"unit02.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit01.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

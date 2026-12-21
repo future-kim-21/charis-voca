@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit19.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit21.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 571, "w": "diagram", "p": "[ˈdaɪəgræm]"}, {"n": 572, "w": "digital", "p": "[ˈdɪdʒətəl]"}, {"n": 573, "w": "disabled", "p": "[dɪˈseɪbəld]"}, {"n": 574, "w": "display", "p": "[dɪˈspleɪ]"}, {"n": 575, "w": "distance", "p": "[ˈdɪstəns]"}, {"n": 576, "w": "disturb", "p": "[dɪˈstɜːrb]"}, {"n": 577, "w": "divide", "p": "[dɪˈvaɪd]"}, {"n": 578, "w": "document", "p": "[ˈdɑːkjəment]"}, {"n": 579, "w": "donate", "p": "[ˈdoʊneɪt]"}, {"n": 580, "w": "double", "p": "[ˈdʌbəl]"}, {"n": 581, "w": "drown", "p": "[draʊn]"}, {"n": 582, "w": "earn", "p": "[ɜːrn]"}, {"n": 583, "w": "earthquake", "p": "[ˈɜːrθkweɪk]"}, {"n": 584, "w": "ease", "p": "[iːz]"}, {"n": 585, "w": "economy", "p": "[ɪˈkɑːnəmi]"}, {"n": 586, "w": "effort", "p": "[ˈefərt]"}, {"n": 587, "w": "elderly", "p": "[ˈeldərli]"}, {"n": 588, "w": "electric", "p": "[ɪˈlektrɪk]"}, {"n": 589, "w": "embarrass", "p": "[ɪmˈberəs]"}, {"n": 590, "w": "empty", "p": "[ˈempti]"}, {"n": 591, "w": "enemy", "p": "[ˈenəmi]"}, {"n": 592, "w": "engineer", "p": "[ˈendʒənɪr]"}, {"n": 593, "w": "enormous", "p": "[ɪˈnɔːrməs]"}, {"n": 594, "w": "envy", "p": "[ˈenvi]"}, {"n": 595, "w": "equipment", "p": "[ɪˈkwɪpmənt]"}, {"n": 596, "w": "era", "p": "[ˈerə]"}, {"n": 597, "w": "escape", "p": "[ɪˈskeɪp]"}, {"n": 598, "w": "especially", "p": "[əˈspeʃli]"}, {"n": 599, "w": "essay", "p": "[ɪˈseɪ]"}, {"n": 600, "w": "establish", "p": "[ɪˈstæblɪʃ]"}],SEG=[[0.0, 1.149], [1.449, 2.561], [2.861, 4.005], [4.305, 5.436], [5.736, 6.9], [7.2, 8.407], [8.707, 9.785], [10.085, 11.249], [11.549, 12.686], [12.986, 14.024], [14.324, 15.364], [15.664, 16.585], [16.885, 18.06], [18.36, 19.359], [19.659, 20.863], [21.163, 22.21], [22.51, 23.602], [23.902, 25.046], [25.346, 26.505], [26.805, 27.875], [28.175, 29.201], [29.501, 30.661], [30.961, 32.101], [32.401, 33.43], [33.73, 34.874], [35.174, 36.127], [36.427, 37.505], [37.805, 39.097], [39.397, 40.416], [40.716, 41.922]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 571, "w": "diagram", "p": "[ˈdaɪəgræm]"}, {"n": 572, "w": "digital", "p": "[ˈdɪdʒətəl]"}, {"n": 573, "w": "disabled", "p": "[dɪˈseɪbəld]"}, {"n": 574, "w": "display", "p": "[dɪˈspleɪ]"}, {"n": 575, "w": "distance", "p": "[ˈdɪstəns]"}, {"n": 576, "w": "disturb", "p": "[dɪˈstɜːrb]"}, {"n": 577, "w": "divide", "p": "[dɪˈvaɪd]"}, {"n": 578, "w": "document", "p": "[ˈdɑːkjəment]"}, {"n": 579, "w": "donate", "p": "[ˈdoʊneɪt]"}, {"n": 580, "w": "double", "p": "[ˈdʌbəl]"}, {"n": 581, "w": "drown", "p": "[draʊn]"}, {"n": 582, "w": "earn", "p": "[ɜːrn]"}, {"n": 583, "w": "earthquake", "p": "[ˈɜːrθkweɪk]"}, {"n": 584, "w": "ease", "p": "[iːz]"}, {"n": 585, "w": "economy", "p": "[ɪˈkɑːnəmi]"}, {"n": 586, "w": "effort", "p": "[ˈefərt]"}, {"n": 587, "w": "elderly", "p": "[ˈeldərli]"}, {"n": 588, "w": "electric", "p": "[ɪˈlektrɪk]"}, {"n": 589, "w": "embarrass", "p": "[ɪmˈberəs]"}, {"n": 590, "w": "empty", "p": "[ˈempti]"}, {"n": 591, "w": "enemy", "p": "[ˈenəmi]"}, {"n": 592, "w": "engineer", "p": "[ˈendʒənɪr]"}, {"n": 593, "w": "enormous", "p": "[ɪˈnɔːrməs]"}, {"n": 594, "w": "envy", "p": "[ˈenvi]"}, {"n": 595, "w": "equipment", "p": "[ɪˈkwɪpmənt]"}, {"n": 596, "w": "era", "p": "[ˈerə]"}, {"n": 597, "w": "escape", "p": "[ɪˈskeɪp]"}, {"n": 598, "w": "especially", "p": "[əˈspeʃli]"}, {"n": 599, "w": "essay", "p": "[ɪˈseɪ]"}, {"n": 600, "w": "establish", "p": "[ɪˈstæblɪʃ]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit19.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit21.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit20.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

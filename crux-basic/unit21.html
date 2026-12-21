@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit20.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit22.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 601, "w": "different", "p": "[ˈdɪfrənt]"}, {"n": 602, "w": "happiness", "p": "[ˈhæpinəs]"}, {"n": 603, "w": "knife (복수 knives)", "p": "[naɪf]"}, {"n": 604, "w": "pair", "p": "[per]"}, {"n": 605, "w": "merry", "p": "[ˈmeri]"}, {"n": 606, "w": "raise", "p": "[reɪz]"}, {"n": 607, "w": "sunflower", "p": "[ˈsʌnflaʊər]"}, {"n": 608, "w": "surroundings", "p": "[səˈraʊndɪŋz]"}, {"n": 609, "w": "toward", "p": "[təˈwɔːrd]"}, {"n": 610, "w": "twinkle", "p": "[ˈtwɪŋkəl]"}, {"n": 611, "w": "in front of", "p": "[ɪn frʌnt əv]"}, {"n": 612, "w": "warmth", "p": "[wɔːrmθ]"}, {"n": 613, "w": "above", "p": "[əˈbʌv]"}, {"n": 614, "w": "bundle", "p": "[ˈbʌndəl]"}, {"n": 615, "w": "cheek", "p": "[tʃiːk]"}, {"n": 616, "w": "clutch", "p": "[klʌtʃ]"}, {"n": 617, "w": "folk", "p": "[foʊk]"}, {"n": 618, "w": "heaven", "p": "[ˈhevən]"}, {"n": 619, "w": "lean", "p": "[liːn]"}, {"n": 620, "w": "pale", "p": "[peɪl]"}, {"n": 621, "w": "residence", "p": "[ˈrezɪdəns]"}, {"n": 622, "w": "rest", "p": "[rest]"}, {"n": 623, "w": "slumber", "p": "[ˈslʌmbər]"}, {"n": 624, "w": "upwards", "p": "[ˈʌpwərdz]"}, {"n": 625, "w": "bottle", "p": "[ˈbɑːtəl]"}, {"n": 626, "w": "chop-chopped-chopped", "p": "[tʃɑːp–tʃɑːpt–tʃɑːpt]"}, {"n": 627, "w": "between", "p": "[bɪˈtwiːn]"}, {"n": 628, "w": "continue", "p": "[kənˈtɪnju]"}, {"n": 629, "w": "count", "p": "[kaʊnt]"}, {"n": 630, "w": "hard", "p": "[hɑːrd]"}],SEG=[[0.0, 1.12], [1.42, 2.571], [2.871, 3.886], [4.186, 5.127], [5.427, 6.448], [6.748, 7.832], [8.132, 9.4], [9.7, 10.985], [11.285, 12.352], [12.652, 13.732], [14.032, 15.187], [15.487, 16.572], [16.872, 17.9], [18.2, 19.274], [19.574, 20.62], [20.92, 21.917], [22.217, 23.229], [23.529, 24.516], [24.816, 25.795], [26.095, 27.077], [27.377, 28.557], [28.857, 29.836], [30.136, 31.226], [31.526, 32.638], [32.938, 33.99], [34.29, 37.484], [37.784, 38.95], [39.25, 40.475], [40.775, 41.768], [42.068, 43.071]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 601, "w": "different", "p": "[ˈdɪfrənt]"}, {"n": 602, "w": "happiness", "p": "[ˈhæpinəs]"}, {"n": 603, "w": "knife (복수 knives)", "p": "[naɪf]"}, {"n": 604, "w": "pair", "p": "[per]"}, {"n": 605, "w": "merry", "p": "[ˈmeri]"}, {"n": 606, "w": "raise", "p": "[reɪz]"}, {"n": 607, "w": "sunflower", "p": "[ˈsʌnflaʊər]"}, {"n": 608, "w": "surroundings", "p": "[səˈraʊndɪŋz]"}, {"n": 609, "w": "toward", "p": "[təˈwɔːrd]"}, {"n": 610, "w": "twinkle", "p": "[ˈtwɪŋkəl]"}, {"n": 611, "w": "in front of", "p": "[ɪn frʌnt əv]"}, {"n": 612, "w": "warmth", "p": "[wɔːrmθ]"}, {"n": 613, "w": "above", "p": "[əˈbʌv]"}, {"n": 614, "w": "bundle", "p": "[ˈbʌndəl]"}, {"n": 615, "w": "cheek", "p": "[tʃiːk]"}, {"n": 616, "w": "clutch", "p": "[klʌtʃ]"}, {"n": 617, "w": "folk", "p": "[foʊk]"}, {"n": 618, "w": "heaven", "p": "[ˈhevən]"}, {"n": 619, "w": "lean", "p": "[liːn]"}, {"n": 620, "w": "pale", "p": "[peɪl]"}, {"n": 621, "w": "residence", "p": "[ˈrezɪdəns]"}, {"n": 622, "w": "rest", "p": "[rest]"}, {"n": 623, "w": "slumber", "p": "[ˈslʌmbər]"}, {"n": 624, "w": "upwards", "p": "[ˈʌpwərdz]"}, {"n": 625, "w": "bottle", "p": "[ˈbɑːtəl]"}, {"n": 626, "w": "chop-chopped-chopped", "p": "[tʃɑːp–tʃɑːpt–tʃɑːpt]"}, {"n": 627, "w": "between", "p": "[bɪˈtwiːn]"}, {"n": 628, "w": "continue", "p": "[kənˈtɪnju]"}, {"n": 629, "w": "count", "p": "[kaʊnt]"}, {"n": 630, "w": "hard", "p": "[hɑːrd]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit20.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit22.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit21.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

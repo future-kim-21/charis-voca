@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit13.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit15.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 391, "w": "up front", "p": "[ʌp frʌnt]"}, {"n": 392, "w": "tragic", "p": "[ˈtrædʒɪk]"}, {"n": 393, "w": "thereafter", "p": "[ðeˈræftər]"}, {"n": 394, "w": "engaging", "p": "[ɪnˈgeɪdʒɪŋ]"}, {"n": 395, "w": "interaction", "p": "[ɪntəˈrækʃən]"}, {"n": 396, "w": "stimulate", "p": "[ˈstɪmjəleɪt]"}, {"n": 397, "w": "arithmetic", "p": "[erɪθˈmetɪk]"}, {"n": 398, "w": "previous", "p": "[ˈpriːviəs]"}, {"n": 399, "w": "literature", "p": "[ˈlɪtərətʃər]"}, {"n": 400, "w": "crucial", "p": "[ˈkruːʃəl]"}, {"n": 401, "w": "difference", "p": "[ˈdɪfərəns]"}, {"n": 402, "w": "creativity", "p": "[kriːeɪˈtɪvəti]"}, {"n": 403, "w": "organization", "p": "[ɔːrgənəˈzeɪʃən]"}, {"n": 404, "w": "conversation", "p": "[kɑːnvərˈseɪʃən]"}, {"n": 405, "w": "subtitle", "p": "[ˈsʌbtaɪtəl]"}, {"n": 406, "w": "translate", "p": "[trænzˈleɪt]"}, {"n": 407, "w": "dialogue", "p": "[ˈdaɪəlɔːg]"}, {"n": 408, "w": "incomprehensible", "p": "[ɪŋkɑːmprəˈhensɪbəl]"}, {"n": 409, "w": "alienation", "p": "[eɪliəˈneɪʃən]"}, {"n": 410, "w": "dramatically", "p": "[drəˈmætɪkli]"}, {"n": 411, "w": "concept", "p": "[ˈkɑːnsept]"}, {"n": 412, "w": "perceive", "p": "[pərˈsiːv]"}, {"n": 413, "w": "demand", "p": "[dɪˈmænd]"}, {"n": 414, "w": "provide", "p": "[prəˈvaɪd]"}, {"n": 415, "w": "competitive", "p": "[kəmˈpetətɪv]"}, {"n": 416, "w": "struggling", "p": "[ˈstrʌgəlɪŋ]"}, {"n": 417, "w": "reduce", "p": "[rɪˈduːs]"}, {"n": 418, "w": "stimulant", "p": "[ˈstɪmjələnt]"}, {"n": 419, "w": "attentive", "p": "[əˈtentɪv]"}, {"n": 420, "w": "have effects on", "p": "[hæv ɪˈfekts ɑːn]"}],SEG=[[0.0, 1.096], [1.396, 2.537], [2.837, 4.078], [4.378, 5.661], [5.961, 7.217], [7.517, 8.746], [9.046, 10.297], [10.597, 11.711], [12.011, 13.275], [13.575, 14.604], [14.904, 16.068], [16.368, 17.672], [17.972, 19.356], [19.656, 21.032], [21.332, 22.577], [22.877, 24.102], [24.402, 25.629], [25.929, 27.451], [27.751, 29.071], [29.371, 30.64], [30.94, 32.104], [32.404, 33.512], [33.812, 34.87], [35.17, 36.25], [36.55, 37.882], [38.182, 39.339], [39.639, 40.737], [41.037, 42.238], [42.538, 43.766], [44.066, 45.509]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 391, "w": "up front", "p": "[ʌp frʌnt]"}, {"n": 392, "w": "tragic", "p": "[ˈtrædʒɪk]"}, {"n": 393, "w": "thereafter", "p": "[ðeˈræftər]"}, {"n": 394, "w": "engaging", "p": "[ɪnˈgeɪdʒɪŋ]"}, {"n": 395, "w": "interaction", "p": "[ɪntəˈrækʃən]"}, {"n": 396, "w": "stimulate", "p": "[ˈstɪmjəleɪt]"}, {"n": 397, "w": "arithmetic", "p": "[erɪθˈmetɪk]"}, {"n": 398, "w": "previous", "p": "[ˈpriːviəs]"}, {"n": 399, "w": "literature", "p": "[ˈlɪtərətʃər]"}, {"n": 400, "w": "crucial", "p": "[ˈkruːʃəl]"}, {"n": 401, "w": "difference", "p": "[ˈdɪfərəns]"}, {"n": 402, "w": "creativity", "p": "[kriːeɪˈtɪvəti]"}, {"n": 403, "w": "organization", "p": "[ɔːrgənəˈzeɪʃən]"}, {"n": 404, "w": "conversation", "p": "[kɑːnvərˈseɪʃən]"}, {"n": 405, "w": "subtitle", "p": "[ˈsʌbtaɪtəl]"}, {"n": 406, "w": "translate", "p": "[trænzˈleɪt]"}, {"n": 407, "w": "dialogue", "p": "[ˈdaɪəlɔːg]"}, {"n": 408, "w": "incomprehensible", "p": "[ɪŋkɑːmprəˈhensɪbəl]"}, {"n": 409, "w": "alienation", "p": "[eɪliəˈneɪʃən]"}, {"n": 410, "w": "dramatically", "p": "[drəˈmætɪkli]"}, {"n": 411, "w": "concept", "p": "[ˈkɑːnsept]"}, {"n": 412, "w": "perceive", "p": "[pərˈsiːv]"}, {"n": 413, "w": "demand", "p": "[dɪˈmænd]"}, {"n": 414, "w": "provide", "p": "[prəˈvaɪd]"}, {"n": 415, "w": "competitive", "p": "[kəmˈpetətɪv]"}, {"n": 416, "w": "struggling", "p": "[ˈstrʌgəlɪŋ]"}, {"n": 417, "w": "reduce", "p": "[rɪˈduːs]"}, {"n": 418, "w": "stimulant", "p": "[ˈstɪmjələnt]"}, {"n": 419, "w": "attentive", "p": "[əˈtentɪv]"}, {"n": 420, "w": "have effects on", "p": "[hæv ɪˈfekts ɑːn]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit13.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit15.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit14.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

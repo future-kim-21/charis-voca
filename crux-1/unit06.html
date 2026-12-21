@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit05.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit07.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 201, "w": "compose", "p": "[kəmˈpoʊz]"}, {"n": 202, "w": "perfume", "p": "[pərˈfjuːm]"}, {"n": 203, "w": "notice", "p": "[ˈnoʊtəs]"}, {"n": 204, "w": "put out", "p": "[pʊt aʊt]"}, {"n": 205, "w": "lecture", "p": "[ˈlektʃər]"}, {"n": 206, "w": "cruel", "p": "[ˈkruːəl]"}, {"n": 207, "w": "sensitive", "p": "[ˈsensətɪv]"}, {"n": 208, "w": "editor", "p": "[ˈedətər]"}, {"n": 209, "w": "actually", "p": "[ˈæktʃuːəli]"}, {"n": 210, "w": "effective", "p": "[ɪˈfektɪv]"}, {"n": 211, "w": "grasp", "p": "[græsp]"}, {"n": 212, "w": "technique", "p": "[tekˈniːk]"}, {"n": 213, "w": "stare", "p": "[ster]"}, {"n": 214, "w": "situation", "p": "[sɪtʃuˈeɪʃən]"}, {"n": 215, "w": "disappointed", "p": "[dɪsəˈpɔɪntɪd]"}, {"n": 216, "w": "positive", "p": "[ˈpɑːzətɪv]"}, {"n": 217, "w": "negative", "p": "[ˈnegətɪv]"}, {"n": 218, "w": "coal", "p": "[koʊl]"}, {"n": 219, "w": "explore", "p": "[ɪkˈsplɔːr]"}, {"n": 220, "w": "produce", "p": "[prəˈduːs]"}, {"n": 221, "w": "amuse", "p": "[əˈmjuːz]"}, {"n": 222, "w": "fine", "p": "[faɪn]"}, {"n": 223, "w": "affect", "p": "[əˈfekt]"}, {"n": 224, "w": "lung", "p": "[lʌŋ]"}, {"n": 225, "w": "nuclear", "p": "[ˈnuːkliər]"}, {"n": 226, "w": "delighted", "p": "[dɪˈlaɪtəd]"}, {"n": 227, "w": "depressed", "p": "[dɪˈprest]"}, {"n": 228, "w": "address", "p": "[ˈædres]"}, {"n": 229, "w": "collection", "p": "[kəˈlekʃən]"}, {"n": 230, "w": "invention", "p": "[ɪnˈvenʃən]"}, {"n": 231, "w": "apologetic", "p": "[əpɑːləˈdʒetɪk]"}, {"n": 232, "w": "fatal", "p": "[ˈfeɪtəl]"}, {"n": 233, "w": "clerk", "p": "[klɜːrk]"}, {"n": 234, "w": "last", "p": "[læst]"}, {"n": 235, "w": "meadow", "p": "[ˈmedoʊ]"}, {"n": 236, "w": "book", "p": "[bʊk]"}, {"n": 237, "w": "donate", "p": "[ˈdoʊneɪt]"}, {"n": 238, "w": "repair", "p": "[rɪˈper]"}, {"n": 239, "w": "abroad", "p": "[əˈbrɔːd]"}, {"n": 240, "w": "cancel", "p": "[ˈkænsəl]"}],SEG=[[0.0, 1.207], [1.507, 2.67], [2.97, 4.073], [4.373, 5.468], [5.768, 6.904], [7.204, 8.185], [8.485, 9.752], [10.052, 11.073], [11.373, 12.515], [12.815, 13.988], [14.288, 15.346], [15.646, 16.77], [17.07, 18.089], [18.389, 19.719], [20.019, 21.376], [21.676, 22.872], [23.172, 24.388], [24.688, 25.651], [25.951, 27.128], [27.428, 28.52], [28.82, 29.922], [30.222, 31.231], [31.531, 32.583], [32.883, 33.865], [34.165, 35.301], [35.601, 36.705], [37.005, 38.116], [38.416, 39.51], [39.81, 40.97], [41.27, 42.502], [42.802, 44.189], [44.489, 45.558], [45.858, 46.852], [47.152, 48.179], [48.479, 49.52], [49.82, 50.783], [51.083, 52.22], [52.52, 53.584], [53.884, 54.972], [55.272, 56.369]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 201, "w": "compose", "p": "[kəmˈpoʊz]"}, {"n": 202, "w": "perfume", "p": "[pərˈfjuːm]"}, {"n": 203, "w": "notice", "p": "[ˈnoʊtəs]"}, {"n": 204, "w": "put out", "p": "[pʊt aʊt]"}, {"n": 205, "w": "lecture", "p": "[ˈlektʃər]"}, {"n": 206, "w": "cruel", "p": "[ˈkruːəl]"}, {"n": 207, "w": "sensitive", "p": "[ˈsensətɪv]"}, {"n": 208, "w": "editor", "p": "[ˈedətər]"}, {"n": 209, "w": "actually", "p": "[ˈæktʃuːəli]"}, {"n": 210, "w": "effective", "p": "[ɪˈfektɪv]"}, {"n": 211, "w": "grasp", "p": "[græsp]"}, {"n": 212, "w": "technique", "p": "[tekˈniːk]"}, {"n": 213, "w": "stare", "p": "[ster]"}, {"n": 214, "w": "situation", "p": "[sɪtʃuˈeɪʃən]"}, {"n": 215, "w": "disappointed", "p": "[dɪsəˈpɔɪntɪd]"}, {"n": 216, "w": "positive", "p": "[ˈpɑːzətɪv]"}, {"n": 217, "w": "negative", "p": "[ˈnegətɪv]"}, {"n": 218, "w": "coal", "p": "[koʊl]"}, {"n": 219, "w": "explore", "p": "[ɪkˈsplɔːr]"}, {"n": 220, "w": "produce", "p": "[prəˈduːs]"}, {"n": 221, "w": "amuse", "p": "[əˈmjuːz]"}, {"n": 222, "w": "fine", "p": "[faɪn]"}, {"n": 223, "w": "affect", "p": "[əˈfekt]"}, {"n": 224, "w": "lung", "p": "[lʌŋ]"}, {"n": 225, "w": "nuclear", "p": "[ˈnuːkliər]"}, {"n": 226, "w": "delighted", "p": "[dɪˈlaɪtəd]"}, {"n": 227, "w": "depressed", "p": "[dɪˈprest]"}, {"n": 228, "w": "address", "p": "[ˈædres]"}, {"n": 229, "w": "collection", "p": "[kəˈlekʃən]"}, {"n": 230, "w": "invention", "p": "[ɪnˈvenʃən]"}, {"n": 231, "w": "apologetic", "p": "[əpɑːləˈdʒetɪk]"}, {"n": 232, "w": "fatal", "p": "[ˈfeɪtəl]"}, {"n": 233, "w": "clerk", "p": "[klɜːrk]"}, {"n": 234, "w": "last", "p": "[læst]"}, {"n": 235, "w": "meadow", "p": "[ˈmedoʊ]"}, {"n": 236, "w": "book", "p": "[bʊk]"}, {"n": 237, "w": "donate", "p": "[ˈdoʊneɪt]"}, {"n": 238, "w": "repair", "p": "[rɪˈper]"}, {"n": 239, "w": "abroad", "p": "[əˈbrɔːd]"}, {"n": 240, "w": "cancel", "p": "[ˈkænsəl]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit05.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit07.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit06.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

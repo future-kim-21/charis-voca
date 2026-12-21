@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit18.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit20.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 541, "w": "courage", "p": "[ˈkɜːrədʒ]"}, {"n": 542, "w": "crawl", "p": "[krɔːl]"}, {"n": 543, "w": "crisis", "p": "[ˈkraɪsəs]"}, {"n": 544, "w": "crop", "p": "[krɑːp]"}, {"n": 545, "w": "crowd", "p": "[kraʊd]"}, {"n": 546, "w": "cruel", "p": "[ˈkruːəl]"}, {"n": 547, "w": "cultural", "p": "[ˈkʌltʃərəl]"}, {"n": 548, "w": "cupboard", "p": "[ˈkʌbərd]"}, {"n": 549, "w": "curtain", "p": "[ˈkɜːrtən]"}, {"n": 550, "w": "cushion", "p": "[ˈkʊʃən]"}, {"n": 551, "w": "damage", "p": "[ˈdæmədʒ]"}, {"n": 552, "w": "damp", "p": "[dæmp]"}, {"n": 553, "w": "dare", "p": "[der]"}, {"n": 554, "w": "deaf", "p": "[def]"}, {"n": 555, "w": "decrease", "p": "[dɪˈkriːs]"}, {"n": 556, "w": "defend", "p": "[dɪˈfend]"}, {"n": 557, "w": "define", "p": "[dɪˈfaɪn]"}, {"n": 558, "w": "delay", "p": "[dɪˈleɪ]"}, {"n": 559, "w": "delicate", "p": "[ˈdeləkət]"}, {"n": 560, "w": "deliver", "p": "[dɪˈlɪvər]"}, {"n": 561, "w": "deny", "p": "[dɪˈnaɪ]"}, {"n": 562, "w": "depart", "p": "[dɪˈpɑːrt]"}, {"n": 563, "w": "department", "p": "[dɪˈpɑːrtmənt]"}, {"n": 564, "w": "depth", "p": "[depθ]"}, {"n": 565, "w": "desert", "p": "[ˈdezərt]"}, {"n": 566, "w": "designer", "p": "[dɪˈzaɪnər]"}, {"n": 567, "w": "desire", "p": "[dɪˈzaɪər]"}, {"n": 568, "w": "destroy", "p": "[dɪˈstrɔɪ]"}, {"n": 569, "w": "develop", "p": "[dɪˈveləp]"}, {"n": 570, "w": "devote", "p": "[dɪˈvoʊt]"}],SEG=[[0.0, 1.092], [1.392, 2.371], [2.671, 3.841], [4.141, 5.108], [5.408, 6.423], [6.723, 7.704], [8.004, 9.169], [9.469, 10.446], [10.746, 11.799], [12.099, 13.142], [13.442, 14.49], [14.79, 15.783], [16.083, 17.039], [17.339, 18.274], [18.574, 19.729], [20.029, 21.117], [21.417, 22.534], [22.834, 23.836], [24.136, 25.302], [25.602, 26.672], [26.972, 28.005], [28.305, 29.401], [29.701, 30.858], [31.158, 32.144], [32.444, 33.575], [33.875, 34.987], [35.287, 36.389], [36.689, 37.862], [38.162, 39.185], [39.485, 40.6]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 541, "w": "courage", "p": "[ˈkɜːrədʒ]"}, {"n": 542, "w": "crawl", "p": "[krɔːl]"}, {"n": 543, "w": "crisis", "p": "[ˈkraɪsəs]"}, {"n": 544, "w": "crop", "p": "[krɑːp]"}, {"n": 545, "w": "crowd", "p": "[kraʊd]"}, {"n": 546, "w": "cruel", "p": "[ˈkruːəl]"}, {"n": 547, "w": "cultural", "p": "[ˈkʌltʃərəl]"}, {"n": 548, "w": "cupboard", "p": "[ˈkʌbərd]"}, {"n": 549, "w": "curtain", "p": "[ˈkɜːrtən]"}, {"n": 550, "w": "cushion", "p": "[ˈkʊʃən]"}, {"n": 551, "w": "damage", "p": "[ˈdæmədʒ]"}, {"n": 552, "w": "damp", "p": "[dæmp]"}, {"n": 553, "w": "dare", "p": "[der]"}, {"n": 554, "w": "deaf", "p": "[def]"}, {"n": 555, "w": "decrease", "p": "[dɪˈkriːs]"}, {"n": 556, "w": "defend", "p": "[dɪˈfend]"}, {"n": 557, "w": "define", "p": "[dɪˈfaɪn]"}, {"n": 558, "w": "delay", "p": "[dɪˈleɪ]"}, {"n": 559, "w": "delicate", "p": "[ˈdeləkət]"}, {"n": 560, "w": "deliver", "p": "[dɪˈlɪvər]"}, {"n": 561, "w": "deny", "p": "[dɪˈnaɪ]"}, {"n": 562, "w": "depart", "p": "[dɪˈpɑːrt]"}, {"n": 563, "w": "department", "p": "[dɪˈpɑːrtmənt]"}, {"n": 564, "w": "depth", "p": "[depθ]"}, {"n": 565, "w": "desert", "p": "[ˈdezərt]"}, {"n": 566, "w": "designer", "p": "[dɪˈzaɪnər]"}, {"n": 567, "w": "desire", "p": "[dɪˈzaɪər]"}, {"n": 568, "w": "destroy", "p": "[dɪˈstrɔɪ]"}, {"n": 569, "w": "develop", "p": "[dɪˈveləp]"}, {"n": 570, "w": "devote", "p": "[dɪˈvoʊt]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit18.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit20.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit19.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

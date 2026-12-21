@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit04.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit06.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 161, "w": "welfare", "p": "[ˈwelfer]"}, {"n": 162, "w": "interference", "p": "[ɪntərˈfɪrəns]"}, {"n": 163, "w": "sweep", "p": "[swiːp]"}, {"n": 164, "w": "foreground", "p": "[ˈfɔːrgraʊnd]"}, {"n": 165, "w": "background", "p": "[ˈbækgraʊnd]"}, {"n": 166, "w": "evolve", "p": "[ɪˈvɑːlv]"}, {"n": 167, "w": "convenient", "p": "[kənˈviːnjənt]"}, {"n": 168, "w": "reluctant", "p": "[rɪˈlʌktənt]"}, {"n": 169, "w": "prior", "p": "[ˈpraɪər]"}, {"n": 170, "w": "decade", "p": "[deˈkeɪd]"}, {"n": 171, "w": "mummy", "p": "[ˈmʌmi]"}, {"n": 172, "w": "identical", "p": "[aɪˈdentɪkəl]"}, {"n": 173, "w": "guilty", "p": "[ˈgɪlti]"}, {"n": 174, "w": "glitter", "p": "[ˈglɪtər]"}, {"n": 175, "w": "firm", "p": "[fɜːrm]"}, {"n": 176, "w": "consult", "p": "[kənˈsʌlt]"}, {"n": 177, "w": "transport", "p": "[trænˈspɔːrt]"}, {"n": 178, "w": "intersection", "p": "[ɪntərˈsekʃən]"}, {"n": 179, "w": "perceive", "p": "[pərˈsiːv]"}, {"n": 180, "w": "sewer", "p": "[ˈsuːər]"}, {"n": 181, "w": "polish", "p": "[ˈpɑːlɪʃ]"}, {"n": 182, "w": "establish", "p": "[ɪˈstæblɪʃ]"}, {"n": 183, "w": "provoke", "p": "[prəˈvoʊk]"}, {"n": 184, "w": "depth", "p": "[depθ]"}, {"n": 185, "w": "functional", "p": "[ˈfʌŋkʃənəl]"}, {"n": 186, "w": "purify", "p": "[ˈpjʊrəfaɪ]"}, {"n": 187, "w": "derive", "p": "[dəˈraɪv]"}, {"n": 188, "w": "objective", "p": "[əbˈdʒektɪv]"}, {"n": 189, "w": "pity", "p": "[ˈpɪti]"}, {"n": 190, "w": "observe", "p": "[əbˈzɜːrv]"}, {"n": 191, "w": "cough", "p": "[kɔːf]"}, {"n": 192, "w": "sore", "p": "[sɔːr]"}, {"n": 193, "w": "motivate", "p": "[ˈmoʊtəveɪt]"}, {"n": 194, "w": "cancer", "p": "[ˈkænsər]"}, {"n": 195, "w": "patient", "p": "[ˈpeɪʃənt]"}, {"n": 196, "w": "pursue", "p": "[pərˈsuː]"}, {"n": 197, "w": "reserve", "p": "[rɪˈzɜːrv]"}, {"n": 198, "w": "scenery", "p": "[ˈsiːnəri]"}, {"n": 199, "w": "excessive", "p": "[ɪkˈsesɪv]"}, {"n": 200, "w": "insurance", "p": "[ɪnˈʃʊrəns]"}],SEG=[[0.0, 1.14], [1.44, 2.666], [2.966, 3.98], [4.28, 5.426], [5.726, 6.981], [7.281, 8.382], [8.682, 9.91], [10.21, 11.391], [11.691, 12.713], [13.013, 14.148], [14.448, 15.492], [15.792, 16.998], [17.298, 18.474], [18.774, 19.79], [20.09, 21.095], [21.395, 22.576], [22.876, 24.157], [24.457, 25.737], [26.037, 27.145], [27.445, 28.512], [28.812, 29.89], [30.19, 31.396], [31.696, 32.78], [33.08, 34.066], [34.366, 35.547], [35.847, 37.055], [37.355, 38.468], [38.768, 40.048], [40.348, 41.349], [41.649, 42.792], [43.092, 44.008], [44.308, 45.317], [45.617, 46.836], [47.136, 48.258], [48.558, 49.667], [49.967, 51.035], [51.335, 52.436], [52.736, 53.864], [54.164, 55.401], [55.701, 56.947]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 161, "w": "welfare", "p": "[ˈwelfer]"}, {"n": 162, "w": "interference", "p": "[ɪntərˈfɪrəns]"}, {"n": 163, "w": "sweep", "p": "[swiːp]"}, {"n": 164, "w": "foreground", "p": "[ˈfɔːrgraʊnd]"}, {"n": 165, "w": "background", "p": "[ˈbækgraʊnd]"}, {"n": 166, "w": "evolve", "p": "[ɪˈvɑːlv]"}, {"n": 167, "w": "convenient", "p": "[kənˈviːnjənt]"}, {"n": 168, "w": "reluctant", "p": "[rɪˈlʌktənt]"}, {"n": 169, "w": "prior", "p": "[ˈpraɪər]"}, {"n": 170, "w": "decade", "p": "[deˈkeɪd]"}, {"n": 171, "w": "mummy", "p": "[ˈmʌmi]"}, {"n": 172, "w": "identical", "p": "[aɪˈdentɪkəl]"}, {"n": 173, "w": "guilty", "p": "[ˈgɪlti]"}, {"n": 174, "w": "glitter", "p": "[ˈglɪtər]"}, {"n": 175, "w": "firm", "p": "[fɜːrm]"}, {"n": 176, "w": "consult", "p": "[kənˈsʌlt]"}, {"n": 177, "w": "transport", "p": "[trænˈspɔːrt]"}, {"n": 178, "w": "intersection", "p": "[ɪntərˈsekʃən]"}, {"n": 179, "w": "perceive", "p": "[pərˈsiːv]"}, {"n": 180, "w": "sewer", "p": "[ˈsuːər]"}, {"n": 181, "w": "polish", "p": "[ˈpɑːlɪʃ]"}, {"n": 182, "w": "establish", "p": "[ɪˈstæblɪʃ]"}, {"n": 183, "w": "provoke", "p": "[prəˈvoʊk]"}, {"n": 184, "w": "depth", "p": "[depθ]"}, {"n": 185, "w": "functional", "p": "[ˈfʌŋkʃənəl]"}, {"n": 186, "w": "purify", "p": "[ˈpjʊrəfaɪ]"}, {"n": 187, "w": "derive", "p": "[dəˈraɪv]"}, {"n": 188, "w": "objective", "p": "[əbˈdʒektɪv]"}, {"n": 189, "w": "pity", "p": "[ˈpɪti]"}, {"n": 190, "w": "observe", "p": "[əbˈzɜːrv]"}, {"n": 191, "w": "cough", "p": "[kɔːf]"}, {"n": 192, "w": "sore", "p": "[sɔːr]"}, {"n": 193, "w": "motivate", "p": "[ˈmoʊtəveɪt]"}, {"n": 194, "w": "cancer", "p": "[ˈkænsər]"}, {"n": 195, "w": "patient", "p": "[ˈpeɪʃənt]"}, {"n": 196, "w": "pursue", "p": "[pərˈsuː]"}, {"n": 197, "w": "reserve", "p": "[rɪˈzɜːrv]"}, {"n": 198, "w": "scenery", "p": "[ˈsiːnəri]"}, {"n": 199, "w": "excessive", "p": "[ɪkˈsesɪv]"}, {"n": 200, "w": "insurance", "p": "[ɪnˈʃʊrəns]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit04.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit06.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit05.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

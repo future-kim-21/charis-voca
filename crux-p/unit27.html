@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit26.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit28.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 781, "w": "proud", "p": "[praʊd]"}, {"n": 782, "w": "purchase", "p": "[ˈpɜːrtʃəs]"}, {"n": 783, "w": "pursue", "p": "[pərˈsuː]"}, {"n": 784, "w": "quarrel", "p": "[ˈkwɔːrəl]"}, {"n": 785, "w": "quarter", "p": "[ˈkwɔːrtər]"}, {"n": 786, "w": "rebuild", "p": "[riˈbɪld]"}, {"n": 787, "w": "recall", "p": "[rɪˈkɔːl]"}, {"n": 788, "w": "recommend", "p": "[rekəˈmend]"}, {"n": 789, "w": "reflect", "p": "[rɪˈflekt]"}, {"n": 790, "w": "release", "p": "[riˈliːs]"}, {"n": 791, "w": "relieve", "p": "[rɪˈliːv]"}, {"n": 792, "w": "remain", "p": "[rɪˈmeɪn]"}, {"n": 793, "w": "remarkable", "p": "[rɪˈmɑːrkəbəl]"}, {"n": 794, "w": "repair", "p": "[rɪˈper]"}, {"n": 795, "w": "resist", "p": "[rɪˈzɪst]"}, {"n": 796, "w": "reward", "p": "[rɪˈwɔːrd]"}, {"n": 797, "w": "rhyme", "p": "[raɪm]"}, {"n": 798, "w": "rhythm", "p": "[ˈrɪðəm]"}, {"n": 799, "w": "rid", "p": "[rɪd]"}, {"n": 800, "w": "rob", "p": "[rɑːb]"}, {"n": 801, "w": "romantic", "p": "[roʊˈmæntɪk]"}, {"n": 802, "w": "rot", "p": "[rɑːt]"}, {"n": 803, "w": "rude", "p": "[ruːd]"}, {"n": 804, "w": "ruin", "p": "[ˈruːən]"}, {"n": 805, "w": "safety", "p": "[ˈseɪfti]"}, {"n": 806, "w": "sail", "p": "[seɪl]"}, {"n": 807, "w": "sample", "p": "[ˈsæmpəl]"}, {"n": 808, "w": "scene", "p": "[siːn]"}, {"n": 809, "w": "schedule", "p": "[ˈskedʒuːl]"}, {"n": 810, "w": "scratch", "p": "[skrætʃ]"}],SEG=[[0.0, 1.001], [1.301, 2.465], [2.765, 3.833], [4.133, 5.126], [5.426, 6.494], [6.794, 7.908], [8.208, 9.249], [9.549, 10.739], [11.039, 12.146], [12.446, 13.504], [13.804, 14.871], [15.171, 16.235], [16.535, 17.747], [18.047, 19.11], [19.41, 20.49], [20.79, 21.912], [22.212, 23.203], [23.503, 24.495], [24.795, 25.759], [26.059, 27.059], [27.359, 28.637], [28.937, 29.928], [30.228, 31.217], [31.517, 32.526], [32.826, 34.042], [34.342, 35.358], [35.658, 36.801], [37.101, 38.106], [38.406, 39.546], [39.846, 40.947]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 781, "w": "proud", "p": "[praʊd]"}, {"n": 782, "w": "purchase", "p": "[ˈpɜːrtʃəs]"}, {"n": 783, "w": "pursue", "p": "[pərˈsuː]"}, {"n": 784, "w": "quarrel", "p": "[ˈkwɔːrəl]"}, {"n": 785, "w": "quarter", "p": "[ˈkwɔːrtər]"}, {"n": 786, "w": "rebuild", "p": "[riˈbɪld]"}, {"n": 787, "w": "recall", "p": "[rɪˈkɔːl]"}, {"n": 788, "w": "recommend", "p": "[rekəˈmend]"}, {"n": 789, "w": "reflect", "p": "[rɪˈflekt]"}, {"n": 790, "w": "release", "p": "[riˈliːs]"}, {"n": 791, "w": "relieve", "p": "[rɪˈliːv]"}, {"n": 792, "w": "remain", "p": "[rɪˈmeɪn]"}, {"n": 793, "w": "remarkable", "p": "[rɪˈmɑːrkəbəl]"}, {"n": 794, "w": "repair", "p": "[rɪˈper]"}, {"n": 795, "w": "resist", "p": "[rɪˈzɪst]"}, {"n": 796, "w": "reward", "p": "[rɪˈwɔːrd]"}, {"n": 797, "w": "rhyme", "p": "[raɪm]"}, {"n": 798, "w": "rhythm", "p": "[ˈrɪðəm]"}, {"n": 799, "w": "rid", "p": "[rɪd]"}, {"n": 800, "w": "rob", "p": "[rɑːb]"}, {"n": 801, "w": "romantic", "p": "[roʊˈmæntɪk]"}, {"n": 802, "w": "rot", "p": "[rɑːt]"}, {"n": 803, "w": "rude", "p": "[ruːd]"}, {"n": 804, "w": "ruin", "p": "[ˈruːən]"}, {"n": 805, "w": "safety", "p": "[ˈseɪfti]"}, {"n": 806, "w": "sail", "p": "[seɪl]"}, {"n": 807, "w": "sample", "p": "[ˈsæmpəl]"}, {"n": 808, "w": "scene", "p": "[siːn]"}, {"n": 809, "w": "schedule", "p": "[ˈskedʒuːl]"}, {"n": 810, "w": "scratch", "p": "[skrætʃ]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit26.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit28.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit27.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

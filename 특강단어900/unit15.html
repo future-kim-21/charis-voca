@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit14.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit16.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 421, "w": "depress", "p": "[dɪˈpres]"}, {"n": 422, "w": "express", "p": "[ɪkˈspres]"}, {"n": 423, "w": "impress", "p": "[ɪmˈpres]"}, {"n": 424, "w": "device", "p": "[dɪˈvaɪs]"}, {"n": 425, "w": "devise", "p": "[dɪˈvaɪz]"}, {"n": 426, "w": "displace", "p": "[dɪˈspleɪs]"}, {"n": 427, "w": "display", "p": "[dɪˈspleɪ]"}, {"n": 428, "w": "dissolve", "p": "[dɪˈzɑːlv]"}, {"n": 429, "w": "resolve", "p": "[riˈzɑːlv]"}, {"n": 430, "w": "economic", "p": "[ekəˈnɑːmɪk]"}, {"n": 431, "w": "economical", "p": "[ekəˈnɑːmɪkəl]"}, {"n": 432, "w": "edition", "p": "[əˈdɪʃən]"}, {"n": 433, "w": "addition", "p": "[əˈdɪʃən]"}, {"n": 434, "w": "effective", "p": "[ɪˈfektɪv]"}, {"n": 435, "w": "efficient", "p": "[ɪˈfɪʃənt]"}, {"n": 436, "w": "elicit", "p": "[ɪˈlɪsɪt]"}, {"n": 437, "w": "illicit", "p": "[ɪˈlɪsət]"}, {"n": 438, "w": "eliminate", "p": "[ɪˈlɪməneɪt]"}, {"n": 439, "w": "illuminate", "p": "[ɪˈluːməneɪt]"}, {"n": 440, "w": "emission", "p": "[ɪˈmɪʃən]"}, {"n": 441, "w": "omission", "p": "[oʊˈmɪʃən]"}, {"n": 442, "w": "enormous", "p": "[ɪˈnɔːrməs]"}, {"n": 443, "w": "numerous", "p": "[ˈnuːmərəs]"}, {"n": 444, "w": "ensure", "p": "[ɪnˈʃʊr]"}, {"n": 445, "w": "insure", "p": "[ɪnˈʃʊr]"}, {"n": 446, "w": "assure", "p": "[əˈʃʊr]"}, {"n": 447, "w": "entire", "p": "[ɪnˈtaɪər]"}, {"n": 448, "w": "entitle", "p": "[ɪnˈtaɪtəl]"}, {"n": 449, "w": "ethical", "p": "[ˈeθɪkəl]"}, {"n": 450, "w": "ethnic", "p": "[ˈeθnɪk]"}],SEG=[[0.0, 1.091], [1.391, 2.578], [2.878, 4.013], [4.313, 5.396], [5.696, 6.83], [7.13, 8.328], [8.628, 9.76], [10.06, 11.216], [11.516, 12.638], [12.938, 14.159], [14.459, 15.756], [16.056, 17.163], [17.463, 18.562], [18.862, 20.049], [20.349, 21.505], [21.805, 22.911], [23.211, 24.358], [24.658, 25.832], [26.132, 27.332], [27.632, 28.756], [29.056, 30.23], [30.53, 31.623], [31.923, 33.078], [33.378, 34.435], [34.735, 35.817], [36.117, 37.144], [37.444, 38.613], [38.913, 40.132], [40.432, 41.538], [41.838, 42.88]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 421, "w": "depress", "p": "[dɪˈpres]"}, {"n": 422, "w": "express", "p": "[ɪkˈspres]"}, {"n": 423, "w": "impress", "p": "[ɪmˈpres]"}, {"n": 424, "w": "device", "p": "[dɪˈvaɪs]"}, {"n": 425, "w": "devise", "p": "[dɪˈvaɪz]"}, {"n": 426, "w": "displace", "p": "[dɪˈspleɪs]"}, {"n": 427, "w": "display", "p": "[dɪˈspleɪ]"}, {"n": 428, "w": "dissolve", "p": "[dɪˈzɑːlv]"}, {"n": 429, "w": "resolve", "p": "[riˈzɑːlv]"}, {"n": 430, "w": "economic", "p": "[ekəˈnɑːmɪk]"}, {"n": 431, "w": "economical", "p": "[ekəˈnɑːmɪkəl]"}, {"n": 432, "w": "edition", "p": "[əˈdɪʃən]"}, {"n": 433, "w": "addition", "p": "[əˈdɪʃən]"}, {"n": 434, "w": "effective", "p": "[ɪˈfektɪv]"}, {"n": 435, "w": "efficient", "p": "[ɪˈfɪʃənt]"}, {"n": 436, "w": "elicit", "p": "[ɪˈlɪsɪt]"}, {"n": 437, "w": "illicit", "p": "[ɪˈlɪsət]"}, {"n": 438, "w": "eliminate", "p": "[ɪˈlɪməneɪt]"}, {"n": 439, "w": "illuminate", "p": "[ɪˈluːməneɪt]"}, {"n": 440, "w": "emission", "p": "[ɪˈmɪʃən]"}, {"n": 441, "w": "omission", "p": "[oʊˈmɪʃən]"}, {"n": 442, "w": "enormous", "p": "[ɪˈnɔːrməs]"}, {"n": 443, "w": "numerous", "p": "[ˈnuːmərəs]"}, {"n": 444, "w": "ensure", "p": "[ɪnˈʃʊr]"}, {"n": 445, "w": "insure", "p": "[ɪnˈʃʊr]"}, {"n": 446, "w": "assure", "p": "[əˈʃʊr]"}, {"n": 447, "w": "entire", "p": "[ɪnˈtaɪər]"}, {"n": 448, "w": "entitle", "p": "[ɪnˈtaɪtəl]"}, {"n": 449, "w": "ethical", "p": "[ˈeθɪkəl]"}, {"n": 450, "w": "ethnic", "p": "[ˈeθnɪk]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit14.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit16.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit15.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

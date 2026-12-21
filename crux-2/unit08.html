@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit07.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit09.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 281, "w": "logical", "p": "[ˈlɑːdʒɪkəl]"}, {"n": 282, "w": "deteriorate", "p": "[dɪˈtɪriəreɪt]"}, {"n": 283, "w": "profound", "p": "[proʊˈfaʊnd]"}, {"n": 284, "w": "plausible", "p": "[ˈplɔːzəbəl]"}, {"n": 285, "w": "swallow", "p": "[ˈswɑːloʊ]"}, {"n": 286, "w": "controversy", "p": "[ˈkɑːntrəvɜːrsi]"}, {"n": 287, "w": "insight", "p": "[ˈɪnsaɪt]"}, {"n": 288, "w": "illogical", "p": "[ɪˈlɑːdʒɪkəl]"}, {"n": 289, "w": "counselor", "p": "[ˈkaʊnsələr]"}, {"n": 290, "w": "retire", "p": "[rɪˈtaɪr]"}, {"n": 291, "w": "creature", "p": "[ˈkriːtʃər]"}, {"n": 292, "w": "breeze", "p": "[briːz]"}, {"n": 293, "w": "necessary", "p": "[ˈnesəseri]"}, {"n": 294, "w": "hostile", "p": "[ˈhɑːstəl]"}, {"n": 295, "w": "explore", "p": "[ɪkˈsplɔːr]"}, {"n": 296, "w": "forecast", "p": "[ˈfɔːrkæst]"}, {"n": 297, "w": "drought", "p": "[draʊt]"}, {"n": 298, "w": "degree", "p": "[dɪˈgriː]"}, {"n": 299, "w": "humid", "p": "[ˈhjuːməd]"}, {"n": 300, "w": "shed", "p": "[ʃed]"}, {"n": 301, "w": "thorn", "p": "[θɔːrn]"}, {"n": 302, "w": "bough", "p": "[baʊ]"}, {"n": 303, "w": "escape", "p": "[ɪˈskeɪp]"}, {"n": 304, "w": "official", "p": "[əˈfɪʃəl]"}, {"n": 305, "w": "uncertain", "p": "[ənˈsɜːrtən]"}, {"n": 306, "w": "moth", "p": "[mɔːθ]"}, {"n": 307, "w": "caterpillar", "p": "[ˈkætəpɪlər]"}, {"n": 308, "w": "ruin", "p": "[ˈruːən]"}, {"n": 309, "w": "immense", "p": "[ɪˈmens]"}, {"n": 310, "w": "electricity", "p": "[ɪlekˈtrɪsəti]"}, {"n": 311, "w": "coast", "p": "[koʊst]"}, {"n": 312, "w": "landslide", "p": "[ˈlændslaɪd]"}, {"n": 313, "w": "element", "p": "[ˈeləmənt]"}, {"n": 314, "w": "disaster", "p": "[dɪˈzæstər]"}, {"n": 315, "w": "pasture", "p": "[ˈpæstʃər]"}, {"n": 316, "w": "scarecrow", "p": "[ˈskærkroʊ]"}, {"n": 317, "w": "livestock", "p": "[ˈlaɪvstɑːk]"}, {"n": 318, "w": "vineyard", "p": "[ˈvɪnjərd]"}, {"n": 319, "w": "bystander", "p": "[ˈbaɪstændər]"}, {"n": 320, "w": "fertilizer", "p": "[ˈfɜːrtəlaɪzər]"}],SEG=[[0.0, 1.21], [1.51, 2.824], [3.124, 4.261], [4.561, 5.676], [5.976, 7.072], [7.372, 8.747], [9.047, 10.196], [10.496, 11.769], [12.069, 13.262], [13.562, 14.685], [14.985, 16.109], [16.409, 17.508], [17.808, 19.071], [19.371, 20.499], [20.799, 21.976], [22.276, 23.538], [23.838, 24.868], [25.168, 26.262], [26.562, 27.554], [27.854, 28.838], [29.138, 30.178], [30.478, 31.457], [31.757, 32.835], [33.135, 34.225], [34.525, 35.784], [36.084, 37.069], [37.369, 38.594], [38.894, 39.903], [40.203, 41.243], [41.543, 42.883], [43.183, 44.203], [44.503, 45.747], [46.047, 47.077], [47.377, 48.65], [48.95, 50.175], [50.475, 51.673], [51.973, 53.287], [53.587, 54.703], [55.003, 56.243], [56.543, 57.876]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 281, "w": "logical", "p": "[ˈlɑːdʒɪkəl]"}, {"n": 282, "w": "deteriorate", "p": "[dɪˈtɪriəreɪt]"}, {"n": 283, "w": "profound", "p": "[proʊˈfaʊnd]"}, {"n": 284, "w": "plausible", "p": "[ˈplɔːzəbəl]"}, {"n": 285, "w": "swallow", "p": "[ˈswɑːloʊ]"}, {"n": 286, "w": "controversy", "p": "[ˈkɑːntrəvɜːrsi]"}, {"n": 287, "w": "insight", "p": "[ˈɪnsaɪt]"}, {"n": 288, "w": "illogical", "p": "[ɪˈlɑːdʒɪkəl]"}, {"n": 289, "w": "counselor", "p": "[ˈkaʊnsələr]"}, {"n": 290, "w": "retire", "p": "[rɪˈtaɪr]"}, {"n": 291, "w": "creature", "p": "[ˈkriːtʃər]"}, {"n": 292, "w": "breeze", "p": "[briːz]"}, {"n": 293, "w": "necessary", "p": "[ˈnesəseri]"}, {"n": 294, "w": "hostile", "p": "[ˈhɑːstəl]"}, {"n": 295, "w": "explore", "p": "[ɪkˈsplɔːr]"}, {"n": 296, "w": "forecast", "p": "[ˈfɔːrkæst]"}, {"n": 297, "w": "drought", "p": "[draʊt]"}, {"n": 298, "w": "degree", "p": "[dɪˈgriː]"}, {"n": 299, "w": "humid", "p": "[ˈhjuːməd]"}, {"n": 300, "w": "shed", "p": "[ʃed]"}, {"n": 301, "w": "thorn", "p": "[θɔːrn]"}, {"n": 302, "w": "bough", "p": "[baʊ]"}, {"n": 303, "w": "escape", "p": "[ɪˈskeɪp]"}, {"n": 304, "w": "official", "p": "[əˈfɪʃəl]"}, {"n": 305, "w": "uncertain", "p": "[ənˈsɜːrtən]"}, {"n": 306, "w": "moth", "p": "[mɔːθ]"}, {"n": 307, "w": "caterpillar", "p": "[ˈkætəpɪlər]"}, {"n": 308, "w": "ruin", "p": "[ˈruːən]"}, {"n": 309, "w": "immense", "p": "[ɪˈmens]"}, {"n": 310, "w": "electricity", "p": "[ɪlekˈtrɪsəti]"}, {"n": 311, "w": "coast", "p": "[koʊst]"}, {"n": 312, "w": "landslide", "p": "[ˈlændslaɪd]"}, {"n": 313, "w": "element", "p": "[ˈeləmənt]"}, {"n": 314, "w": "disaster", "p": "[dɪˈzæstər]"}, {"n": 315, "w": "pasture", "p": "[ˈpæstʃər]"}, {"n": 316, "w": "scarecrow", "p": "[ˈskærkroʊ]"}, {"n": 317, "w": "livestock", "p": "[ˈlaɪvstɑːk]"}, {"n": 318, "w": "vineyard", "p": "[ˈvɪnjərd]"}, {"n": 319, "w": "bystander", "p": "[ˈbaɪstændər]"}, {"n": 320, "w": "fertilizer", "p": "[ˈfɜːrtəlaɪzər]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit07.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit09.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit08.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

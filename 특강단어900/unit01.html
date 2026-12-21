@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit02.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 1, "w": "view", "p": "[vjuː]"}, {"n": 2, "w": "place", "p": "[pleɪs]"}, {"n": 3, "w": "point", "p": "[pɔɪnt]"}, {"n": 4, "w": "hold", "p": "[hoʊld]"}, {"n": 5, "w": "certain", "p": "[ˈsɜːrtən]"}, {"n": 6, "w": "approach", "p": "[əˈproʊtʃ]"}, {"n": 7, "w": "practice", "p": "[ˈpræktəs]"}, {"n": 8, "w": "nature", "p": "[ˈneɪtʃər]"}, {"n": 9, "w": "serve", "p": "[sɜːrv]"}, {"n": 10, "w": "present", "p": "[ˈprezənt] [prɪˈzent]"}, {"n": 11, "w": "right", "p": "[raɪt]"}, {"n": 12, "w": "engage", "p": "[ɪnˈgeɪdʒ]"}, {"n": 13, "w": "performance", "p": "[pərˈfɔːrməns]"}, {"n": 14, "w": "sense", "p": "[sens]"}, {"n": 15, "w": "suggest", "p": "[səˈdʒest]"}, {"n": 16, "w": "work", "p": "[wɜːrk]"}, {"n": 17, "w": "term", "p": "[tɜːrm]"}, {"n": 18, "w": "position", "p": "[pəˈzɪʃən]"}, {"n": 19, "w": "regard", "p": "[rɪˈgɑːrd]"}, {"n": 20, "w": "turn", "p": "[tɜːrn]"}, {"n": 21, "w": "key", "p": "[kiː]"}, {"n": 22, "w": "face", "p": "[feɪs]"}, {"n": 23, "w": "field", "p": "[fiːld]"}, {"n": 24, "w": "degree", "p": "[dɪˈgriː]"}, {"n": 25, "w": "draw", "p": "[drɔː]"}, {"n": 26, "w": "reflect", "p": "[rɪˈflekt]"}, {"n": 27, "w": "form", "p": "[fɔːrm]"}, {"n": 28, "w": "mean", "p": "[miːn]"}, {"n": 29, "w": "subject", "p": "[ˈsʌbdʒɪkt]"}, {"n": 30, "w": "account", "p": "[əˈkaʊnt]"}],SEG=[[0.0, 0.972], [1.272, 2.297], [2.597, 3.548], [3.848, 4.865], [5.165, 6.239], [6.539, 7.695], [7.995, 9.151], [9.451, 10.574], [10.874, 11.946], [12.246, 14.514], [14.814, 15.798], [16.098, 17.274], [17.574, 18.794], [19.094, 20.07], [20.37, 21.555], [21.855, 22.838], [23.138, 24.107], [24.407, 25.526], [25.826, 26.903], [27.203, 28.182], [28.482, 29.383], [29.683, 30.678], [30.978, 31.998], [32.298, 33.307], [33.607, 34.602], [34.902, 36.031], [36.331, 37.34], [37.64, 38.612], [38.912, 40.067], [40.367, 41.424]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 1, "w": "view", "p": "[vjuː]"}, {"n": 2, "w": "place", "p": "[pleɪs]"}, {"n": 3, "w": "point", "p": "[pɔɪnt]"}, {"n": 4, "w": "hold", "p": "[hoʊld]"}, {"n": 5, "w": "certain", "p": "[ˈsɜːrtən]"}, {"n": 6, "w": "approach", "p": "[əˈproʊtʃ]"}, {"n": 7, "w": "practice", "p": "[ˈpræktəs]"}, {"n": 8, "w": "nature", "p": "[ˈneɪtʃər]"}, {"n": 9, "w": "serve", "p": "[sɜːrv]"}, {"n": 10, "w": "present", "p": "[ˈprezənt] [prɪˈzent]"}, {"n": 11, "w": "right", "p": "[raɪt]"}, {"n": 12, "w": "engage", "p": "[ɪnˈgeɪdʒ]"}, {"n": 13, "w": "performance", "p": "[pərˈfɔːrməns]"}, {"n": 14, "w": "sense", "p": "[sens]"}, {"n": 15, "w": "suggest", "p": "[səˈdʒest]"}, {"n": 16, "w": "work", "p": "[wɜːrk]"}, {"n": 17, "w": "term", "p": "[tɜːrm]"}, {"n": 18, "w": "position", "p": "[pəˈzɪʃən]"}, {"n": 19, "w": "regard", "p": "[rɪˈgɑːrd]"}, {"n": 20, "w": "turn", "p": "[tɜːrn]"}, {"n": 21, "w": "key", "p": "[kiː]"}, {"n": 22, "w": "face", "p": "[feɪs]"}, {"n": 23, "w": "field", "p": "[fiːld]"}, {"n": 24, "w": "degree", "p": "[dɪˈgriː]"}, {"n": 25, "w": "draw", "p": "[drɔː]"}, {"n": 26, "w": "reflect", "p": "[rɪˈflekt]"}, {"n": 27, "w": "form", "p": "[fɔːrm]"}, {"n": 28, "w": "mean", "p": "[miːn]"}, {"n": 29, "w": "subject", "p": "[ˈsʌbdʒɪkt]"}, {"n": 30, "w": "account", "p": "[əˈkaʊnt]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"")document.getElementById("prev").style.visibility="hidden";
 if(!"unit02.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit01.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

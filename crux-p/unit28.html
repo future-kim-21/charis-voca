@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit27.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit29.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 811, "w": "scream", "p": "[skriːm]"}, {"n": 812, "w": "secret", "p": "[ˈsiːkrət]"}, {"n": 813, "w": "security", "p": "[sɪˈkjʊrəti]"}, {"n": 814, "w": "seldom", "p": "[ˈseldəm]"}, {"n": 815, "w": "senior", "p": "[ˈsiːnjər]"}, {"n": 816, "w": "sentence", "p": "[ˈsentəns]"}, {"n": 817, "w": "shadow", "p": "[ˈʃædoʊ]"}, {"n": 818, "w": "shift", "p": "[ʃɪft]"}, {"n": 819, "w": "shout", "p": "[ʃaʊt]"}, {"n": 820, "w": "shrink", "p": "[ʃrɪŋk]"}, {"n": 821, "w": "sketch", "p": "[sketʃ]"}, {"n": 822, "w": "slip", "p": "[slɪp]"}, {"n": 823, "w": "smooth", "p": "[smuːð]"}, {"n": 824, "w": "soldier", "p": "[ˈsoʊldʒər]"}, {"n": 825, "w": "souvenir", "p": "[suːvəˈnɪr]"}, {"n": 826, "w": "spill", "p": "[spɪl]"}, {"n": 827, "w": "spread", "p": "[spred]"}, {"n": 828, "w": "squeeze", "p": "[skwiːz]"}, {"n": 829, "w": "stable", "p": "[ˈsteɪbəl]"}, {"n": 830, "w": "statement", "p": "[ˈsteɪtmənt]"}, {"n": 831, "w": "station", "p": "[ˈsteɪʃən]"}, {"n": 832, "w": "statue", "p": "[ˈstætʃuː]"}, {"n": 833, "w": "steady", "p": "[ˈstedi]"}, {"n": 834, "w": "steam", "p": "[stiːm]"}, {"n": 835, "w": "stiff", "p": "[stɪf]"}, {"n": 836, "w": "stomach", "p": "[ˈstʌmək]"}, {"n": 837, "w": "strength", "p": "[streŋkθ]"}, {"n": 838, "w": "structure", "p": "[ˈstrʌktʃər]"}, {"n": 839, "w": "stupid", "p": "[ˈstuːpəd]"}, {"n": 840, "w": "suggest", "p": "[səˈdʒest]"}],SEG=[[0.0, 1.11], [1.41, 2.569], [2.869, 4.145], [4.445, 5.51], [5.81, 6.917], [7.217, 8.397], [8.697, 9.762], [10.062, 11.104], [11.404, 12.438], [12.738, 13.797], [14.097, 15.179], [15.479, 16.496], [16.796, 17.873], [18.173, 19.357], [19.657, 20.84], [21.14, 22.181], [22.481, 23.554], [23.854, 24.961], [25.261, 26.335], [26.635, 27.779], [28.079, 29.242], [29.542, 30.701], [31.001, 32.106], [32.406, 33.482], [33.782, 34.771], [35.071, 36.17], [36.47, 37.539], [37.839, 39.054], [39.354, 40.507], [40.807, 41.971]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 811, "w": "scream", "p": "[skriːm]"}, {"n": 812, "w": "secret", "p": "[ˈsiːkrət]"}, {"n": 813, "w": "security", "p": "[sɪˈkjʊrəti]"}, {"n": 814, "w": "seldom", "p": "[ˈseldəm]"}, {"n": 815, "w": "senior", "p": "[ˈsiːnjər]"}, {"n": 816, "w": "sentence", "p": "[ˈsentəns]"}, {"n": 817, "w": "shadow", "p": "[ˈʃædoʊ]"}, {"n": 818, "w": "shift", "p": "[ʃɪft]"}, {"n": 819, "w": "shout", "p": "[ʃaʊt]"}, {"n": 820, "w": "shrink", "p": "[ʃrɪŋk]"}, {"n": 821, "w": "sketch", "p": "[sketʃ]"}, {"n": 822, "w": "slip", "p": "[slɪp]"}, {"n": 823, "w": "smooth", "p": "[smuːð]"}, {"n": 824, "w": "soldier", "p": "[ˈsoʊldʒər]"}, {"n": 825, "w": "souvenir", "p": "[suːvəˈnɪr]"}, {"n": 826, "w": "spill", "p": "[spɪl]"}, {"n": 827, "w": "spread", "p": "[spred]"}, {"n": 828, "w": "squeeze", "p": "[skwiːz]"}, {"n": 829, "w": "stable", "p": "[ˈsteɪbəl]"}, {"n": 830, "w": "statement", "p": "[ˈsteɪtmənt]"}, {"n": 831, "w": "station", "p": "[ˈsteɪʃən]"}, {"n": 832, "w": "statue", "p": "[ˈstætʃuː]"}, {"n": 833, "w": "steady", "p": "[ˈstedi]"}, {"n": 834, "w": "steam", "p": "[stiːm]"}, {"n": 835, "w": "stiff", "p": "[stɪf]"}, {"n": 836, "w": "stomach", "p": "[ˈstʌmək]"}, {"n": 837, "w": "strength", "p": "[streŋkθ]"}, {"n": 838, "w": "structure", "p": "[ˈstrʌktʃər]"}, {"n": 839, "w": "stupid", "p": "[ˈstuːpəd]"}, {"n": 840, "w": "suggest", "p": "[səˈdʒest]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit27.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit29.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit28.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

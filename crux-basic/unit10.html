@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit09.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit11.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 271, "w": "clothes", "p": "[kloʊðz]"}, {"n": 272, "w": "diary", "p": "[ˈdaɪəri]"}, {"n": 273, "w": "donkey", "p": "[ˈdɑːŋki]"}, {"n": 274, "w": "everything", "p": "[ˈevriθɪŋ]"}, {"n": 275, "w": "smooth", "p": "[smuːð]"}, {"n": 276, "w": "rough", "p": "[rʌf]"}, {"n": 277, "w": "fortune", "p": "[ˈfɔːrtʃən]"}, {"n": 278, "w": "sore", "p": "[sɔːr]"}, {"n": 279, "w": "lie-lay-lain", "p": "[laɪ–leɪ–leɪn]"}, {"n": 280, "w": "claim", "p": "[kleɪm]"}, {"n": 281, "w": "magazine", "p": "[ˈmægəziːn]"}, {"n": 282, "w": "marble", "p": "[ˈmɑːrbəl]"}, {"n": 283, "w": "master", "p": "[ˈmæstər]"}, {"n": 284, "w": "mill", "p": "[mɪl]"}, {"n": 285, "w": "o'clock", "p": "[əˈklɑːk]"}, {"n": 286, "w": "pretend", "p": "[priˈtend]"}, {"n": 287, "w": "throat", "p": "[θroʊt]"}, {"n": 288, "w": "read-read-read", "p": "[riːd–red–red]"}, {"n": 289, "w": "score", "p": "[skɔːr]"}, {"n": 290, "w": "since", "p": "[sɪns]"}, {"n": 291, "w": "string", "p": "[strɪŋ]"}, {"n": 292, "w": "word", "p": "[wɜːrd]"}, {"n": 293, "w": "boldly", "p": "[ˈboʊldli]"}, {"n": 294, "w": "bring-brought-brought", "p": "[brɪŋ–brɔːt–brɔːt]"}, {"n": 295, "w": "continue", "p": "[kənˈtɪnju]"}, {"n": 296, "w": "tickle", "p": "[ˈtɪkəl]"}, {"n": 297, "w": "homework", "p": "[ˈhoʊmwɜːrk]"}, {"n": 298, "w": "none", "p": "[nʌn]"}, {"n": 299, "w": "officer", "p": "[ˈɔːfɪsər]"}, {"n": 300, "w": "pack", "p": "[pæk]"}],SEG=[[0.0, 1.142], [1.442, 2.574], [2.874, 4.029], [4.329, 5.468], [5.768, 6.844], [7.144, 8.086], [8.386, 9.55], [9.85, 10.859], [11.159, 14.193], [14.493, 15.484], [15.784, 17.022], [17.322, 18.366], [18.666, 19.847], [20.147, 21.078], [21.378, 22.469], [22.769, 23.861], [24.161, 25.203], [25.503, 28.507], [28.807, 29.879], [30.179, 31.191], [31.491, 32.598], [32.898, 33.945], [34.245, 35.395], [35.695, 38.844], [39.144, 40.369], [40.669, 41.687], [41.987, 43.075], [43.375, 44.336], [44.636, 45.787], [46.087, 47.028]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 271, "w": "clothes", "p": "[kloʊðz]"}, {"n": 272, "w": "diary", "p": "[ˈdaɪəri]"}, {"n": 273, "w": "donkey", "p": "[ˈdɑːŋki]"}, {"n": 274, "w": "everything", "p": "[ˈevriθɪŋ]"}, {"n": 275, "w": "smooth", "p": "[smuːð]"}, {"n": 276, "w": "rough", "p": "[rʌf]"}, {"n": 277, "w": "fortune", "p": "[ˈfɔːrtʃən]"}, {"n": 278, "w": "sore", "p": "[sɔːr]"}, {"n": 279, "w": "lie-lay-lain", "p": "[laɪ–leɪ–leɪn]"}, {"n": 280, "w": "claim", "p": "[kleɪm]"}, {"n": 281, "w": "magazine", "p": "[ˈmægəziːn]"}, {"n": 282, "w": "marble", "p": "[ˈmɑːrbəl]"}, {"n": 283, "w": "master", "p": "[ˈmæstər]"}, {"n": 284, "w": "mill", "p": "[mɪl]"}, {"n": 285, "w": "o'clock", "p": "[əˈklɑːk]"}, {"n": 286, "w": "pretend", "p": "[priˈtend]"}, {"n": 287, "w": "throat", "p": "[θroʊt]"}, {"n": 288, "w": "read-read-read", "p": "[riːd–red–red]"}, {"n": 289, "w": "score", "p": "[skɔːr]"}, {"n": 290, "w": "since", "p": "[sɪns]"}, {"n": 291, "w": "string", "p": "[strɪŋ]"}, {"n": 292, "w": "word", "p": "[wɜːrd]"}, {"n": 293, "w": "boldly", "p": "[ˈboʊldli]"}, {"n": 294, "w": "bring-brought-brought", "p": "[brɪŋ–brɔːt–brɔːt]"}, {"n": 295, "w": "continue", "p": "[kənˈtɪnju]"}, {"n": 296, "w": "tickle", "p": "[ˈtɪkəl]"}, {"n": 297, "w": "homework", "p": "[ˈhoʊmwɜːrk]"}, {"n": 298, "w": "none", "p": "[nʌn]"}, {"n": 299, "w": "officer", "p": "[ˈɔːfɪsər]"}, {"n": 300, "w": "pack", "p": "[pæk]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit09.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit11.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit10.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}

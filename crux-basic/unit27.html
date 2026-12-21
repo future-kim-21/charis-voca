@@ -31,25 +31,25 @@ nav a{color:var(--acc);text-decoration:none;font-weight:600}
 <ol id="list"></ol>
 <nav><a href="unit26.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit28.html" id="next">다음 UNIT →</a></nav>
 <script>
-const W=[{"n": 781, "w": "steal-stole-stolen", "p": "[stiːl–stoʊl–ˈstoʊlən]"}, {"n": 782, "w": "straight", "p": "[streɪt]"}, {"n": 783, "w": "wave", "p": "[weɪv]"}, {"n": 784, "w": "garbage", "p": "[ˈgɑːrbɪdʒ]"}, {"n": 785, "w": "nature", "p": "[ˈneɪtʃər]"}, {"n": 786, "w": "freezing", "p": "[ˈfriːzɪŋ]"}, {"n": 787, "w": "polar", "p": "[ˈpoʊlər]"}, {"n": 788, "w": "hot spring", "p": "[hɑːt sprɪŋ]"}, {"n": 789, "w": "insect", "p": "[ˈɪnsekt]"}, {"n": 790, "w": "feather", "p": "[ˈfeðər]"}, {"n": 791, "w": "vegetable", "p": "[ˈvedʒtəbəl]"}, {"n": 792, "w": "cabbage", "p": "[ˈkæbədʒ]"}, {"n": 793, "w": "spinach", "p": "[ˈspɪnətʃ]"}, {"n": 794, "w": "grow-grew-grown", "p": "[groʊ–gruː–groʊn]"}, {"n": 795, "w": "plant", "p": "[plænt]"}, {"n": 796, "w": "dig-dug-dug", "p": "[dɪg–dʌg–dʌg]"}, {"n": 797, "w": "treat", "p": "[triːt]"}, {"n": 798, "w": "disease", "p": "[dɪˈziːz]"}, {"n": 799, "w": "illness", "p": "[ˈɪlnəs]"}, {"n": 800, "w": "height", "p": "[haɪt]"}, {"n": 801, "w": "tongue", "p": "[tʌŋ]"}, {"n": 802, "w": "adventure", "p": "[ədˈventʃər]"}, {"n": 803, "w": "dynasty", "p": "[ˈdaɪnəsti]"}, {"n": 804, "w": "beast", "p": "[biːst]"}, {"n": 805, "w": "kingdom", "p": "[ˈkɪŋdəm]"}, {"n": 806, "w": "culture", "p": "[ˈkʌltʃər]"}, {"n": 807, "w": "craft", "p": "[kræft]"}, {"n": 808, "w": "celebrate", "p": "[ˈseləbreɪt]"}, {"n": 809, "w": "fair", "p": "[fer]"}, {"n": 810, "w": "referee", "p": "[refəˈriː]"}],SEG=[[0.0, 3.347], [3.647, 4.753], [5.053, 6.089], [6.389, 7.557], [7.857, 8.98], [9.28, 10.413], [10.713, 11.744], [12.044, 13.367], [13.667, 14.804], [15.104, 16.095], [16.395, 17.615], [17.915, 18.984], [19.284, 20.431], [20.731, 23.944], [24.244, 25.254], [25.554, 28.457], [28.757, 29.767], [30.067, 31.183], [31.483, 32.518], [32.818, 33.822], [34.122, 35.088], [35.388, 36.601], [36.901, 38.147], [38.447, 39.505], [39.805, 40.818], [41.118, 42.253], [42.553, 43.549], [43.849, 45.047], [45.347, 46.318], [46.618, 47.788]];const pad=n=>String(n).padStart(4,"0");
+const W=[{"n": 781, "w": "steal-stole-stolen", "p": "[stiːl–stoʊl–ˈstoʊlən]"}, {"n": 782, "w": "straight", "p": "[streɪt]"}, {"n": 783, "w": "wave", "p": "[weɪv]"}, {"n": 784, "w": "garbage", "p": "[ˈgɑːrbɪdʒ]"}, {"n": 785, "w": "nature", "p": "[ˈneɪtʃər]"}, {"n": 786, "w": "freezing", "p": "[ˈfriːzɪŋ]"}, {"n": 787, "w": "polar", "p": "[ˈpoʊlər]"}, {"n": 788, "w": "hot spring", "p": "[hɑːt sprɪŋ]"}, {"n": 789, "w": "insect", "p": "[ˈɪnsekt]"}, {"n": 790, "w": "feather", "p": "[ˈfeðər]"}, {"n": 791, "w": "vegetable", "p": "[ˈvedʒtəbəl]"}, {"n": 792, "w": "cabbage", "p": "[ˈkæbədʒ]"}, {"n": 793, "w": "spinach", "p": "[ˈspɪnətʃ]"}, {"n": 794, "w": "grow-grew-grown", "p": "[groʊ–gruː–groʊn]"}, {"n": 795, "w": "plant", "p": "[plænt]"}, {"n": 796, "w": "dig-dug-dug", "p": "[dɪg–dʌg–dʌg]"}, {"n": 797, "w": "treat", "p": "[triːt]"}, {"n": 798, "w": "disease", "p": "[dɪˈziːz]"}, {"n": 799, "w": "illness", "p": "[ˈɪlnəs]"}, {"n": 800, "w": "height", "p": "[haɪt]"}, {"n": 801, "w": "tongue", "p": "[tʌŋ]"}, {"n": 802, "w": "adventure", "p": "[ədˈventʃər]"}, {"n": 803, "w": "dynasty", "p": "[ˈdaɪnəsti]"}, {"n": 804, "w": "beast", "p": "[biːst]"}, {"n": 805, "w": "kingdom", "p": "[ˈkɪŋdəm]"}, {"n": 806, "w": "culture", "p": "[ˈkʌltʃər]"}, {"n": 807, "w": "craft", "p": "[kræft]"}, {"n": 808, "w": "celebrate", "p": "[ˈseləbreɪt]"}, {"n": 809, "w": "fair", "p": "[fer]"}, {"n": 810, "w": "referee", "p": "[refəˈriː]"}];const pad=n=>String(n).padStart(4,"0");
 const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
 if(!"unit26.html")document.getElementById("prev").style.visibility="hidden";
 if(!"unit28.html")document.getElementById("next").style.visibility="hidden";
 W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
-// HTML audio (plays even when the phone is on silent mode)
+// HTML audio, one file per word (plays even when the phone is on silent mode)
 try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const A=new Audio("unit27.mp3");A.preload="auto";A.setAttribute("playsinline","");
-let seq=false,idx=0,left=0,timer=null,gen=0,raf=0,endAt=0,onDone=null;
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
 function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
-function meta(){return A.readyState>=1?Promise.resolve():new Promise(r=>A.addEventListener("loadedmetadata",r,{once:true}))}
-function watch(g){if(g!==gen)return;if(A.currentTime>=endAt||A.ended){A.pause();cancelAnimationFrame(raf);const f=onDone;onDone=null;if(f)f();return}raf=requestAnimationFrame(()=>watch(g))}
-async function play(i,done){const g=++gen;cancelAnimationFrame(raf);A.pause();mark(i);
-  const [s,e]=SEG[i];endAt=e;onDone=done;
-  const p=A.play();if(A.readyState<1){try{await p}catch(x){}A.pause();await meta()}
-  if(g!==gen)return;A.currentTime=s;try{await A.play()}catch(x){return}
-  if(g===gen)watch(g)}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
 function one(i){play(i,()=>mark(-1))}
-function stop(){seq=false;gen++;clearTimeout(timer);cancelAnimationFrame(raf);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
 function next(){if(!seq)return;left--;
   if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
   idx++;if(idx>=W.length){stop();mark(-1);return}
