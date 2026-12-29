@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CHAPTER 04 발음 · 카리스영어</title>
+<style>
+:root{--ink:#14161a;--sub:#6b7280;--line:#e5e7eb;--bg:#f6f6f3;--acc:#e8772e;--hi:#fdeee3}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--acc);color:#fff;padding:22px 20px 18px}
+.brand{font-size:11px;letter-spacing:.18em;opacity:.7}
+h1{margin:6px 0 2px;font-size:26px;letter-spacing:-.01em}
+.meta{font-size:13px;opacity:.8}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 16px;display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
+.play{flex:1;height:48px;border:0;border-radius:12px;background:var(--ink);color:#fff;font-size:16px;font-weight:600}
+.play.on{background:#8a2416}
+.rep{height:48px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:14px;color:var(--ink)}
+ol{list-style:none;margin:0;padding:8px 12px 24px}
+li{display:flex;align-items:center;gap:12px;background:#fff;margin:6px 0;padding:8px 14px;min-height:54px;border-radius:12px;border:1px solid var(--line);cursor:pointer;user-select:none}
+li .n{font-size:12px;color:var(--sub);width:34px;font-variant-numeric:tabular-nums}
+li .w{flex:1;font-size:19px;font-weight:600;line-height:1.35}
+li .p{font-size:13px;font-weight:400;color:var(--sub);margin-left:0;white-space:nowrap;display:inline-block;font-family:"Segoe UI","Helvetica Neue",Arial,"Noto Sans",sans-serif}
+li .i{width:28px;height:28px;border-radius:50%;background:var(--hi);display:grid;place-items:center;color:var(--acc);font-size:12px}
+li.cur{border-color:var(--acc);background:var(--hi)}
+li.cur .i{background:var(--acc);color:#fff}
+nav{display:flex;justify-content:space-between;padding:4px 16px 36px;font-size:14px}
+nav a{color:var(--acc);text-decoration:none;font-weight:600}
+</style></head><body>
+<header><div class="brand">CHARIS ENGLISH · V단어</div><h1>CHAPTER 04</h1><div class="meta">반드시 알아야 할 숙어 · 0280 – 0343 · 단어를 누르면 발음이 나와요</div></header>
+<div class="bar"><button class="play" id="all">▶ 전체 듣기</button>
+<select class="rep" id="rep"><option value="1">1번씩</option><option value="2" selected>2번씩</option><option value="3">3번씩</option></select></div>
+<ol id="list"></ol>
+<nav><a href="chapter03.html" id="prev">← 이전 CHAPTER</a><a href="index.html">전체 목록</a><a href="chapter05.html" id="next">다음 CHAPTER →</a></nav>
+<script>
+const W=[{"n": 280, "w": "be it A or B", "p": "[bi ɪt ɔːr]"}, {"n": 281, "w": "turn sour", "p": "[tɜːrn ˈsaʊər]"}, {"n": 282, "w": "A contribute to B", "p": "[kənˈtrɪbjut tə]"}, {"n": 283, "w": "it follows that S V", "p": "[ɪt ˈfɑːloʊz ðæt]"}, {"n": 284, "w": "at best/most", "p": "[æt best / moʊst]"}, {"n": 285, "w": "at A's best/most", "p": "[æt wʌnz best / moʊst]"}, {"n": 286, "w": "at (the) worst", "p": "[æt wɜːrst]"}, {"n": 287, "w": "A is a creation of B", "p": "[ɪz ə kriˈeɪʃən əv]"}, {"n": 288, "w": "A is a product of B", "p": "[ɪz ə ˈprɑːdəkt əv]"}, {"n": 289, "w": "A is a function of B", "p": "[ɪz ə ˈfʌŋkʃən əv]"}, {"n": 290, "w": "not so much A as B", "p": "[nɑːt soʊ mʌtʃ æz]"}, {"n": 291, "w": "other than A", "p": "[ˈʌðər ðæn]"}, {"n": 292, "w": "not A until B", "p": "[nɑːt ənˈtɪl]"}, {"n": 293, "w": "removed from A", "p": "[rɪˈmuːvd frʌm]"}, {"n": 294, "w": "A is a window into B", "p": "[ɪz ə ˈwɪndoʊ ˈɪntuː]"}, {"n": 295, "w": "attend to", "p": "[əˈtend tə]"}, {"n": 296, "w": "aside from A", "p": "[əˈsaɪd frʌm]"}, {"n": 297, "w": "apart from A", "p": "[əˈpɑːrt frʌm]"}, {"n": 298, "w": "confuse A with/and B", "p": "[kənˈfjuːz wɪð / ənd]"}, {"n": 299, "w": "be programmed to V", "p": "[bi ˈproʊgræmd tə]"}, {"n": 300, "w": "distinction/gap between A and B", "p": "[dɪˈstɪŋkʃən / gæp bɪˈtwiːn ənd]"}, {"n": 301, "w": "A is to B as/what C is to D", "p": "[ɪz tə æz / wʌt ɪz tə]"}, {"n": 302, "w": "as A (형용사/부사) as B", "p": "[æz æz]"}, {"n": 303, "w": "even so", "p": "[ˈiːvɪn soʊ]"}, {"n": 304, "w": "replace A with B", "p": "[rɪˈpleɪs wɪð]"}, {"n": 305, "w": "substitute A for B", "p": "[ˈsʌbstətuːt fɔːr]"}, {"n": 306, "w": "be absorbed in A", "p": "[bi əbˈzɔːrbd ɪn]"}, {"n": 307, "w": "make a difference", "p": "[meɪk ə ˈdɪfərəns]"}, {"n": 308, "w": "as well", "p": "[æz wel]"}, {"n": 309, "w": "should S V", "p": "[ʃʊd]"}, {"n": 310, "w": "attribute A to B", "p": "[əˈtrɪbjuːt tə]"}, {"n": 311, "w": "attribute", "p": "[ˈætrəbjuːt]"}, {"n": 312, "w": "draw on A", "p": "[drɔː ɑːn]"}, {"n": 313, "w": "draw", "p": "[drɔː]"}, {"n": 314, "w": "as far as", "p": "[æz fɑːr æz]"}, {"n": 315, "w": "argue for/against", "p": "[ˈɑːrgju fɔːr / əˈgenst]"}, {"n": 316, "w": "argument for/against", "p": "[ˈɑːrgjəmənt fɔːr / əˈgenst]"}, {"n": 317, "w": "in need", "p": "[ɪn niːd]"}, {"n": 318, "w": "be on the same page", "p": "[bi ɑːn ðə seɪm peɪdʒ]"}, {"n": 319, "w": "tap into", "p": "[tæp ˈɪntuː]"}, {"n": 320, "w": "tap", "p": "[tæp]"}, {"n": 321, "w": "in and of itself", "p": "[ɪn ənd əv ɪtˈself]"}, {"n": 322, "w": "having said that", "p": "[ˈhævɪŋ sed ðæt]"}, {"n": 323, "w": "Chances are S V", "p": "[ˈtʃænsəz ɑːr]"}, {"n": 324, "w": "take over", "p": "[teɪk ˈoʊvər]"}, {"n": 325, "w": "give rise to", "p": "[gɪv raɪz tə]"}, {"n": 326, "w": "take place", "p": "[teɪk pleɪs]"}, {"n": 327, "w": "lay off", "p": "[leɪ ɔːf]"}, {"n": 328, "w": "layoff", "p": "[ˈleɪɔːf]"}, {"n": 329, "w": "nothing but", "p": "[ˈnʌθɪŋ bʌt]"}, {"n": 330, "w": "rule out", "p": "[ruːl aʊt]"}, {"n": 331, "w": "in V-ing", "p": "[ɪn]"}, {"n": 332, "w": "deal with", "p": "[diːl wɪð]"}, {"n": 333, "w": "rob A of B", "p": "[rɑːb əv]"}, {"n": 334, "w": "cannot but + 동사원형", "p": "[ˈkænət bʌt]"}, {"n": 335, "w": "cannot help + V-ing", "p": "[ˈkænət help]"}, {"n": 336, "w": "cannot help but + 동사원형", "p": "[ˈkænət help bʌt]"}, {"n": 337, "w": "give away", "p": "[gɪv əˈweɪ]"}, {"n": 338, "w": "It is (not) that S V", "p": "[ɪt ɪz ðæt]"}, {"n": 339, "w": "This is not to say that A", "p": "[ðɪs ɪz nɑːt tə seɪ ðæt]"}, {"n": 340, "w": "boil down to A", "p": "[bɔɪl daʊn tə]"}, {"n": 341, "w": "narrow down to A", "p": "[ˈnæroʊ daʊn tə]"}, {"n": 342, "w": "(be) reduced to A", "p": "[rəˈduːst tə]"}, {"n": 343, "w": "give way to", "p": "[gɪv weɪ tə]"}];const pad=n=>String(n).padStart(4,"0");
+const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
+if(!"chapter03.html")document.getElementById("prev").style.visibility="hidden";
+if(!"chapter05.html")document.getElementById("next").style.visibility="hidden";
+W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
+// HTML audio, one file per word (plays even when the phone is on silent mode)
+try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
+function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
+function one(i){play(i,()=>mark(-1))}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function next(){if(!seq)return;left--;
+  if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
+  idx++;if(idx>=W.length){stop();mark(-1);return}
+  left=+R.value;timer=setTimeout(()=>{play(idx,next);L.children[idx].scrollIntoView({block:"center",behavior:"smooth"})},900)}
+B.onclick=()=>{if(seq){stop();mark(-1);return}seq=true;idx=0;left=+R.value;B.textContent="■ 멈추기";B.classList.add("on");play(0,next);L.children[0].scrollIntoView({block:"center",behavior:"smooth"})};
+</script></body></html>

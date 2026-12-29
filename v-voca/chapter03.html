@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CHAPTER 03 발음 · 카리스영어</title>
+<style>
+:root{--ink:#14161a;--sub:#6b7280;--line:#e5e7eb;--bg:#f6f6f3;--acc:#e8772e;--hi:#fdeee3}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--acc);color:#fff;padding:22px 20px 18px}
+.brand{font-size:11px;letter-spacing:.18em;opacity:.7}
+h1{margin:6px 0 2px;font-size:26px;letter-spacing:-.01em}
+.meta{font-size:13px;opacity:.8}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 16px;display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
+.play{flex:1;height:48px;border:0;border-radius:12px;background:var(--ink);color:#fff;font-size:16px;font-weight:600}
+.play.on{background:#8a2416}
+.rep{height:48px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:14px;color:var(--ink)}
+ol{list-style:none;margin:0;padding:8px 12px 24px}
+li{display:flex;align-items:center;gap:12px;background:#fff;margin:6px 0;padding:8px 14px;min-height:54px;border-radius:12px;border:1px solid var(--line);cursor:pointer;user-select:none}
+li .n{font-size:12px;color:var(--sub);width:34px;font-variant-numeric:tabular-nums}
+li .w{flex:1;font-size:19px;font-weight:600;line-height:1.35}
+li .p{font-size:13px;font-weight:400;color:var(--sub);margin-left:0;white-space:nowrap;display:inline-block;font-family:"Segoe UI","Helvetica Neue",Arial,"Noto Sans",sans-serif}
+li .i{width:28px;height:28px;border-radius:50%;background:var(--hi);display:grid;place-items:center;color:var(--acc);font-size:12px}
+li.cur{border-color:var(--acc);background:var(--hi)}
+li.cur .i{background:var(--acc);color:#fff}
+nav{display:flex;justify-content:space-between;padding:4px 16px 36px;font-size:14px}
+nav a{color:var(--acc);text-decoration:none;font-weight:600}
+</style></head><body>
+<header><div class="brand">CHARIS ENGLISH · V단어</div><h1>CHAPTER 03</h1><div class="meta">다 아니? · 0139 – 0279 · 단어를 누르면 발음이 나와요</div></header>
+<div class="bar"><button class="play" id="all">▶ 전체 듣기</button>
+<select class="rep" id="rep"><option value="1">1번씩</option><option value="2" selected>2번씩</option><option value="3">3번씩</option></select></div>
+<ol id="list"></ol>
+<nav><a href="chapter02.html" id="prev">← 이전 CHAPTER</a><a href="index.html">전체 목록</a><a href="chapter04.html" id="next">다음 CHAPTER →</a></nav>
+<script>
+const W=[{"n": 139, "w": "establish", "p": "[ɪˈstæblɪʃ]"}, {"n": 140, "w": "established", "p": "[ɪˈstæblɪʃt]"}, {"n": 141, "w": "even", "p": "[ˈiːvɪn]"}, {"n": 142, "w": "uneven", "p": "[ʌnˈiːvən]"}, {"n": 143, "w": "evenly", "p": "[ˈiːvənli]"}, {"n": 144, "w": "unevenly", "p": "[ʌnˈiːvənli]"}, {"n": 145, "w": "odd", "p": "[ɑːd]"}, {"n": 146, "w": "odds", "p": "[ɑːdz]"}, {"n": 147, "w": "mean", "p": "[miːn]"}, {"n": 148, "w": "means", "p": "[miːnz]"}, {"n": 149, "w": "claim", "p": "[kleɪm]"}, {"n": 150, "w": "subject", "p": "[ˈsʌbdʒɪkt]"}, {"n": 151, "w": "contemporary", "p": "[kənˈtempəreri]"}, {"n": 152, "w": "demand", "p": "[dɪˈmænd]"}, {"n": 153, "w": "demanding", "p": "[dɪˈmændɪŋ]"}, {"n": 154, "w": "consequence", "p": "[ˈkɑːnsəkwəns]"}, {"n": 155, "w": "consequential", "p": "[kɑːnsəˈkwenʃəl]"}, {"n": 156, "w": "scale", "p": "[skeɪl]"}, {"n": 157, "w": "provide", "p": "[prəˈvaɪd]"}, {"n": 158, "w": "provision", "p": "[prəˈvɪʒən]"}, {"n": 159, "w": "providing/provided S V", "p": "[prəˈvaɪdɪŋ / prəˈvaɪdɪd]"}, {"n": 160, "w": "rather", "p": "[ˈræðər]"}, {"n": 161, "w": "A rather than B", "p": "[ˈræðər ðæn]"}, {"n": 162, "w": "instead", "p": "[ɪnˈsted]"}, {"n": 163, "w": "game", "p": "[geɪm]"}, {"n": 164, "w": "motor", "p": "[ˈmoʊtər]"}, {"n": 165, "w": "rate", "p": "[reɪt]"}, {"n": 166, "w": "contain", "p": "[kənˈteɪn]"}, {"n": 167, "w": "vehicle", "p": "[ˈviːhɪkəl]"}, {"n": 168, "w": "flavor", "p": "[ˈfleɪvər]"}, {"n": 169, "w": "celebrity", "p": "[səˈlebrɪti]"}, {"n": 170, "w": "virtual", "p": "[ˈvɜːrtʃuəl]"}, {"n": 171, "w": "virtually", "p": "[ˈvɜːrtʃuəli]"}, {"n": 172, "w": "scarce", "p": "[skers]"}, {"n": 173, "w": "scarcity", "p": "[ˈskersɪti]"}, {"n": 174, "w": "scarcely", "p": "[ˈskersli]"}, {"n": 175, "w": "grant", "p": "[grænt]"}, {"n": 176, "w": "take A for granted", "p": "[teɪk fɔːr ˈgræntəd]"}, {"n": 177, "w": "Granted (that) S V", "p": "[ˈgræntəd]"}, {"n": 178, "w": "engage", "p": "[ɪnˈgeɪdʒ]"}, {"n": 179, "w": "colony", "p": "[ˈkɑːləni]"}, {"n": 180, "w": "settle", "p": "[ˈsetəl]"}, {"n": 181, "w": "dispute", "p": "[dɪsˈpjuːt]"}, {"n": 182, "w": "undisputed", "p": "[ʌndɪsˈpjuːtɪd]"}, {"n": 183, "w": "context", "p": "[ˈkɑːntekst]"}, {"n": 184, "w": "break", "p": "[breɪk]"}, {"n": 185, "w": "relevant", "p": "[ˈreləvənt]"}, {"n": 186, "w": "appreciate", "p": "[əˈpriːʃieɪt]"}, {"n": 187, "w": "except", "p": "[ɪkˈsept]"}, {"n": 188, "w": "exceptional", "p": "[ɪkˈsepʃənəl]"}, {"n": 189, "w": "exceptionally", "p": "[ɪkˈsepʃənəli]"}, {"n": 190, "w": "credit", "p": "[ˈkredət]"}, {"n": 191, "w": "A be credited to B", "p": "[bi ˈkredətəd tə]"}, {"n": 192, "w": "A be attributed to B", "p": "[bi əˈtrɪbjətɪd tə]"}, {"n": 193, "w": "frequency", "p": "[ˈfriːkwənsi]"}, {"n": 194, "w": "count", "p": "[kaʊnt]"}, {"n": 195, "w": "count on A", "p": "[kaʊnt ɑːn]"}, {"n": 196, "w": "count A as B", "p": "[kaʊnt æz]"}, {"n": 197, "w": "count A in B", "p": "[kaʊnt ɪn]"}, {"n": 198, "w": "case", "p": "[keɪs]"}, {"n": 199, "w": "the case", "p": "[ðə keɪs]"}, {"n": 200, "w": "make the case", "p": "[meɪk ðə keɪs]"}, {"n": 201, "w": "inquire", "p": "[ɪnˈkwaɪr]"}, {"n": 202, "w": "inquiry", "p": "[ɪnˈkwaɪəri]"}, {"n": 203, "w": "positive", "p": "[ˈpɑːzətɪv]"}, {"n": 204, "w": "negative", "p": "[ˈnegətɪv]"}, {"n": 205, "w": "chemistry", "p": "[ˈkeməstri]"}, {"n": 206, "w": "cell", "p": "[sel]"}, {"n": 207, "w": "contract", "p": "[ˈkɑːntrækt]"}, {"n": 208, "w": "register", "p": "[ˈredʒɪstər]"}, {"n": 209, "w": "agent", "p": "[ˈeɪdʒənt]"}, {"n": 210, "w": "agency", "p": "[ˈeɪdʒənsi]"}, {"n": 211, "w": "figure", "p": "[ˈfɪgjər]"}, {"n": 212, "w": "figure out", "p": "[ˈfɪgjər aʊt]"}, {"n": 213, "w": "account", "p": "[əˈkaʊnt]"}, {"n": 214, "w": "accountable", "p": "[əˈkaʊntəbəl]"}, {"n": 215, "w": "unaccountable", "p": "[ʌnəˈkaʊntəbəl]"}, {"n": 216, "w": "take A into account", "p": "[teɪk ˈɪntuː əˈkaʊnt]"}, {"n": 217, "w": "account for A", "p": "[əˈkaʊnt fɔːr]"}, {"n": 218, "w": "edge", "p": "[edʒ]"}, {"n": 219, "w": "reward", "p": "[rɪˈwɔːrd]"}, {"n": 220, "w": "rewarding", "p": "[rɪˈwɔːrdɪŋ]"}, {"n": 221, "w": "substance", "p": "[ˈsʌbstəns]"}, {"n": 222, "w": "substantial", "p": "[səbˈstænʃəl]"}, {"n": 223, "w": "substantially", "p": "[səbˈstænʃəli]"}, {"n": 224, "w": "originate", "p": "[əˈrɪdʒəneɪt]"}, {"n": 225, "w": "original", "p": "[əˈrɪdʒənəl]"}, {"n": 226, "w": "originality", "p": "[ərɪdʒəˈnælɪti]"}, {"n": 227, "w": "measure", "p": "[ˈmeʒər]"}, {"n": 228, "w": "address", "p": "[ˈædres]"}, {"n": 229, "w": "represent", "p": "[reprɪˈzent]"}, {"n": 230, "w": "compound", "p": "[ˈkɑːmpaʊnd]"}, {"n": 231, "w": "observe", "p": "[əbˈzɜːrv]"}, {"n": 232, "w": "observation", "p": "[ɑːbzərˈveɪʃən]"}, {"n": 233, "w": "observance", "p": "[əbˈzɜːrvəns]"}, {"n": 234, "w": "anchor", "p": "[ˈæŋkər]"}, {"n": 235, "w": "margin", "p": "[ˈmɑːrdʒən]"}, {"n": 236, "w": "marginal", "p": "[ˈmɑːrdʒənəl]"}, {"n": 237, "w": "marginalize", "p": "[ˈmɑːrdʒɪnəlaɪz]"}, {"n": 238, "w": "shallow", "p": "[ˈʃæloʊ]"}, {"n": 239, "w": "respect", "p": "[rɪˈspekt]"}, {"n": 240, "w": "respectable", "p": "[rɪˈspektəbəl]"}, {"n": 241, "w": "respective", "p": "[rɪˈspektɪv]"}, {"n": 242, "w": "respectively", "p": "[rɪˈspektɪvli]"}, {"n": 243, "w": "property", "p": "[ˈprɑːpərti]"}, {"n": 244, "w": "rough", "p": "[rʌf]"}, {"n": 245, "w": "successful", "p": "[səkˈsesfəl]"}, {"n": 246, "w": "succeed", "p": "[səkˈsiːd]"}, {"n": 247, "w": "successive", "p": "[səkˈsesɪv]"}, {"n": 248, "w": "succession", "p": "[səkˈseʃən]"}, {"n": 249, "w": "custom", "p": "[ˈkʌstəm]"}, {"n": 250, "w": "customize", "p": "[ˈkʌstəmaɪz]"}, {"n": 251, "w": "customization", "p": "[kʌstəməˈzeɪʃən]"}, {"n": 252, "w": "climate", "p": "[ˈklaɪmət]"}, {"n": 253, "w": "pitch", "p": "[pɪtʃ]"}, {"n": 254, "w": "cast", "p": "[kæst]"}, {"n": 255, "w": "score", "p": "[skɔːr]"}, {"n": 256, "w": "scores of", "p": "[skɔːrz əv]"}, {"n": 257, "w": "integrate", "p": "[ˈɪntəgreɪt]"}, {"n": 258, "w": "integral", "p": "[ˈɪntəgrəl]"}, {"n": 259, "w": "integrity", "p": "[ɪnˈtegrəti]"}, {"n": 260, "w": "mark", "p": "[mɑːrk]"}, {"n": 261, "w": "condition", "p": "[kənˈdɪʃən]"}, {"n": 262, "w": "unconditional", "p": "[ʌnkənˈdɪʃənəl]"}, {"n": 263, "w": "precondition", "p": "[priːkənˈdɪʃən]"}, {"n": 264, "w": "minute", "p": "[ˈmɪnɪt / maɪˈnuːt]"}, {"n": 265, "w": "invariable", "p": "[ɪnˈveriəbəl]"}, {"n": 266, "w": "invariably", "p": "[ɪnˈveriəbli]"}, {"n": 267, "w": "question", "p": "[ˈkwestʃən]"}, {"n": 268, "w": "immune", "p": "[ɪˈmjuːn]"}, {"n": 269, "w": "be immune to A", "p": "[bi ɪˈmjuːn tə]"}, {"n": 270, "w": "light", "p": "[laɪt]"}, {"n": 271, "w": "in this light", "p": "[ɪn ðɪs laɪt]"}, {"n": 272, "w": "sound", "p": "[saʊnd]"}, {"n": 273, "w": "fine", "p": "[faɪn]"}, {"n": 274, "w": "treat", "p": "[triːt]"}, {"n": 275, "w": "retreat", "p": "[rɪˈtriːt]"}, {"n": 276, "w": "treaty", "p": "[ˈtriːti]"}, {"n": 277, "w": "authorize", "p": "[ˈɔːθəraɪz]"}, {"n": 278, "w": "authorized", "p": "[ˈɔːθəraɪzd]"}, {"n": 279, "w": "mechanical", "p": "[məˈkænɪkəl]"}];const pad=n=>String(n).padStart(4,"0");
+const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
+if(!"chapter02.html")document.getElementById("prev").style.visibility="hidden";
+if(!"chapter04.html")document.getElementById("next").style.visibility="hidden";
+W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
+// HTML audio, one file per word (plays even when the phone is on silent mode)
+try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
+function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
+function one(i){play(i,()=>mark(-1))}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function next(){if(!seq)return;left--;
+  if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
+  idx++;if(idx>=W.length){stop();mark(-1);return}
+  left=+R.value;timer=setTimeout(()=>{play(idx,next);L.children[idx].scrollIntoView({block:"center",behavior:"smooth"})},900)}
+B.onclick=()=>{if(seq){stop();mark(-1);return}seq=true;idx=0;left=+R.value;B.textContent="■ 멈추기";B.classList.add("on");play(0,next);L.children[0].scrollIntoView({block:"center",behavior:"smooth"})};
+</script></body></html>
