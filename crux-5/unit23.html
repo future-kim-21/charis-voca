@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UNIT 23 발음 · 카리스영어 900</title>
+<style>
+:root{--ink:#14161a;--sub:#6b7280;--line:#e5e7eb;--bg:#f6f6f3;--acc:#1b1b3a;--hi:#e9e9f1}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--acc);color:#fff;padding:22px 20px 18px}
+.brand{font-size:11px;letter-spacing:.18em;opacity:.7}
+h1{margin:6px 0 2px;font-size:26px;letter-spacing:-.01em}
+.meta{font-size:13px;opacity:.8}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 16px;display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
+.play{flex:1;height:48px;border:0;border-radius:12px;background:var(--ink);color:#fff;font-size:16px;font-weight:600}
+.play.on{background:#8a2416}
+.rep{height:48px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:14px;color:var(--ink)}
+ol{list-style:none;margin:0;padding:8px 12px 24px}
+li{display:flex;align-items:center;gap:12px;background:#fff;margin:6px 0;padding:8px 14px;min-height:54px;border-radius:12px;border:1px solid var(--line);cursor:pointer;user-select:none}
+li .n{font-size:12px;color:var(--sub);width:34px;font-variant-numeric:tabular-nums}
+li .w{flex:1;font-size:19px;font-weight:600;line-height:1.35}
+li .p{font-size:13px;font-weight:400;color:var(--sub);margin-left:0;white-space:nowrap;display:inline-block;font-family:"Segoe UI","Helvetica Neue",Arial,"Noto Sans",sans-serif}
+li .i{width:28px;height:28px;border-radius:50%;background:var(--hi);display:grid;place-items:center;color:var(--acc);font-size:12px}
+li.cur{border-color:var(--acc);background:var(--hi)}
+li.cur .i{background:var(--acc);color:#fff}
+nav{display:flex;justify-content:space-between;padding:4px 16px 36px;font-size:14px}
+nav a{color:var(--acc);text-decoration:none;font-weight:600}
+</style></head><body>
+<header><div class="brand">CHARIS ENGLISH · CRUX VOCA 5</div><h1>UNIT 23</h1><div class="meta">CRUX VOCA 5 · 1321 – 1380 · 단어를 누르면 발음이 나와요</div></header>
+<div class="bar"><button class="play" id="all">▶ 전체 듣기</button>
+<select class="rep" id="rep"><option value="1">1번씩</option><option value="2" selected>2번씩</option><option value="3">3번씩</option></select></div>
+<ol id="list"></ol>
+<nav><a href="unit22.html" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit24.html" id="next">다음 UNIT →</a></nav>
+<script>
+const W=[{"n": 1321, "w": "content", "p": "[ˈkɑːntent]"}, {"n": 1322, "w": "emergence", "p": "[ɪˈmɜːrdʒəns]"}, {"n": 1323, "w": "concentration", "p": "[kɑːnsənˈtreɪʃən]"}, {"n": 1324, "w": "million", "p": "[ˈmɪljən]"}, {"n": 1325, "w": "thus", "p": "[ðʌs]"}, {"n": 1326, "w": "sustain", "p": "[səˈsteɪn]"}, {"n": 1327, "w": "consequence", "p": "[ˈkɑːnsəkwəns]"}, {"n": 1328, "w": "primordial", "p": "[prɪˈmɔːrdiəl]"}, {"n": 1329, "w": "sulfur dioxide", "p": "[ˈsʌlfər daɪˈɑːksaɪd]"}, {"n": 1330, "w": "primary", "p": "[ˈpraɪmeri]"}, {"n": 1331, "w": "take on", "p": "[teɪk ɑːn]"}, {"n": 1332, "w": "significance", "p": "[səgˈnɪfɪkəns]"}, {"n": 1333, "w": "inner", "p": "[ˈɪnər]"}, {"n": 1334, "w": "interact", "p": "[ɪntəˈrækt]"}, {"n": 1335, "w": "be embedded in", "p": "[bi ɪmˈbedɪd ɪn]"}, {"n": 1336, "w": "recall", "p": "[rɪˈkɔːl]"}, {"n": 1337, "w": "passing", "p": "[ˈpæsɪŋ]"}, {"n": 1338, "w": "neutral", "p": "[ˈnuːtrəl]"}, {"n": 1339, "w": "extremely", "p": "[ɪkˈstriːmli]"}, {"n": 1340, "w": "key", "p": "[kiː]"}, {"n": 1341, "w": "presence", "p": "[ˈprezəns]"}, {"n": 1342, "w": "ensure", "p": "[ɪnˈʃʊr]"}, {"n": 1343, "w": "encode", "p": "[ɪnˈkoʊd]"}, {"n": 1344, "w": "enhance", "p": "[ɪnˈhæns]"}, {"n": 1345, "w": "contextual", "p": "[kɑːnˈtekstʃuːəl]"}, {"n": 1346, "w": "recreation", "p": "[rekriˈeɪʃən]"}, {"n": 1347, "w": "context", "p": "[ˈkɑːntekst]"}, {"n": 1348, "w": "facilitate", "p": "[fəˈsɪləteɪt]"}, {"n": 1349, "w": "re-hearing", "p": "[reɪ-ˈhiːrɪŋ]"}, {"n": 1350, "w": "activate", "p": "[ˈæktəveɪt]"}, {"n": 1351, "w": "intensely", "p": "[ɪnˈtensli]"}, {"n": 1352, "w": "vivid", "p": "[ˈvɪvəd]"}, {"n": 1353, "w": "evocative", "p": "[ɪˈvɑːkətɪv]"}, {"n": 1354, "w": "retrieval", "p": "[rɪˈtriːvəl]"}, {"n": 1355, "w": "impose ~ on", "p": "[ɪmˈpoʊz ɑːn]"}, {"n": 1356, "w": "the other way around", "p": "[ðə ˈʌðər weɪ əˈraʊnd]"}, {"n": 1357, "w": "clearest", "p": "[ˈklɪrɪst]"}, {"n": 1358, "w": "biomass", "p": "[ˈbaɪəmæs]"}, {"n": 1359, "w": "mammal", "p": "[ˈmæməl]"}, {"n": 1360, "w": "two-thirds", "p": "[tuː-θɜːrdz]"}, {"n": 1361, "w": "North America", "p": "[nɔːrθ əˈmerəkə]"}, {"n": 1362, "w": "one-eighth", "p": "[wʌn-eɪtθ]"}, {"n": 1363, "w": "Industrial Era", "p": "[ɪnˈdʌstriəl ˈerə]"}, {"n": 1364, "w": "population", "p": "[pɑːpjəˈleɪʃən]"}, {"n": 1365, "w": "explode", "p": "[ɪkˈsploʊd]"}, {"n": 1366, "w": "industrial scale", "p": "[ɪnˈdʌstriəl skeɪl]"}, {"n": 1367, "w": "balance", "p": "[ˈbæləns]"}, {"n": 1368, "w": "shift", "p": "[ʃɪft]"}, {"n": 1369, "w": "times", "p": "[taɪmz]"}, {"n": 1370, "w": "combined", "p": "[kəmˈbaɪnd]"}, {"n": 1371, "w": "add in", "p": "[æd ɪn]"}, {"n": 1372, "w": "domesticate", "p": "[dəˈmestəkeɪt]"}, {"n": 1373, "w": "cattle", "p": "[ˈkætəl]"}, {"n": 1374, "w": "sheep", "p": "[ʃiːp]"}, {"n": 1375, "w": "and so on", "p": "[ənd soʊ ɑːn]"}, {"n": 1376, "w": "comparison", "p": "[kəmˈperəsən]"}, {"n": 1377, "w": "truly", "p": "[ˈtruːli]"}, {"n": 1378, "w": "ridiculous", "p": "[rɪˈdɪkjələs]"}, {"n": 1379, "w": "tamed", "p": "[teɪmd]"}, {"n": 1380, "w": "mammalian", "p": "[məˈmeɪliən]"}];const pad=n=>String(n).padStart(4,"0");
+const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
+if(!"unit22.html")document.getElementById("prev").style.visibility="hidden";
+if(!"unit24.html")document.getElementById("next").style.visibility="hidden";
+W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
+// HTML audio, one file per word (plays even when the phone is on silent mode)
+try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
+function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
+function one(i){play(i,()=>mark(-1))}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function next(){if(!seq)return;left--;
+  if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
+  idx++;if(idx>=W.length){stop();mark(-1);return}
+  left=+R.value;timer=setTimeout(()=>{play(idx,next);L.children[idx].scrollIntoView({block:"center",behavior:"smooth"})},900)}
+B.onclick=()=>{if(seq){stop();mark(-1);return}seq=true;idx=0;left=+R.value;B.textContent="■ 멈추기";B.classList.add("on");play(0,next);L.children[0].scrollIntoView({block:"center",behavior:"smooth"})};
+</script></body></html>

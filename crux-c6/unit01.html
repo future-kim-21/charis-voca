@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UNIT 01 발음 · 카리스영어 900</title>
+<style>
+:root{--ink:#14161a;--sub:#6b7280;--line:#e5e7eb;--bg:#f6f6f3;--acc:#1b1b3a;--hi:#e9e9f1}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--acc);color:#fff;padding:22px 20px 18px}
+.brand{font-size:11px;letter-spacing:.18em;opacity:.7}
+h1{margin:6px 0 2px;font-size:26px;letter-spacing:-.01em}
+.meta{font-size:13px;opacity:.8}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 16px;display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
+.play{flex:1;height:48px;border:0;border-radius:12px;background:var(--ink);color:#fff;font-size:16px;font-weight:600}
+.play.on{background:#8a2416}
+.rep{height:48px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:14px;color:var(--ink)}
+ol{list-style:none;margin:0;padding:8px 12px 24px}
+li{display:flex;align-items:center;gap:12px;background:#fff;margin:6px 0;padding:8px 14px;min-height:54px;border-radius:12px;border:1px solid var(--line);cursor:pointer;user-select:none}
+li .n{font-size:12px;color:var(--sub);width:34px;font-variant-numeric:tabular-nums}
+li .w{flex:1;font-size:19px;font-weight:600;line-height:1.35}
+li .p{font-size:13px;font-weight:400;color:var(--sub);margin-left:0;white-space:nowrap;display:inline-block;font-family:"Segoe UI","Helvetica Neue",Arial,"Noto Sans",sans-serif}
+li .i{width:28px;height:28px;border-radius:50%;background:var(--hi);display:grid;place-items:center;color:var(--acc);font-size:12px}
+li.cur{border-color:var(--acc);background:var(--hi)}
+li.cur .i{background:var(--acc);color:#fff}
+nav{display:flex;justify-content:space-between;padding:4px 16px 36px;font-size:14px}
+nav a{color:var(--acc);text-decoration:none;font-weight:600}
+</style></head><body>
+<header><div class="brand">CHARIS ENGLISH · CRUX VOCA C6</div><h1>UNIT 01</h1><div class="meta">CRUX VOCA C6 · 0001 – 0080 · 단어를 누르면 발음이 나와요</div></header>
+<div class="bar"><button class="play" id="all">▶ 전체 듣기</button>
+<select class="rep" id="rep"><option value="1">1번씩</option><option value="2" selected>2번씩</option><option value="3">3번씩</option></select></div>
+<ol id="list"></ol>
+<nav><a href="" id="prev">← 이전 UNIT</a><a href="index.html">전체 목록</a><a href="unit02.html" id="next">다음 UNIT →</a></nav>
+<script>
+const W=[{"n": 1, "w": "drive", "p": "[draɪv]"}, {"n": 2, "w": "donation", "p": "[doʊˈneɪʃən]"}, {"n": 3, "w": "drop off", "p": "[drɑːp ɔːf]"}, {"n": 4, "w": "non-perishable", "p": "[nɑːn-ˈperɪʃəbəl]"}, {"n": 5, "w": "packaged", "p": "[ˈpækɪdʒd]"}, {"n": 6, "w": "goods", "p": "[gʊdz]"}, {"n": 7, "w": "distribute", "p": "[dɪˈstrɪbjut]"}, {"n": 8, "w": "uneasiness", "p": "[ʌˈniːzinəs]"}, {"n": 9, "w": "reddish", "p": "[ˈredɪʃ]"}, {"n": 10, "w": "settle down", "p": "[ˈsetəl daʊn]"}, {"n": 11, "w": "recall", "p": "[rɪˈkɔːl]"}, {"n": 12, "w": "figure out", "p": "[ˈfɪgjər aʊt]"}, {"n": 13, "w": "oppose", "p": "[əˈpoʊz]"}, {"n": 14, "w": "expertise", "p": "[ekspərˈtiːz]"}, {"n": 15, "w": "carry", "p": "[ˈkæri]"}, {"n": 16, "w": "domain", "p": "[doʊˈmeɪn]"}, {"n": 17, "w": "considerable", "p": "[kənˈsɪdərəbəl]"}, {"n": 18, "w": "specific", "p": "[spəˈsɪfɪk]"}, {"n": 19, "w": "acquire", "p": "[əˈkwaɪər]"}, {"n": 20, "w": "carry over", "p": "[ˈkæri ˈoʊvər]"}, {"n": 21, "w": "actively", "p": "[ˈæktɪvli]"}, {"n": 22, "w": "proverb", "p": "[ˈprɑːvərb]"}, {"n": 23, "w": "glorify", "p": "[ˈglɔːrəfaɪ]"}, {"n": 24, "w": "put across", "p": "[pʊt əˈkrɔːs]"}, {"n": 25, "w": "present", "p": "[ˈprezənt]"}, {"n": 26, "w": "consumption", "p": "[kənˈsʌmpʃən]"}, {"n": 27, "w": "unsustainable", "p": "[ʌnsəˈsteɪnəbəl]"}, {"n": 28, "w": "wetland", "p": "[ˈwetlænd]"}, {"n": 29, "w": "wasteland", "p": "[ˈweɪstlænd]"}, {"n": 30, "w": "eco-sensitive", "p": "[ˈiːkoʊ-ˈsensətɪv]"}, {"n": 31, "w": "disposable", "p": "[dɪˈspoʊzəbəl]"}, {"n": 32, "w": "accelerating", "p": "[əkˈseləreɪtɪŋ]"}, {"n": 33, "w": "ask for", "p": "[æsk fɔːr]"}, {"n": 34, "w": "adversity", "p": "[ədˈvɜːrsɪti]"}, {"n": 35, "w": "disability", "p": "[dɪsəˈbɪlɪti]"}, {"n": 36, "w": "affection", "p": "[əˈfekʃən]"}, {"n": 37, "w": "chronically", "p": "[ˈkrɑːnɪkəli]"}, {"n": 38, "w": "to advantage", "p": "[tə ədˈvæntɪdʒ]"}, {"n": 39, "w": "cut down on", "p": "[kʌt daʊn ɑːn]"}, {"n": 40, "w": "alter", "p": "[ˈɔːltər]"}, {"n": 41, "w": "violation", "p": "[vaɪəˈleɪʃən]"}, {"n": 42, "w": "prior to", "p": "[ˈpraɪər tə]"}, {"n": 43, "w": "file-sharing service", "p": "[faɪl-ˈʃerɪŋ ˈsɜːrvəs]"}, {"n": 44, "w": "land", "p": "[lænd]"}, {"n": 45, "w": "exclusively", "p": "[ɪksˈkluːsɪvli]"}, {"n": 46, "w": "release", "p": "[riˈliːs]"}, {"n": 47, "w": "preview", "p": "[ˈpriːvjuː]"}, {"n": 48, "w": "accessible", "p": "[əkˈsesəbəl]"}, {"n": 49, "w": "advanced", "p": "[ədˈvænst]"}, {"n": 50, "w": "availability", "p": "[əveɪləˈbɪləti]"}, {"n": 51, "w": "democratized", "p": "[dɪˈmɑːkrətaɪzd]"}, {"n": 52, "w": "unique", "p": "[juˈniːk]"}, {"n": 53, "w": "simultaneously", "p": "[saɪməlˈteɪniəsli]"}, {"n": 54, "w": "publicize", "p": "[ˈpʌblɪsaɪz]"}, {"n": 55, "w": "reflect", "p": "[rɪˈflekt]"}, {"n": 56, "w": "subconsciously", "p": "[səbˈkɑːnʃəsli]"}, {"n": 57, "w": "laypeople", "p": "[leɪˈpiːpəl]"}, {"n": 58, "w": "arise", "p": "[əˈraɪz]"}, {"n": 59, "w": "collaborative", "p": "[kəˈlæbəreɪtɪv]"}, {"n": 60, "w": "assign", "p": "[əˈsaɪn]"}, {"n": 61, "w": "automate", "p": "[ˈɔːtəmeɪt]"}, {"n": 62, "w": "fashion", "p": "[ˈfæʃən]"}, {"n": 63, "w": "capability", "p": "[keɪpəˈbɪləti]"}, {"n": 64, "w": "monitor", "p": "[ˈmɑːnətər]"}, {"n": 65, "w": "alert", "p": "[əˈlɜːrt]"}, {"n": 66, "w": "operation", "p": "[ɑːpəˈreɪʃən]"}, {"n": 67, "w": "precision", "p": "[priˈsɪʒən]"}, {"n": 68, "w": "accuracy", "p": "[ˈækjərəsi]"}, {"n": 69, "w": "component", "p": "[kəmˈpoʊnənt]"}, {"n": 70, "w": "strength", "p": "[streŋkθ]"}, {"n": 71, "w": "rely upon", "p": "[rɪˈlaɪ əˈpɑːn]"}, {"n": 72, "w": "unsuited", "p": "[ənˈsuːtɪd]"}, {"n": 73, "w": "temporal", "p": "[ˈtempərəl]"}, {"n": 74, "w": "institutionalize", "p": "[ɪnstɪˈtuːʃənəlaɪz]"}, {"n": 75, "w": "retain", "p": "[rɪˈteɪn]"}, {"n": 76, "w": "optimism", "p": "[ˈɑːptəmɪzəm]"}, {"n": 77, "w": "worship", "p": "[ˈwɜːrʃəp]"}, {"n": 78, "w": "relive", "p": "[riˈlɪv]"}, {"n": 79, "w": "phenomenon", "p": "[fəˈnɑːmənɑːn]"}, {"n": 80, "w": "every bit", "p": "[ˈevəri bɪt]"}];const pad=n=>String(n).padStart(4,"0");
+const L=document.getElementById("list"),B=document.getElementById("all"),R=document.getElementById("rep");
+if(!"")document.getElementById("prev").style.visibility="hidden";
+if(!"unit02.html")document.getElementById("next").style.visibility="hidden";
+W.forEach((x,i)=>{const li=document.createElement("li");li.innerHTML=`<span class="n">${pad(x.n)}</span><span class="w">${x.w}&ensp;<span class="p">${x.p}</span></span><span class="i">▶</span>`;li.onclick=()=>{stop();one(i)};L.appendChild(li)});
+// HTML audio, one file per word (plays even when the phone is on silent mode)
+try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
+const A=new Audio();A.preload="auto";A.setAttribute("playsinline","");
+let seq=false,idx=0,left=0,timer=null,gen=0,onDone=null;
+const src=i=>"audio/"+pad(W[i].n)+".mp3";
+function mark(i){[...L.children].forEach((e,k)=>e.classList.toggle("cur",k===i))}
+A.addEventListener("ended",()=>{const f=onDone;onDone=null;if(f)f()});
+function play(i,done){gen++;A.pause();mark(i);onDone=done;
+  const s=new URL(src(i),location.href).href;
+  if(A.src!==s){A.src=s}else{try{A.currentTime=0}catch(e){}}
+  const p=A.play();if(p)p.catch(()=>{});
+  if(i+1<W.length){const n=new Audio();n.preload="auto";n.src=src(i+1)}}
+function one(i){play(i,()=>mark(-1))}
+function stop(){seq=false;gen++;clearTimeout(timer);A.pause();onDone=null;B.textContent="▶ 전체 듣기";B.classList.remove("on")}
+function next(){if(!seq)return;left--;
+  if(left>0){timer=setTimeout(()=>play(idx,next),500);return}
+  idx++;if(idx>=W.length){stop();mark(-1);return}
+  left=+R.value;timer=setTimeout(()=>{play(idx,next);L.children[idx].scrollIntoView({block:"center",behavior:"smooth"})},900)}
+B.onclick=()=>{if(seq){stop();mark(-1);return}seq=true;idx=0;left=+R.value;B.textContent="■ 멈추기";B.classList.add("on");play(0,next);L.children[0].scrollIntoView({block:"center",behavior:"smooth"})};
+</script></body></html>
